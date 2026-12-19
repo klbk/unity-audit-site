@@ -31,6 +31,54 @@ details.more .promo{margin:0 0 12px}
 .deep-nav a:hover{color:var(--fg);border-color:var(--accent)}
 .navr .btn{padding:8px 14px;font-size:14px}
 @media (max-width:820px){.steps{grid-template-columns:1fr}.hero{padding-block:36px 44px}.who{flex-direction:column;align-items:flex-start}.sub.big{font-size:17px}}
+
+/* ===== redesign: light, Stripe/Linear/Vercel-inspired ===== */
+:root,:root[data-theme],:root:not([data-theme="dark"]){--bg:#fff;--bg2:#f6f7fb;--fg:#0a0f24;--mute:#56607a;--line:#e4e7f0;--card:#fff;--accent:#5b4bf5;--accent2:#00c2a8;--accent-fg:#fff;--ok:#12814f;--bad:#d93a3a;--warn:#9a6200;--warnbg:#fff2cc;color-scheme:light}
+body{font-size:17px}
+body::before,body::after{display:none}
+nav{background:rgba(255,255,255,.8)}
+.dot{background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.btn{background:linear-gradient(135deg,#5b4bf5,#7a5cff);border-radius:999px;box-shadow:0 8px 24px -8px rgba(91,75,245,.55);font-weight:600}
+.btn.ghost{background:#fff;color:var(--fg);border:1px solid var(--line);box-shadow:0 2px 8px rgba(10,15,36,.06)}
+.btn:hover{box-shadow:0 12px 30px -8px rgba(91,75,245,.65)}
+.btn.lg{padding:16px 30px;font-size:17px;border-radius:999px}
+.lang button[aria-pressed="true"]{background:var(--fg);color:#fff}
+.eyebrow{color:var(--accent);font-weight:600}
+h2{font-size:clamp(28px,4.2vw,44px);letter-spacing:-.025em}
+.hero2{position:relative;overflow:hidden;text-align:center;padding-block:72px 40px}
+.hero2 .mesh{position:absolute;inset:-20% -10% auto;height:640px;z-index:0;background:radial-gradient(40% 50% at 20% 30%,rgba(91,75,245,.28),transparent 70%),radial-gradient(35% 45% at 80% 20%,rgba(0,194,168,.25),transparent 70%),radial-gradient(40% 50% at 55% 60%,rgba(255,138,76,.22),transparent 70%);filter:blur(30px)}
+.hero2 .in{position:relative;z-index:1}
+.hero2 h1{font-size:clamp(38px,7vw,78px);line-height:1.04;letter-spacing:-.035em;max-width:14em;margin:20px auto 22px}
+.hero2 h1 em{font-style:normal;background:linear-gradient(90deg,#5b4bf5,#00b4a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(255,255,255,.8);border-radius:999px;padding:7px 16px;font-size:14px;color:var(--fg);text-decoration:none;box-shadow:0 2px 8px rgba(10,15,36,.05)}
+.pill b{color:var(--accent)}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mute);max-width:36em;margin:0 auto}
+.cta.c{justify-content:center;margin-top:30px}
+.fine{font-size:14px;color:var(--mute);margin:18px 0 0}
+.hero2 .mock{max-width:760px;margin:52px auto 0;text-align:left;border-radius:18px;box-shadow:0 40px 80px -30px rgba(91,75,245,.45),0 0 0 1px var(--line);transform:perspective(1400px) rotateX(4deg)}
+.mock .bar i{background:#d9dce6}
+.strip{background:var(--fg);color:#fff;padding-block:38px}
+.strip .in{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat b{display:block;font:700 clamp(30px,4vw,46px)/1.1 var(--head);letter-spacing:-.02em;background:linear-gradient(90deg,#a99bff,#4ee3cd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat>span{font-size:14px;color:#aab1c8}
+section{padding-block:96px}
+.alt{background:var(--bg2);border:0}
+.box,.step,.who,details.more{border-radius:20px;box-shadow:0 1px 2px rgba(10,15,36,.04),0 12px 32px -16px rgba(10,15,36,.12)}
+.step{padding:30px}
+.step .num{width:44px;height:44px;background:linear-gradient(135deg,#5b4bf5,#7a5cff);color:#fff;font-size:19px}
+.box.hl{border:0;background:linear-gradient(160deg,#1a1650,#5b4bf5);color:#fff;box-shadow:0 30px 60px -24px rgba(91,75,245,.7)}
+.box.hl p,.box.hl .badge{color:#d7d3ff}
+.price{font-size:52px;letter-spacing:-.03em}
+.deep{background:var(--fg);color:#fff;border:0}
+.deep .sub{color:#aab1c8}.deep .eyebrow{color:#a99bff}
+.deep-nav a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#e6e9f5}
+.deep-nav a:hover{border-color:#a99bff;color:#fff}
+.sev.h{background:#fde8e8}.sev.m{background:#fff1d6}
+.f code{color:var(--accent)}
+.promo{border-style:solid;background:#fff}
+.final{background:linear-gradient(180deg,#fff,#eef0ff)}
+.ava{background:linear-gradient(135deg,#5b4bf5,#00c2a8)}
+@media (max-width:820px){.strip .in{grid-template-columns:1fr 1fr}section{padding-block:60px}.hero2{padding-block:44px 24px}.hero2 .mock{transform:none;margin-top:36px}.hero2 h1{font-size:clamp(34px,10vw,48px)}}
 </style></head><body>
 <title>Unity Audit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -137,23 +185,18 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   </div>
 </div></nav>
 
-<div class="in hero">
-  <div>
-    <p class="eyebrow" data-l="en">Unity game audit</p><p class="eyebrow" data-l="uk">Аудит Unity-гри</p>
-    <h1 data-l="en">Is your Unity game slow or too big? <em>I'll tell you why.</em></h1>
-    <h1 data-l="uk">Гра на Unity гальмує або занадто важить? <em>Скажу, чому.</em></h1>
-    <p class="sub big" data-l="en">Send me your project. Within 5 working days you get a clear report: what is wrong, what to fix first and how many hours it takes.</p>
-    <p class="sub big" data-l="uk">Надішліть мені проєкт. За 5 робочих днів ви отримаєте зрозумілий звіт: що не так, що виправити першим і скільки це годин.</p>
-    <div class="cta">
-      <a class="btn lg" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a>
-      <a class="btn ghost lg" href="#samples"><span data-l="en">See a sample report</span><span data-l="uk">Дивитись приклад звіту</span></a>
-    </div>
-    <div class="chips">
-      <span class="chip" data-l="en"><b>From $150</b> · fixed price</span><span class="chip" data-l="uk"><b>Від $150</b> · фіксована ціна</span>
-      <span class="chip" data-l="en"><b>5 days</b> to the report</span><span class="chip" data-l="uk"><b>5 днів</b> до звіту</span>
-      <span class="chip" data-l="en"><b>NDA</b> · code stays on my computer</span><span class="chip" data-l="uk"><b>NDA</b> · код лишається в мене</span>
-    </div>
+<header class="hero2"><div class="mesh"></div><div class="in">
+  <a class="pill" href="#samples"><span data-l="en">3 real projects audited, measured on a phone</span><span data-l="uk">3 реальні проєкти перевірено, заміри на телефоні</span> <b>→</b></a>
+  <h1 data-l="en">Find out why your Unity game is <em>slow and heavy.</em></h1>
+  <h1 data-l="uk">Дізнайтесь, чому ваша Unity-гра <em>гальмує і багато важить.</em></h1>
+  <p class="lead" data-l="en">Send me the project. In up to 5 working days you get a plain report: what is wrong, what to fix first and how many hours it takes.</p>
+  <p class="lead" data-l="uk">Надішліть проєкт. За 5 робочих днів ви отримаєте зрозумілий звіт: що не так, що виправити першим і скільки це годин.</p>
+  <div class="cta c">
+    <a class="btn lg" href="#contact"><span data-l="en">Order an audit — from $150</span><span data-l="uk">Замовити аудит — від $150</span></a>
+    <a class="btn ghost lg" href="#samples"><span data-l="en">See a sample report</span><span data-l="uk">Дивитись приклад звіту</span></a>
   </div>
+  <p class="fine" data-l="en">Fixed price · NDA · your code stays on my computer · no AI</p>
+  <p class="fine" data-l="uk">Фіксована ціна · NDA · код лишається на моєму комп’ютері · без ШІ</p>
   <div class="mock" aria-label="Report preview">
     <div class="bar"><i></i><i></i><i></i><b>audit-report.html</b></div>
     <div class="f"><div class="t"><b>Overdraw on full-screen Image</b><span class="sev h">HIGH</span></div><small>Canvas / HUD. A transparent full-screen raycast target is drawn every frame.</small><small><code>Image.raycastTarget = false</code></small></div>
@@ -161,7 +204,14 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
     <div class="f"><div class="t"><b>Atlas is 38% empty</b><span class="sev m">MEDIUM</span></div><small>Sprites can be repacked to cut memory and draw calls.</small></div>
     <div class="f"><small class="mute" data-l="en">Illustration of the report format, not real client data.</small><small class="mute" data-l="uk">Ілюстрація формату звіту, не реальні дані клієнта.</small></div>
   </div>
-</div>
+</div></header>
+
+<section class="strip"><div class="in">
+  <div class="stat"><b>−25%</b><span><span data-l="en">memory in Chop Chop</span><span data-l="uk">пам’яті в Chop Chop</span></span></div>
+  <div class="stat"><b>−24%</b><span><span data-l="en">memory in Boss Room</span><span data-l="uk">пам’яті в Boss Room</span></span></div>
+  <div class="stat"><b>−30%</b><span><span data-l="en">memory in AwesomeRunner</span><span data-l="uk">пам’яті в AwesomeRunner</span></span></div>
+  <div class="stat"><b>5 <span data-l="en">days</span><span data-l="uk">днів</span></b><span><span data-l="en">to your report</span><span data-l="uk">до вашого звіту</span></span></div>
+</div></section>
 
 <section class="alt" id="how"><div class="in">
   <p class="eyebrow" data-l="en">How it works</p><p class="eyebrow" data-l="uk">Як це працює</p>
