@@ -1,5 +1,37 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}</style></head><body>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}
+/* simple-first layer */
+body::after{content:"";position:absolute;inset:0 0 auto;height:640px;background:radial-gradient(ellipse 60% 60% at 70% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%);z-index:-1;pointer-events:none}
+.hero{padding-block:72px 64px}
+h1{font-size:clamp(34px,5.4vw,56px);max-width:13em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#7ee0c3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub.big{font-size:19px;max-width:48ch;color:var(--fg);opacity:.82}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--fg)}
+.chip b{color:var(--accent)}
+.btn{transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px color-mix(in srgb,var(--accent) 35%,transparent)}
+.btn.lg{font-size:17px;padding:15px 26px;border-radius:10px}
+.mock{box-shadow:0 20px 60px -20px color-mix(in srgb,var(--accent) 40%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;position:relative}
+.step .num{width:36px;height:36px;border-radius:50%;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font:700 17px var(--head);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step p{color:var(--mute);font-size:15px;margin:0}
+.box{border-radius:14px}
+.who{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;max-width:760px}
+.ava{flex:none;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7ee0c3);color:var(--accent-fg);font:700 24px var(--head);display:flex;align-items:center;justify-content:center}
+.who p{margin:0 0 6px}
+details.more{border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-top:20px;background:var(--card)}
+details.more summary{padding:14px 0}
+details.more .promo{margin:0 0 12px}
+.deep{padding-block:56px 12px;text-align:center;border-top:1px solid var(--line);background:var(--bg2)}
+.deep .sub{margin-inline:auto}
+.deep-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.deep-nav a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute);text-decoration:none;background:var(--card)}
+.deep-nav a:hover{color:var(--fg);border-color:var(--accent)}
+.navr .btn{padding:8px 14px;font-size:14px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.hero{padding-block:36px 44px}.who{flex-direction:column;align-items:flex-start}.sub.big{font-size:17px}}
+</style></head><body>
 <title>Unity Audit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -91,36 +123,35 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
 @media (max-width:820px){.grid5{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;padding-block:40px 48px}.grid3{grid-template-columns:1fr}section{padding-block:52px}.navr a.lnk{display:none}}
 </style>
 
+
 <nav><div class="in">
   <div class="brand"><span class="dot"></span>Unity Audit</div>
   <div class="navr">
     <a class="lnk" href="#price"><span data-l="en">Pricing</span><span data-l="uk">Ціна</span></a>
-    <a class="lnk" href="#how"><span data-l="en">How it works</span><span data-l="uk">Як працює</span></a>
+    <a class="lnk" href="#details"><span data-l="en">Details &amp; tests</span><span data-l="uk">Деталі й тести</span></a>
     <div class="lang" role="group" aria-label="Language">
       <button id="b-en" aria-pressed="true" type="button">EN</button>
       <button id="b-uk" aria-pressed="false" type="button">УКР</button>
     </div>
+    <a class="btn" href="#contact"><span data-l="en">Order</span><span data-l="uk">Замовити</span></a>
   </div>
 </div></nav>
 
 <div class="in hero">
   <div>
-    <p class="eyebrow" data-l="en">Unity performance audit</p><p class="eyebrow" data-l="uk">Аудит продуктивності Unity</p>
-    <p data-l="en"><b>NDA before access. Your code stays on my computer. No AI. Copy deleted within 7 days.</b></p><p data-l="uk"><b>NDA до доступу. Код не залишає мій компʼютер. Без ШІ. Копію видаляю протягом 7 днів.</b></p>
-    <h1 data-l="en">I find why your Unity game is slow and heavy.</h1>
-    <h1 data-l="uk">Знаходжу, чому ваша Unity-гра гальмує і багато важить.</h1>
-    <p class="sub" data-l="en">You learn what to fix first, how many hours it takes and why it matters. I can also fix settings and assets for you.</p>
-    <p class="sub" data-l="uk">Ви дізнаєтесь, що виправити першим, скільки це годин і чому це важливо. За бажанням сам виправлю налаштування та ассети.</p>
-    <p class="mute" data-l="en"><b>For Unity 2019.4 and newer.</b></p><p class="mute" data-l="uk"><b>Для Unity 2019.4 і новіше.</b></p>
+    <p class="eyebrow" data-l="en">Unity game audit</p><p class="eyebrow" data-l="uk">Аудит Unity-гри</p>
+    <h1 data-l="en">Is your Unity game slow or too big? <em>I'll tell you why.</em></h1>
+    <h1 data-l="uk">Гра на Unity гальмує або занадто важить? <em>Скажу, чому.</em></h1>
+    <p class="sub big" data-l="en">Send me your project. Within 5 working days you get a clear report: what is wrong, what to fix first and how many hours it takes.</p>
+    <p class="sub big" data-l="uk">Надішліть мені проєкт. За 5 робочих днів ви отримаєте зрозумілий звіт: що не так, що виправити першим і скільки це годин.</p>
     <div class="cta">
-      <a class="btn" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a>
-      <a class="btn ghost" href="#samples"><span data-l="en">See a sample report</span><span data-l="uk">Дивитись приклад звіту</span></a>
+      <a class="btn lg" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a>
+      <a class="btn ghost lg" href="#samples"><span data-l="en">See a sample report</span><span data-l="uk">Дивитись приклад звіту</span></a>
     </div>
-    <div class="trust">
-      <span data-l="en">read-only access</span><span data-l="uk">доступ лише на читання</span>
-      <span data-l="en">NDA</span><span data-l="uk">NDA</span>
-      <span data-l="en">runs locally</span><span data-l="uk">працює локально</span>
-      <span data-l="en">no AI sees your code</span><span data-l="uk">ШІ не бачить код</span>
+    <div class="chips">
+      <span class="chip" data-l="en"><b>From $150</b> · fixed price</span><span class="chip" data-l="uk"><b>Від $150</b> · фіксована ціна</span>
+      <span class="chip" data-l="en"><b>5 days</b> to the report</span><span class="chip" data-l="uk"><b>5 днів</b> до звіту</span>
+      <span class="chip" data-l="en"><b>NDA</b> · code stays on my computer</span><span class="chip" data-l="uk"><b>NDA</b> · код лишається в мене</span>
     </div>
   </div>
   <div class="mock" aria-label="Report preview">
@@ -132,32 +163,21 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   </div>
 </div>
 
+<section class="alt" id="how"><div class="in">
+  <p class="eyebrow" data-l="en">How it works</p><p class="eyebrow" data-l="uk">Як це працює</p>
+  <h2 data-l="en">Three simple steps</h2><h2 data-l="uk">Три прості кроки</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3 data-l="en">You write to me</h3><h3 data-l="uk">Ви пишете мені</h3><p data-l="en">Unity version, a short description of the problem. No need to send the project yet.</p><p data-l="uk">Версія Unity і коротко про проблему. Проєкт поки надсилати не треба.</p></div>
+    <div class="step"><div class="num">2</div><h3 data-l="en">We sign an NDA, you pay half</h3><h3 data-l="uk">Підписуємо NDA, ви платите половину</h3><p data-l="en">Fixed price, short agreement. You give read-only access to a copy of the project.</p><p data-l="uk">Фіксована ціна, короткий договір. Ви даєте доступ лише на читання до копії проєкту.</p></div>
+    <div class="step"><div class="num">3</div><h3 data-l="en">You get the report</h3><h3 data-l="uk">Ви отримуєте звіт</h3><p data-l="en">In up to 5 working days: a priority list with hours. Questions are free for 14 days.</p><p data-l="uk">До 5 робочих днів: список за пріоритетами з годинами. Питання безкоштовні 14 днів.</p></div>
+  </div>
+</div></section>
+
 <section id="get"><div class="in">
   <p class="eyebrow" data-l="en">What you get</p><p class="eyebrow" data-l="uk">Що ви отримуєте</p>
   <h2 data-l="en">One report from $150: what is in it</h2><h2 data-l="uk">Один звіт від $150: що всередині</h2>
   <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="box"><div class="n">1</div><h3 data-l="en">What to do first</h3><h3 data-l="uk">Що зробити першим</h3><p data-l="en">The five actions that matter most, with hours and what each improves. What fits into the first working day is marked.</p><p data-l="uk">П’ять найважливіших дій з годинами й тим, що кожна покращує. Позначено, що вміщується в перший робочий день.</p></div><div class="box"><div class="n">2</div><h3 data-l="en">Where you stand</h3><h3 data-l="uk">Де ви зараз</h3><p data-l="en">Each area of the project rated, and how the weak spots affect each other.</p><p data-l="uk">Оцінка кожного напряму проєкту і як слабкі місця впливають одне на одне.</p></div><div class="box"><div class="n">3</div><h3 data-l="en">Working list for developers</h3><h3 data-l="uk">Робочий список для розробників</h3><p data-l="en">Every finding: where it is, why it matters, how to fix it, with links to Unity documentation.</p><p data-l="uk">Кожна знахідка: де вона, чому це важливо, як виправити, з посиланнями на документацію Unity.</p></div><div class="box"><div class="n">4</div><h3 data-l="en">Phone check</h3><h3 data-l="uk">Перевірка на телефоні</h3><p data-l="en">Frame time and memory on an older Android phone, and build size, if the project builds.</p><p data-l="uk">Час кадру й пам’ять на старому Android-телефоні та розмір білда, якщо проєкт збирається.</p></div></div>
   <div class="cta"><a class="btn" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a></div>
-</div></section>
-
-<section class="alt" id="samples"><div class="in">
-  <p class="eyebrow" data-l="en">Sample reports</p><p class="eyebrow" data-l="uk">Приклади звітів</p><h2 data-l="en">First the audit, then the fixes</h2><h2 data-l="uk">Спочатку аудит, потім виправлення</h2><p class="sub" data-l="en">Open-source Unity projects, each on its own Unity version. “Audit” is what you buy for $150–300. “After fixes” shows what the optional fixes changed, measured on an LG G6.</p><p class="sub" data-l="uk">Відкриті Unity-проєкти, кожен на своїй версії Unity. «Аудит» — те, що ви купуєте за $150–300. «Після правок» показує, що змінили додаткові виправлення, із заміром на LG G6.</p>
-  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"><div class="box"><h3>Chop Chop<small>3D adventure · Unity 2020.3 · Apache 2.0</small></h3><p data-l="en">Audit, then two fix steps measured on a phone. Still view, not gameplay.</p><p data-l="uk">Аудит, потім два кроки правок із заміром на телефоні. Нерухомий вид, не геймплей.</p><p data-l="en"><b>Memory −25%; frame 46 → 27 ms with a slightly softer picture</b></p><p data-l="uk"><b>Пам’ять −25 %; кадр 46 → 27 мс із трохи м’якшою картинкою</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="chopchop.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="chopchop-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div><div class="box"><h3>Boss Room<small>Co-op action · Unity 6000.0 · Unity Companion License</small></h3><p data-l="en">Audit, then texture and audio settings measured in battle.</p><p data-l="uk">Аудит, потім налаштування текстур і звуку із заміром у бою.</p><p data-l="en"><b>Memory −24%; frame time unchanged</b></p><p data-l="uk"><b>Пам’ять −24 %; час кадру без змін</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="boss-room.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="boss-room-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div><div class="box"><h3>AwesomeRunner<small>3D runner · Unity 2021.3 · MIT</small></h3><p data-l="en">Audit, then model and texture settings measured while the game runs.</p><p data-l="uk">Аудит, потім налаштування моделей і текстур із заміром під час гри.</p><p data-l="en"><b>Memory −30%; frame time unchanged (30 FPS cap)</b></p><p data-l="uk"><b>Пам’ять −30 %; час кадру без змін (ліміт 30 FPS)</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="runner.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="runner-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div></div>
-</div></section>
-
-<section><div class="in">
-  <p class="eyebrow" data-l="en">What I check</p><p class="eyebrow" data-l="uk">Що перевіряю</p>
-  <h2 data-l="en">Where games usually lose frames and megabytes</h2><h2 data-l="uk">Де ігри зазвичай втрачають кадри і мегабайти</h2>
-  <div class="grid5"><div class="box"><h3 data-l="en">UI</h3><h3 data-l="uk">UI</h3><p data-l="en">Canvases, overdraw, raycasts, atlases.</p><p data-l="uk">Канвази, overdraw, raycast, атласи.</p></div><div class="box"><h3 data-l="en">Code</h3><h3 data-l="uk">Код</h3><p data-l="en">Hot paths and allocations. Findings only, I do not rewrite code.</p><p data-l="uk">Гарячі місця й алокації. Лише знахідки, код я не переписую.</p></div><div class="box"><h3 data-l="en">Assets</h3><h3 data-l="uk">Ассети</h3><p data-l="en">Textures, models, audio, Addressables.</p><p data-l="uk">Текстури, моделі, звук, Addressables.</p></div><div class="box"><h3 data-l="en">Graphics</h3><h3 data-l="uk">Графіка</h3><p data-l="en">Shaders, materials, particles, animation.</p><p data-l="uk">Шейдери, матеріали, партикли, анімація.</p></div><div class="box"><h3 data-l="en">Scenes and settings</h3><h3 data-l="uk">Сцени й налаштування</h3><p data-l="en">What costs frame time or blocks a release.</p><p data-l="uk">Що з’їдає час кадру чи блокує реліз.</p></div><div class="box"><h3 data-l="en">Phone and build</h3><h3 data-l="uk">Телефон і білд</h3><p data-l="en">Android: 60 s recording on an older test phone and build size. Needs a project that builds; scenes are loaded directly, not played through. No iOS measurement.</p><p data-l="uk">Android: 60 с запису на старому тестовому телефоні та розмір білда. Потрібен проєкт, що збирається; сцени завантажуються напряму, без проходження. Заміру на iOS немає.</p></div></div>
-</div></section>
-
-<section id="fixes"><div class="in">
-  <p class="eyebrow" data-l="en">Fixes</p><p class="eyebrow" data-l="uk">Виправлення</p><h2 data-l="en">How a fix is checked</h2><h2 data-l="uk">Як перевіряється виправлення</h2><div class="grid5"><div class="box"><div class="n">1 →</div><h3 data-l="en">Measure</h3><h3 data-l="uk">Замір</h3><p data-l="en">On a phone, 3 runs.</p><p data-l="uk">На телефоні, 3 прогони.</p></div><div class="box"><div class="n">2 →</div><h3 data-l="en">Find the limit</h3><h3 data-l="uk">Що обмежує</h3><p data-l="en">Memory, GPU or CPU.</p><p data-l="uk">Пам’ять, GPU чи CPU.</p></div><div class="box"><div class="n">3 →</div><h3 data-l="en">One change</h3><h3 data-l="uk">Одна зміна</h3><p data-l="en">Settings or assets.</p><p data-l="uk">Налаштування або ассети.</p></div><div class="box"><div class="n">4 →</div><h3 data-l="en">Measure again</h3><h3 data-l="uk">Знову замір</h3><p data-l="en">Same phone, same route, screenshots.</p><p data-l="uk">Той самий телефон і маршрут, скриншоти.</p></div><div class="box"><div class="n">5</div><h3 data-l="en">Keep or roll back</h3><h3 data-l="uk">Лишити чи відкотити</h3><p data-l="en">If the picture changes, you decide.</p><p data-l="uk">Якщо картинка змінюється, вирішуєте ви.</p></div></div>
-</div></section>
-
-<section class="alt" id="how"><div class="in">
-  <p class="eyebrow" data-l="en">How it works</p><p class="eyebrow" data-l="uk">Як проходить робота</p>
-  <h2 data-l="en">Your code stays on my machine</h2><h2 data-l="uk">Ваш код залишається на моєму комп’ютері</h2>
-  <div class="grid5"><div class="box"><div class="n">1</div><h3 data-l="en">Email me</h3><h3 data-l="uk">Напишіть мені</h3><p data-l="en">Unity version, number of your scripts, size of the Assets folder and a short description of the problem. Do not send the project yet.</p><p data-l="uk">Версія Unity, кількість ваших скриптів, розмір папки Assets і короткий опис проблеми. Проєкт поки не надсилайте.</p></div><div class="box"><div class="n">2</div><h3 data-l="en">Agreement and NDA</h3><h3 data-l="uk">Договір і NDA</h3><p data-l="en">I confirm the price. We sign a short agreement with an NDA. I can sign yours.</p><p data-l="uk">Я підтверджую ціну. Підписуємо короткий договір з NDA. Можу підписати ваш.</p></div><div class="box"><div class="n">3</div><h3 data-l="en">Access and advance</h3><h3 data-l="uk">Доступ і аванс</h3><p data-l="en">You give read-only access to a copy and pay the advance.</p><p data-l="uk">Ви даєте доступ лише на читання до копії та платите аванс.</p></div><div class="box"><div class="n">4</div><h3 data-l="en">Report</h3><h3 data-l="uk">Звіт</h3><p data-l="en">The audit runs on my computer, no AI or cloud. You get the report with estimated hours.</p><p data-l="uk">Аудит іде на моєму компʼютері, без ШІ й хмари. Ви отримуєте звіт з орієнтовними годинами.</p></div></div>
 </div></section>
 
 <section id="price"><div class="in">
@@ -168,6 +188,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
     <div class="box hl"><span class="badge" data-l="en">Audit · large project</span><span class="badge" data-l="uk">Аудит · великий проєкт</span><div class="price">$300</div><p data-l="en">More than 300 of your own scripts or an Assets folder over 2 GB, or several platforms.</p><p data-l="uk">Понад 300 ваших скриптів або папка Assets понад 2 ГБ, або кілька платформ.</p></div>
     <div class="box"><span class="badge" data-l="en">Fixes · optional</span><span class="badge" data-l="uk">Виправлення · за бажанням</span><div class="price">$25<small> / h</small></div><p data-l="en">Settings and assets only. Hours estimated in the report.</p><p data-l="uk">Лише налаштування та ассети. Години оцінено у звіті.</p></div>
   </div>
+  <details class="more"><summary><span data-l="en">Payment, terms and special cases</span><span data-l="uk">Оплата, умови та особливі випадки</span></summary><div style="padding-bottom:6px">
   <p class="mute" style="margin-top:16px;font-size:14px" data-l="en">Both audits include the full report with priorities and hour estimates, plus written answers to your questions for 14 days. The report is in English; Ukrainian on request. Order fixes within 14 days and 50% of the audit price is credited toward them. Not sure which size you are? Write me the number of scripts and the Assets folder size and I will tell you.</p><p class="mute" style="margin-top:16px;font-size:14px" data-l="uk">Обидва аудити включають повний звіт з пріоритетами та оцінкою годин і письмові відповіді на ваші питання протягом 14 днів. Звіт англійською; українською на запит. Замовите виправлення протягом 14 днів — 50 % ціни аудиту зарахую в їх оплату. Не впевнені, який у вас розмір? Напишіть кількість скриптів і розмір папки Assets, і я скажу.</p>
   <div class="promo" data-l="en"><b>Re-check after fixes:</b> optional, paid at $25 per hour.</div>
   <div class="promo" data-l="uk"><b>Повторна перевірка після виправлень:</b> за бажанням, $25 за годину.</div>
@@ -179,9 +200,56 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <div class="promo" data-l="uk"><b>Термін:</b> до 5 робочих днів. <b>Оплата:</b> 50% наперед за рахунком (інвойсом) на ФОП, решта після здачі. Банківський переказ (SWIFT), рахунок у USD, комісії банків з вашого боку.</div>
   <div class="promo" data-l="en">First 3 clients: 30% off and payment after delivery, in exchange for a short review. The review can be anything, I do not dictate the rating.</div>
   <div class="promo" data-l="uk">Перші 3 клієнти: знижка 30 % і оплата після здачі в обмін на короткий відгук. Відгук може бути будь-яким, оцінку я не диктую.</div>
+</div></details>
 </div></section>
 
 <section class="alt"><div class="in">
+  <p class="eyebrow" data-l="en">Who you are writing to</p><p class="eyebrow" data-l="uk">Кому ви пишете</p>
+  <div class="who"><div class="ava">OC</div><div>
+    <h3>Oleksii Chernov</h3>
+    <p data-l="en">Technical Artist working with Unity. I check how games run and how much they weigh, and I do it myself, not through a chat bot. Vinnytsia, Ukraine.</p>
+    <p data-l="uk">Technical Artist, працюю з Unity. Перевіряю, як ігри працюють і скільки важать, і роблю це сам, а не через чат-бота. Вінниця, Україна.</p>
+    <p><a href="https://www.linkedin.com/in/олексій-чернов-128299130/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </div></div>
+</div></section>
+
+<section class="final" id="contact"><div class="in">
+  <h2 data-l="en">Ready? Write me two lines</h2><h2 data-l="uk">Готові? Напишіть мені два рядки</h2>
+  <p class="sub" data-l="en">Unity version and what bothers you. I reply within 1 working day, in English or Ukrainian.</p>
+  <p class="sub" data-l="uk">Версія Unity і що вас турбує. Відповідаю за 1 робочий день англійською чи українською.</p>
+  <div class="cta"><a class="btn lg" href="mailto:kolobok961@gmail.com?subject=Unity%20audit&amp;body=Unity%20version%3A%0AWhat%20is%20wrong%20(slow%2C%20heavy%2C%20crashes)%3A%0AApprox.%20number%20of%20scripts%20and%20Assets%20size%3A">kolobok961@gmail.com</a><a class="btn ghost lg" href="https://www.linkedin.com/in/олексій-чернов-128299130/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+
+<section class="deep" id="details"><div class="in">
+  <p class="eyebrow" data-l="en">For those who want to dig deeper</p><p class="eyebrow" data-l="uk">Для тих, хто хоче глибше</p>
+  <h2 style="margin-inline:auto" data-l="en">Tests, cases and details</h2><h2 style="margin-inline:auto" data-l="uk">Тести, кейси й деталі</h2>
+  <p class="sub" data-l="en">Everything above is enough to order. Below is what I check, how fixes are verified and the full terms.</p>
+  <p class="sub" data-l="uk">Для замовлення достатньо того, що вище. Нижче: що саме перевіряю, як перевіряються правки і повні умови.</p>
+  <div class="deep-nav"><a href="#samples"><span data-l="en">Sample reports</span><span data-l="uk">Приклади звітів</span></a><a href="#checks"><span data-l="en">What I check</span><span data-l="uk">Що перевіряю</span></a><a href="#fixes"><span data-l="en">How fixes are tested</span><span data-l="uk">Як тестуються правки</span></a><a href="#security"><span data-l="en">Security</span><span data-l="uk">Безпека</span></a><a href="#terms"><span data-l="en">Terms</span><span data-l="uk">Умови</span></a><a href="#faq"><span data-l="en">Questions</span><span data-l="uk">Питання</span></a></div>
+</div></section>
+
+<section id="samples"><div class="in">
+  <p class="eyebrow" data-l="en">Sample reports</p><p class="eyebrow" data-l="uk">Приклади звітів</p><h2 data-l="en">First the audit, then the fixes</h2><h2 data-l="uk">Спочатку аудит, потім виправлення</h2><p class="sub" data-l="en">Open-source Unity projects, each on its own Unity version. “Audit” is what you buy for $150–300. “After fixes” shows what the optional fixes changed, measured on an LG G6.</p><p class="sub" data-l="uk">Відкриті Unity-проєкти, кожен на своїй версії Unity. «Аудит» — те, що ви купуєте за $150–300. «Після правок» показує, що змінили додаткові виправлення, із заміром на LG G6.</p>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))"><div class="box"><h3>Chop Chop<small>3D adventure · Unity 2020.3 · Apache 2.0</small></h3><p data-l="en">Audit, then two fix steps measured on a phone. Still view, not gameplay.</p><p data-l="uk">Аудит, потім два кроки правок із заміром на телефоні. Нерухомий вид, не геймплей.</p><p data-l="en"><b>Memory −25%; frame 46 → 27 ms with a slightly softer picture</b></p><p data-l="uk"><b>Пам’ять −25 %; кадр 46 → 27 мс із трохи м’якшою картинкою</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="chopchop.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="chopchop-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div><div class="box"><h3>Boss Room<small>Co-op action · Unity 6000.0 · Unity Companion License</small></h3><p data-l="en">Audit, then texture and audio settings measured in battle.</p><p data-l="uk">Аудит, потім налаштування текстур і звуку із заміром у бою.</p><p data-l="en"><b>Memory −24%; frame time unchanged</b></p><p data-l="uk"><b>Пам’ять −24 %; час кадру без змін</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="boss-room.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="boss-room-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div><div class="box"><h3>AwesomeRunner<small>3D runner · Unity 2021.3 · MIT</small></h3><p data-l="en">Audit, then model and texture settings measured while the game runs.</p><p data-l="uk">Аудит, потім налаштування моделей і текстур із заміром під час гри.</p><p data-l="en"><b>Memory −30%; frame time unchanged (30 FPS cap)</b></p><p data-l="uk"><b>Пам’ять −30 %; час кадру без змін (ліміт 30 FPS)</b></p><div class="cta" style="margin-top:12px"><a class="btn ghost" href="runner.html"><span data-l="en">1. Audit</span><span data-l="uk">1. Аудит</span></a><a class="btn ghost" href="runner-after.html"><span data-l="en">2. After fixes</span><span data-l="uk">2. Після правок</span></a></div></div></div>
+</div></section>
+
+<section class="alt" id="checks"><div class="in">
+  <p class="eyebrow" data-l="en">What I check</p><p class="eyebrow" data-l="uk">Що перевіряю</p>
+  <h2 data-l="en">Where games usually lose frames and megabytes</h2><h2 data-l="uk">Де ігри зазвичай втрачають кадри і мегабайти</h2>
+  <div class="grid5"><div class="box"><h3 data-l="en">UI</h3><h3 data-l="uk">UI</h3><p data-l="en">Canvases, overdraw, raycasts, atlases.</p><p data-l="uk">Канвази, overdraw, raycast, атласи.</p></div><div class="box"><h3 data-l="en">Code</h3><h3 data-l="uk">Код</h3><p data-l="en">Hot paths and allocations. Findings only, I do not rewrite code.</p><p data-l="uk">Гарячі місця й алокації. Лише знахідки, код я не переписую.</p></div><div class="box"><h3 data-l="en">Assets</h3><h3 data-l="uk">Ассети</h3><p data-l="en">Textures, models, audio, Addressables.</p><p data-l="uk">Текстури, моделі, звук, Addressables.</p></div><div class="box"><h3 data-l="en">Graphics</h3><h3 data-l="uk">Графіка</h3><p data-l="en">Shaders, materials, particles, animation.</p><p data-l="uk">Шейдери, матеріали, партикли, анімація.</p></div><div class="box"><h3 data-l="en">Scenes and settings</h3><h3 data-l="uk">Сцени й налаштування</h3><p data-l="en">What costs frame time or blocks a release.</p><p data-l="uk">Що з’їдає час кадру чи блокує реліз.</p></div><div class="box"><h3 data-l="en">Phone and build</h3><h3 data-l="uk">Телефон і білд</h3><p data-l="en">Android: 60 s recording on an older test phone and build size. Needs a project that builds; scenes are loaded directly, not played through. No iOS measurement.</p><p data-l="uk">Android: 60 с запису на старому тестовому телефоні та розмір білда. Потрібен проєкт, що збирається; сцени завантажуються напряму, без проходження. Заміру на iOS немає.</p></div></div>
+</div></section>
+
+<section id="fixes"><div class="in">
+  <p class="eyebrow" data-l="en">Fixes</p><p class="eyebrow" data-l="uk">Виправлення</p><h2 data-l="en">How a fix is checked</h2><h2 data-l="uk">Як перевіряється виправлення</h2><div class="grid5"><div class="box"><div class="n">1 →</div><h3 data-l="en">Measure</h3><h3 data-l="uk">Замір</h3><p data-l="en">On a phone, 3 runs.</p><p data-l="uk">На телефоні, 3 прогони.</p></div><div class="box"><div class="n">2 →</div><h3 data-l="en">Find the limit</h3><h3 data-l="uk">Що обмежує</h3><p data-l="en">Memory, GPU or CPU.</p><p data-l="uk">Пам’ять, GPU чи CPU.</p></div><div class="box"><div class="n">3 →</div><h3 data-l="en">One change</h3><h3 data-l="uk">Одна зміна</h3><p data-l="en">Settings or assets.</p><p data-l="uk">Налаштування або ассети.</p></div><div class="box"><div class="n">4 →</div><h3 data-l="en">Measure again</h3><h3 data-l="uk">Знову замір</h3><p data-l="en">Same phone, same route, screenshots.</p><p data-l="uk">Той самий телефон і маршрут, скриншоти.</p></div><div class="box"><div class="n">5</div><h3 data-l="en">Keep or roll back</h3><h3 data-l="uk">Лишити чи відкотити</h3><p data-l="en">If the picture changes, you decide.</p><p data-l="uk">Якщо картинка змінюється, вирішуєте ви.</p></div></div>
+</div></section>
+
+<section class="alt" id="process"><div class="in">
+  <p class="eyebrow" data-l="en">How it works</p><p class="eyebrow" data-l="uk">Як проходить робота</p>
+  <h2 data-l="en">Your code stays on my machine</h2><h2 data-l="uk">Ваш код залишається на моєму комп’ютері</h2>
+  <div class="grid5"><div class="box"><div class="n">1</div><h3 data-l="en">Email me</h3><h3 data-l="uk">Напишіть мені</h3><p data-l="en">Unity version, number of your scripts, size of the Assets folder and a short description of the problem. Do not send the project yet.</p><p data-l="uk">Версія Unity, кількість ваших скриптів, розмір папки Assets і короткий опис проблеми. Проєкт поки не надсилайте.</p></div><div class="box"><div class="n">2</div><h3 data-l="en">Agreement and NDA</h3><h3 data-l="uk">Договір і NDA</h3><p data-l="en">I confirm the price. We sign a short agreement with an NDA. I can sign yours.</p><p data-l="uk">Я підтверджую ціну. Підписуємо короткий договір з NDA. Можу підписати ваш.</p></div><div class="box"><div class="n">3</div><h3 data-l="en">Access and advance</h3><h3 data-l="uk">Доступ і аванс</h3><p data-l="en">You give read-only access to a copy and pay the advance.</p><p data-l="uk">Ви даєте доступ лише на читання до копії та платите аванс.</p></div><div class="box"><div class="n">4</div><h3 data-l="en">Report</h3><h3 data-l="uk">Звіт</h3><p data-l="en">The audit runs on my computer, no AI or cloud. You get the report with estimated hours.</p><p data-l="uk">Аудит іде на моєму компʼютері, без ШІ й хмари. Ви отримуєте звіт з орієнтовними годинами.</p></div></div>
+</div></section>
+
+<section><div class="in">
   <p class="eyebrow" data-l="en">Unity versions</p><p class="eyebrow" data-l="uk">Версії Unity</p>
   <h2 data-l="en">What is checked on your version</h2><h2 data-l="uk">Що перевіряється на вашій версії</h2>
   <div style="overflow-x:auto"><table>
@@ -193,7 +261,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   </table></div>
 </div></section>
 
-<section><div class="in">
+<section id="security"><div class="in">
   <p class="eyebrow" data-l="en">Security and NDA</p><p class="eyebrow" data-l="uk">Безпека та NDA</p>
   <h2 data-l="en">Your project stays yours</h2><h2 data-l="uk">Ваш проєкт залишається вашим</h2>
   <ul class="list">
@@ -204,7 +272,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   </ul>
 </div></section>
 
-<section class="alt"><div class="in">
+<section class="alt" id="terms"><div class="in">
   <p class="eyebrow" data-l="en">Terms</p><p class="eyebrow" data-l="uk">Умови</p>
   <h2 data-l="en">What I promise and what I do not</h2><h2 data-l="uk">Що я обіцяю, а що ні</h2>
   <div class="grid3">
@@ -215,7 +283,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <p class="mute" style="margin-top:16px;font-size:14px" data-l="en">A short 1–2 page agreement covers all of this.</p><p class="mute" style="margin-top:16px;font-size:14px" data-l="uk">Усе це закріплюється коротким договором на 1–2 сторінки.</p>
 </div></section>
 
-<section><div class="in">
+<section id="faq"><div class="in">
   <h2 data-l="en">Questions</h2><h2 data-l="uk">Питання</h2>
   <details><summary><span data-l="en">Do you use AI on our code?</span><span data-l="uk">Ви використовуєте ШІ на нашому коді?</span></summary>
     <p data-l="en">No. The audit runs locally on my computer. Your code is not sent to any AI or external service.</p><p data-l="uk">Ні. Аудит працює локально на моєму комп’ютері. Код не передається в ШІ чи зовнішні сервіси.</p></details>
@@ -233,14 +301,6 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
     <p data-l="en">No, they are approximate, in person-hours, to help you plan.</p><p data-l="uk">Ні, вони орієнтовні, у людино-годинах, щоб допомогти планувати.</p></details>
   <details><summary><span data-l="en">Do you offer a free trial or a partial audit?</span><span data-l="uk">Є безкоштовний пробний варіант або частковий аудит?</span></summary>
     <p data-l="en">No. One price per project size. Sample reports replace a trial.</p><p data-l="uk">Ні. Одна ціна за розмір проєкту. Замість пробного варіанта є приклади звітів.</p></details>
-</div></section>
-
-<section class="final" id="contact"><div class="in">
-  <h2 data-l="en">Tell me about your project</h2><h2 data-l="uk">Напишіть про свій проєкт</h2>
-  <p class="sub" data-l="en">Tell me the Unity version, number of scripts and Assets folder size. English or Ukrainian; I reply within 1 working day (UTC+2).</p>
-  <p class="sub" data-l="uk">Напишіть версію Unity, кількість скриптів і розмір папки Assets. Англійською чи українською; відповідаю за 1 робочий день (UTC+2).</p>
-  <div class="cta"><a class="btn" href="mailto:kolobok961@gmail.com">kolobok961@gmail.com</a><a class="btn ghost" href="https://www.linkedin.com/in/олексій-чернов-128299130/" target="_blank" rel="noopener">LinkedIn</a></div>
-  <p class="note mute" style="font-size:14px;margin-top:14px" data-l="en">Oleksii Chernov, Technical Artist, Unity. Vinnytsia, Ukraine.</p><p class="note mute" style="font-size:14px;margin-top:14px" data-l="uk">Олексій Чернов, Technical Artist, Unity. Вінниця, Україна.</p>
 </div></section>
 
 <footer><div class="in">© Unity Audit · Oleksii Chernov</div></footer>
