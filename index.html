@@ -131,7 +131,7 @@ section{padding-block:96px}
 .vcode code{display:block;white-space:pre;color:var(--fg)}.vcode u{text-decoration:none;display:inline-block;width:24px;color:var(--mute)}.vcode mark{background:color-mix(in srgb,var(--bad) 22%,transparent);color:inherit;border-radius:3px}
 .vb2{display:grid;grid-template-columns:110px 1fr 26px;gap:8px;align-items:center;margin-bottom:6px;font-size:12px}.vb2 i{display:block;height:10px;border-radius:5px;background:var(--accent)}.vb2 b{text-align:right}.vb3 .vb2{grid-template-columns:170px 1fr 36px}@media(max-width:520px){.vb3 .vb2{grid-template-columns:120px 1fr 36px}}
 .vtile{display:inline-block;width:calc(50% - 6px);margin:0 4px 8px 0;vertical-align:top;background:var(--bg2);border-radius:10px;padding:8px 10px}.vtile b{font-size:22px;display:block;color:var(--accent)}.vtile span{font-size:11px;color:var(--mute)}
-@media(max-width:700px){.vxgrid{grid-template-columns:1fr}}
+@media(max-width:700px){.vxgrid{grid-template-columns:minmax(0,1fr)}}.vx{min-width:0}
 
 a.stat{color:inherit;text-decoration:none;border-radius:14px;padding:8px;transition:background .15s}
 a.stat:hover{background:rgba(255,255,255,.07)}
@@ -140,8 +140,8 @@ a.stat:hover{background:rgba(255,255,255,.07)}
 @media (max-width:820px){.vgrid{grid-template-columns:1fr}}
 </style></head><body>
 <title>Unity Audit</title>
-<meta name="description" content="Unity game audit: why it is slow and heavy, what to fix first and how many hours it takes. Fixed price from $150, NDA.">
-<meta property="og:type" content="website"><meta property="og:title" content="Unity Audit: why your game is slow and heavy"><meta property="og:description" content="Plain report in up to 5 working days: what is wrong, what to fix first, how many hours. Fixed price from $150, NDA.">
+<meta name="description" content="Unity game audit: why it is slow and heavy, what to fix first and how many hours it takes. Fixed price, NDA.">
+<meta property="og:type" content="website"><meta property="og:title" content="Unity Audit: why your game is slow and heavy"><meta property="og:description" content="Plain report in up to 5 working days: what is wrong, what to fix first, how many hours. Fixed price, NDA.">
 <meta property="og:url" content="https://klbk.github.io/unity-audit-site/"><meta property="og:image" content="https://klbk.github.io/unity-audit-site/og.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b4bf5'/%3E%3Ccircle cx='16' cy='16' r='6' fill='white'/%3E%3C/svg%3E">
 
@@ -268,7 +268,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <p class="lead" data-l="en">Send me the project. In up to 5 working days you get a plain report: what is wrong, what to fix first and how many hours it takes.</p>
   <p class="lead" data-l="uk">Надішліть проєкт. За 5 робочих днів ви отримаєте зрозумілий звіт: що не так, що виправити першим і скільки це годин.</p>
   <div class="cta c">
-    <a class="btn lg" href="#contact"><span data-l="en">Order an audit — from $150</span><span data-l="uk">Замовити аудит — від $150</span></a>
+    <a class="btn lg" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a>
     <a class="btn ghost lg" href="#samples"><span data-l="en">See a sample report</span><span data-l="uk">Дивитись приклад звіту</span></a>
   </div>
   <p class="fine" data-l="en">Fixed price · NDA · your code stays on my computer and is never sent to AI services</p>
@@ -308,7 +308,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
 
 <section id="get"><div class="in">
   <p class="eyebrow" data-l="en">What you get</p><p class="eyebrow" data-l="uk">Що ви отримуєте</p>
-  <h2 data-l="en">One report from $150: what is in it</h2><h2 data-l="uk">Один звіт від $150: що всередині</h2>
+  <h2 data-l="en">One report: what is in it</h2><h2 data-l="uk">Один звіт: що всередині</h2>
   <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="box"><div class="n">1</div><h3 data-l="en">What to do first</h3><h3 data-l="uk">Що зробити першим</h3><p data-l="en">The five actions that matter most, with hours and what each improves. What fits into the first working day is marked.</p><p data-l="uk">П’ять найважливіших дій з годинами й тим, що кожна покращує. Позначено, що вміщується в перший робочий день.</p></div><div class="box"><div class="n">2</div><h3 data-l="en">Where you stand</h3><h3 data-l="uk">Де ви зараз</h3><p data-l="en">Each area of the project rated, and how the weak spots affect each other.</p><p data-l="uk">Оцінка кожного напряму проєкту і як слабкі місця впливають одне на одне.</p></div><div class="box"><div class="n">3</div><h3 data-l="en">Working list for developers</h3><h3 data-l="uk">Робочий список для розробників</h3><p data-l="en">Every finding: where it is, why it matters, how to fix it, with links to Unity documentation.</p><p data-l="uk">Кожна знахідка: де вона, чому це важливо, як виправити, з посиланнями на документацію Unity.</p></div><div class="box"><div class="n">4</div><h3 data-l="en">Device check</h3><h3 data-l="uk">Перевірка на пристроях</h3><p data-l="en">Frame time and memory on your Android devices (access by USB/adb), and build size, if the project builds.</p><p data-l="uk">Час кадру й пам’ять на ваших Android-пристроях (доступ по USB/adb) та розмір білда, якщо проєкт збирається.</p></div></div>
   <p class="mute" style="margin-top:20px;font-size:15px"><span data-l="en">For Unity 2019.4 and newer. If you want measurements on devices, you give access to your Android devices (USB/adb). iOS is not covered.</span><span data-l="uk">Для Unity 2019.4 і новіше. Якщо потрібні заміри на пристроях, ви надаєте доступ до своїх Android-пристроїв (USB/adb). iOS не охоплено.</span></p>
 <div class="cta"><a class="btn" href="#contact"><span data-l="en">Order an audit</span><span data-l="uk">Замовити аудит</span></a></div>
@@ -324,12 +324,12 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   </div>
   <details class="more"><summary><span data-l="en">Payment, terms and special cases</span><span data-l="uk">Оплата, умови та особливі випадки</span></summary><div style="padding-bottom:6px">
   <p class="mute" style="margin-top:16px;font-size:14px" data-l="en">Both audits include the full report with priorities and hour estimates, plus written answers to your questions for 14 days. The report is in English; Ukrainian on request. Order fixes within 14 days and 50% of the audit price is credited toward them. Not sure which size you are? Write me the number of scripts and the Assets folder size and I will tell you.</p><p class="mute" style="margin-top:16px;font-size:14px" data-l="uk">Обидва аудити включають повний звіт з пріоритетами та оцінкою годин і письмові відповіді на ваші питання протягом 14 днів. Звіт англійською; українською на запит. Замовите виправлення протягом 14 днів — 50 % ціни аудиту зарахую в їх оплату. Не впевнені, який у вас розмір? Напишіть кількість скриптів і розмір папки Assets, і я скажу.</p>
-  <div class="promo" data-l="en"><b>Re-check after fixes:</b> optional, paid at $25 per hour.</div>
-  <div class="promo" data-l="uk"><b>Повторна перевірка після виправлень:</b> за бажанням, $25 за годину.</div>
-  <div class="promo" data-l="en"><b>Project does not open?</b> I tell you. Then you choose: I repair the build at $25 per hour, only with your consent, or I refund the advance.</div>
-  <div class="promo" data-l="uk"><b>Проєкт не відкривається?</b> Я повідомляю. Далі ви обираєте: ремонт збірки по $25 за годину, лише за вашою згодою, або повернення авансу.</div>
-  <div class="promo" data-l="en"><b>Huge project?</b> Much bigger than the large tier? From $300, free estimate within 1 day.</div>
-  <div class="promo" data-l="uk"><b>Величезний проєкт?</b> Значно більший за великий? Від $300, безкоштовна оцінка за 1 день.</div>
+  <div class="promo" data-l="en"><b>Re-check after fixes:</b> optional, paid at the hourly rate above.</div>
+  <div class="promo" data-l="uk"><b>Повторна перевірка після виправлень:</b> за бажанням, за погодинною ставкою вище.</div>
+  <div class="promo" data-l="en"><b>Project does not open?</b> I tell you. Then you choose: I repair the build at the hourly rate, only with your consent, or I refund the advance.</div>
+  <div class="promo" data-l="uk"><b>Проєкт не відкривається?</b> Я повідомляю. Далі ви обираєте: ремонт збірки за погодинною ставкою, лише за вашою згодою, або повернення авансу.</div>
+  <div class="promo" data-l="en"><b>Huge project?</b> Much bigger than the large tier? Free estimate within 1 day, the price is agreed after it.</div>
+  <div class="promo" data-l="uk"><b>Величезний проєкт?</b> Значно більший за великий? Безкоштовна оцінка за 1 день, ціну узгоджуємо після неї.</div>
   <div class="promo" data-l="en"><b>Delivery:</b> up to 5 working days. <b>Payment:</b> 50% upfront by invoice to my sole proprietorship (FOP), the rest on delivery. Bank transfer (SWIFT), invoice in USD, bank fees on your side.</div>
   <div class="promo" data-l="uk"><b>Термін:</b> до 5 робочих днів. <b>Оплата:</b> 50% наперед за рахунком (інвойсом) на ФОП, решта після здачі. Банківський переказ (SWIFT), рахунок у USD, комісії банків з вашого боку.</div>
   <div class="promo" data-l="en">First pilots are free, in exchange for an honest review. The review can be anything, I do not dictate the rating.</div>
@@ -342,7 +342,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <h2 data-l="en">Two ways to go on</h2><h2 data-l="uk">Два шляхи далі</h2>
   <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
     <div class="box"><h3 data-l="en">Fix it yourself</h3><h3 data-l="uk">Виправити самим</h3><p data-l="en">The report and the raw data (JSON) are yours. Your team can work through the list. Written questions about the report are free for 14 days.</p><p data-l="uk">Звіт і сирі дані (JSON) належать вам. Ваша команда може пройти список сама. Письмові питання по звіту безкоштовні 14 днів.</p></div>
-    <div class="box"><h3 data-l="en">I fix it for you</h3><h3 data-l="uk">Я виправляю за вас</h3><p data-l="en">$25 per hour, in separate blocks you choose (UI, animations, shaders and so on), with a re-check afterwards. Order within 14 days and 50% of the audit price is credited toward the fixes.</p><p data-l="uk">$25 за годину, окремими блоками на ваш вибір (UI, анімації, шейдери тощо), з повторною перевіркою після. Замовите протягом 14 днів — 50 % ціни аудиту зарахую в оплату виправлень.</p></div>
+    <div class="box"><h3 data-l="en">I fix it for you</h3><h3 data-l="uk">Я виправляю за вас</h3><p data-l="en">Hourly, in separate blocks you choose (UI, animations, shaders and so on), with a re-check afterwards. Order within 14 days and 50% of the audit price is credited toward the fixes.</p><p data-l="uk">Погодинно, окремими блоками на ваш вибір (UI, анімації, шейдери тощо), з повторною перевіркою після. Замовите протягом 14 днів — 50 % ціни аудиту зарахую в оплату виправлень.</p></div>
   </div>
   <p class="mute" style="margin-top:16px;font-size:14px" data-l="en">No FPS guarantee: it depends on the device, the scenes and what you choose to fix.</p><p class="mute" style="margin-top:16px;font-size:14px" data-l="uk">Без гарантії FPS: вона залежить від пристрою, сцен і того, що ви вирішите виправити.</p>
 </div></section>
@@ -446,14 +446,14 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <details><summary><span data-l="en">Why is it so cheap? Do you have reviews?</span><span data-l="uk">Чому так дешево? Є відгуки?</span></summary>
     <p data-l="en">The tool does the main work, and I am building my first cases. I have no reviews yet. Instead there are sample reports on public projects, so you can judge the quality yourself.</p><p data-l="uk">Основну роботу робить інструмент, а я збираю перші кейси. Відгуків поки немає. Замість них є приклади звітів на відкритих проєктах, щоб ви самі оцінили якість.</p></details>
   <details><summary><span data-l="en">Do you fix the problems yourself?</span><span data-l="uk">Ви самі виправляєте проблеми?</span></summary>
-    <p data-l="en">If you want. Settings and assets: yes, as a separate service at $25 per hour. I do not rewrite code. You can also take the report and fix everything yourself, with no pressure.</p><p data-l="uk">Налаштування та ассети так, окремою послугою по $25 за годину. Код я не переписую. Можете також взяти звіт і виправити все самі, без тиску.</p></details>
+    <p data-l="en">If you want. Settings and assets: yes, as a separate hourly service. I do not rewrite code. You can also take the report and fix everything yourself, with no pressure.</p><p data-l="uk">Налаштування та ассети так, окремою погодинною послугою. Код я не переписую. Можете також взяти звіт і виправити все самі, без тиску.</p></details>
   <details><summary><span data-l="en">Are the hours in the report exact?</span><span data-l="uk">Години у звіті точні?</span></summary>
     <p data-l="en">No, they are approximate, in person-hours, to help you plan.</p><p data-l="uk">Ні, вони орієнтовні, у людино-годинах, щоб допомогти планувати.</p></details>
   <details><summary><span data-l="en">Do you offer a free trial or a partial audit?</span><span data-l="uk">Є безкоштовний пробний варіант або частковий аудит?</span></summary>
     <p data-l="en">No. One price per project size. Sample reports replace a trial.</p><p data-l="uk">Ні. Одна ціна за розмір проєкту. Замість пробного варіанта є приклади звітів.</p></details>
 </div></section>
 
-<footer><div class="in">© Unity Audit · Oleksii Chernov</div></footer>
+<footer><div class="in" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between"><span>© Unity Audit · Oleksii Chernov</span><span><a href="mailto:kolobok961@gmail.com">Email</a> · <a href="https://t.me/maymay2009" target="_blank" rel="noopener">Telegram</a> · <a href="https://www.linkedin.com/in/олексій-чернов-128299130/" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
 
 <script>
 (function(){
