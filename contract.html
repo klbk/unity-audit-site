@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}
+/* simple-first layer */
+body::after{content:"";position:absolute;inset:0 0 auto;height:640px;background:radial-gradient(ellipse 60% 60% at 70% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%);z-index:-1;pointer-events:none}
+.hero{padding-block:72px 64px}
+h1{font-size:clamp(34px,5.4vw,56px);max-width:13em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),#7ee0c3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub.big{font-size:19px;max-width:48ch;color:var(--fg);opacity:.82}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--fg)}
+.chip b{color:var(--accent)}
+.btn{transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px color-mix(in srgb,var(--accent) 35%,transparent)}
+.btn.lg{font-size:17px;padding:15px 26px;border-radius:10px}
+.mock{box-shadow:0 20px 60px -20px color-mix(in srgb,var(--accent) 40%,transparent)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;position:relative}
+.step .num{width:36px;height:36px;border-radius:50%;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);font:700 17px var(--head);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.step p{color:var(--mute);font-size:15px;margin:0}
+.box{border-radius:14px}
+.who{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;max-width:760px}
+.ava{flex:none;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#7ee0c3);color:var(--accent-fg);font:700 24px var(--head);display:flex;align-items:center;justify-content:center}
+.who p{margin:0 0 6px}
+details.more{border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-top:20px;background:var(--card)}
+details.more summary{padding:14px 0}
+details.more .promo{margin:0 0 12px}
+.deep{padding-block:56px 12px;text-align:center;border-top:1px solid var(--line);background:var(--bg2)}
+.deep .sub{margin-inline:auto}
+.deep-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.deep-nav a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mute);text-decoration:none;background:var(--card)}
+.deep-nav a:hover{color:var(--fg);border-color:var(--accent)}
+.navr .btn{padding:8px 14px;font-size:14px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.hero{padding-block:36px 44px}.who{flex-direction:column;align-items:flex-start}.sub.big{font-size:17px}}
+
+/* ===== redesign: light, Stripe/Linear/Vercel-inspired ===== */
+:root,:root[data-theme],:root:not([data-theme="dark"]){--bg:#fff;--bg2:#f6f7fb;--fg:#0a0f24;--mute:#56607a;--line:#e4e7f0;--card:#fff;--accent:#5b4bf5;--accent2:#00c2a8;--accent-fg:#fff;--ok:#12814f;--bad:#d93a3a;--warn:#9a6200;--warnbg:#fff2cc;color-scheme:light}
+body{font-size:17px}
+body::before,body::after{display:none}
+nav{background:rgba(255,255,255,.8)}
+.dot{background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.btn{background:linear-gradient(135deg,#5b4bf5,#7a5cff);border-radius:999px;box-shadow:0 8px 24px -8px rgba(91,75,245,.55);font-weight:600}
+.btn.ghost{background:#fff;color:var(--fg);border:1px solid var(--line);box-shadow:0 2px 8px rgba(10,15,36,.06)}
+.btn:hover{box-shadow:0 12px 30px -8px rgba(91,75,245,.65)}
+.btn.lg{padding:16px 30px;font-size:17px;border-radius:999px}
+.lang button[aria-pressed="true"]{background:var(--fg);color:#fff}
+.eyebrow{color:var(--accent);font-weight:600}
+h2{font-size:clamp(28px,4.2vw,44px);letter-spacing:-.025em}
+.hero2{position:relative;overflow:hidden;text-align:center;padding-block:72px 40px}
+.hero2 .mesh{position:absolute;inset:-20% -10% auto;height:640px;z-index:0;background:radial-gradient(40% 50% at 20% 30%,rgba(91,75,245,.28),transparent 70%),radial-gradient(35% 45% at 80% 20%,rgba(0,194,168,.25),transparent 70%),radial-gradient(40% 50% at 55% 60%,rgba(255,138,76,.22),transparent 70%);filter:blur(30px)}
+.hero2 .in{position:relative;z-index:1}
+.hero2 h1{font-size:clamp(38px,7vw,78px);line-height:1.04;letter-spacing:-.035em;max-width:14em;margin:20px auto 22px}
+.hero2 h1 em{font-style:normal;background:linear-gradient(90deg,#5b4bf5,#00b4a0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:rgba(255,255,255,.8);border-radius:999px;padding:7px 16px;font-size:14px;color:var(--fg);text-decoration:none;box-shadow:0 2px 8px rgba(10,15,36,.05)}
+.pill b{color:var(--accent)}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--mute);max-width:36em;margin:0 auto}
+.cta.c{justify-content:center;margin-top:30px}
+.fine{font-size:14px;color:var(--mute);margin:18px 0 0}
+.hero2 .mock{max-width:760px;margin:52px auto 0;text-align:left;border-radius:18px;box-shadow:0 40px 80px -30px rgba(91,75,245,.45),0 0 0 1px var(--line);transform:perspective(1400px) rotateX(4deg)}
+.mock .bar i{background:#d9dce6}
+.strip{background:var(--fg);color:#fff;padding-block:38px}
+.strip .in{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}.strip .cap{grid-column:1/-1;margin:8px 0 0;font-size:13.5px;color:#aab1c8}.strip .cap a{color:#a99bff}
+.strip .in{display:block}.strip .cases-t{margin:0 0 18px;font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#a99bff;text-align:center}
+.strip .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
+.stat .mt{display:inline-block;margin-bottom:6px;padding:2px 10px;border:1px solid rgba(255,255,255,.25);border-radius:99px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#cfd4e6}
+.strip .cap{text-align:center;margin:18px 0 0}
+.strip .deadline{margin:26px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);text-align:center;font-size:14px;color:#aab1c8}.strip .deadline b{color:#fff;font:700 18px var(--head);margin-right:4px}
+.optstep{margin-top:18px;border:2px dashed var(--line);border-radius:14px;padding:16px 20px;display:flex;gap:16px;align-items:flex-start}
+.optstep .num{flex:none;width:34px;height:34px;border-radius:50%;border:2px dashed var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+.optstep h3{margin:0 0 4px;font-size:17px}.optstep h3 em{font-style:normal;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--bg2);color:var(--mute);vertical-align:middle}.optstep p{margin:0;color:var(--mute);font-size:15px}
+.stat b{display:block;font:700 clamp(30px,4vw,46px)/1.1 var(--head);letter-spacing:-.02em;background:linear-gradient(90deg,#a99bff,#4ee3cd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat>span{font-size:14px;color:#aab1c8}
+section{padding-block:96px}
+.alt{background:var(--bg2);border:0}
+.box,.step,.who,details.more{border-radius:20px;box-shadow:0 1px 2px rgba(10,15,36,.04),0 12px 32px -16px rgba(10,15,36,.12)}
+.step{padding:30px}
+.step .num{width:44px;height:44px;background:linear-gradient(135deg,#5b4bf5,#7a5cff);color:#fff;font-size:19px}
+.box.hl{border:0;background:linear-gradient(160deg,#1a1650,#5b4bf5);color:#fff;box-shadow:0 30px 60px -24px rgba(91,75,245,.7)}
+.box.hl p,.box.hl .badge{color:#d7d3ff}
+.price{font-size:52px;letter-spacing:-.03em}
+.deep{background:var(--fg);color:#fff;border:0}
+.deep .sub{color:#aab1c8}.deep .eyebrow{color:#a99bff}
+.deep-nav a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#e6e9f5}
+.deep-nav a:hover{border-color:#a99bff;color:#fff}
+.sev.h{background:#fde8e8}.sev.m{background:#fff1d6}
+.f code{color:var(--accent)}
+.promo{border-style:solid;background:#fff}
+.final{background:linear-gradient(180deg,#fff,#eef0ff)}
+.ava{background:linear-gradient(135deg,#5b4bf5,#00c2a8)}
+@media (max-width:820px){.strip .in{grid-template-columns:1fr 1fr}section{padding-block:60px}.hero2{padding-block:44px 24px}.hero2 .mock{transform:none;margin-top:36px}.hero2 h1{font-size:clamp(34px,10vw,48px)}}
+
+/* hero background: dot grid, profiler graph, floating wireframe cubes */
+.bgfx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.bgfx .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(10,15,36,.16) 1.2px,transparent 1.3px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 50% 35%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 70% 80% at 50% 35%,#000 20%,transparent 75%)}
+.bgfx .prof{position:absolute;left:0;right:0;bottom:20px;width:100%;height:300px;opacity:.7}
+.bgfx .line{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 3.2s .3s ease-out forwards}
+.bgfx .area{opacity:0;animation:fadein 1.2s 2.2s forwards}
+.cube{position:absolute;width:74px;height:auto;opacity:.75;animation:float 9s ease-in-out infinite}
+.c1{left:7%;top:150px;transform:rotate(-12deg)}
+.c2{right:8%;top:120px;width:58px;animation-delay:-3s}
+.c3{left:15%;top:420px;width:44px;opacity:.4;animation-delay:-6s}
+.c4{right:14%;top:400px;width:84px;opacity:.28;animation-delay:-1.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+@keyframes float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -16px;rotate:6deg}}
+@media (max-width:820px){.cube.c3,.cube.c4{display:none}.cube{width:46px;opacity:.35}.c1{left:3%;top:120px}.c2{right:3%;top:110px;width:38px}.bgfx .prof{bottom:40px;height:160px}}
+@media (prefers-reduced-motion:reduce){.bgfx *{animation:none!important}.bgfx .line{stroke-dashoffset:0}.bgfx .area{opacity:1}}
+.rv{border:2px dashed var(--line);box-shadow:none;background:transparent}.rv .q{font:700 36px var(--head);color:var(--line);margin:0 0 6px}.rv .who2{font-size:14px;color:var(--mute)}.rv .who2 span{opacity:.7}
+
+.viz{max-width:1040px;margin:48px auto 0;text-align:left}
+.viz-t{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-align:center;margin:0 0 14px}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 30px 60px -30px rgba(91,75,245,.35)}
+.vc h4{font:600 16px var(--head);margin:0 0 14px}
+.vc p{font-size:13.5px;color:var(--mute);margin:14px 0 0;line-height:1.5}
+.vb{display:grid;grid-template-columns:44px 1fr auto;gap:8px;align-items:center;margin-bottom:8px;font-size:13px;color:var(--mute)}
+.vb i{display:block;height:14px;border-radius:7px}.vb b{color:var(--fg);font-weight:600}
+.vl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.vl li{display:flex;align-items:center;gap:10px}.vl li b{flex:none;width:24px;height:24px;border-radius:50%;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:12px}
+.vl em{margin-left:auto;font:600 11px var(--mono);font-style:normal;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.vl em.h{background:#fde8e8;color:#c93636}.vl em.m{background:#fff1d6;color:#8a5a00}
+.atlas{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}
+.atlas u{aspect-ratio:1;border-radius:3px;background:linear-gradient(135deg,#5b4bf5,#8d7bff)}.atlas u.e{background:#eceef6}
+.viz .fine{text-align:center}
+.vxgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.vx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.vx h4{margin:0 0 10px;font-size:15px}.vx p{margin:10px 0 0;font-size:13px;line-height:1.45;color:var(--mute)}
+.vx svg{width:100%;height:auto;display:block}.vx svg .vt{font:10px system-ui,sans-serif;fill:var(--mute)}.vx svg .vw{font:600 10px system-ui,sans-serif;fill:#fff}
+.vp{margin-bottom:10px}.vp>span{font-size:12px;color:var(--mute);display:block;margin-bottom:3px}.vp>div{display:flex;align-items:center;gap:8px;margin-bottom:3px}.vp i{display:block;height:10px;border-radius:5px;min-width:3px}.vp b{font-size:12px}
+.vleg{display:flex!important;gap:8px;align-items:center;margin:4px 0 0!important}.vleg i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.vcode{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 8px;overflow:auto;font:11px/1.55 ui-monospace,Menlo,monospace}
+.vcode code{display:block;white-space:pre;color:var(--fg)}.vcode u{text-decoration:none;display:inline-block;width:24px;color:var(--mute)}.vcode mark{background:color-mix(in srgb,var(--bad) 22%,transparent);color:inherit;border-radius:3px}
+.vb2{display:grid;grid-template-columns:110px 1fr 26px;gap:8px;align-items:center;margin-bottom:6px;font-size:12px}.vb2 i{display:block;height:10px;border-radius:5px;background:var(--accent)}.vb2 b{text-align:right}.vb3 .vb2{grid-template-columns:170px 1fr 36px}@media(max-width:520px){.vb3 .vb2{grid-template-columns:120px 1fr 36px}}
+.vtile{display:inline-block;width:calc(50% - 6px);margin:0 4px 8px 0;vertical-align:top;background:var(--bg2);border-radius:10px;padding:8px 10px}.vtile b{font-size:22px;display:block;color:var(--accent)}.vtile span{font-size:11px;color:var(--mute)}
+@media(max-width:700px){.vxgrid{grid-template-columns:minmax(0,1fr)}}.vx{min-width:0}
+
+a.stat{color:inherit;text-decoration:none;border-radius:14px;padding:8px;transition:background .15s}
+a.stat:hover{background:rgba(255,255,255,.07)}
+.stat strong small.gm{display:inline;font:500 14px var(--head);color:#aab1c8;margin-right:6px}.stat strong{display:block;font:600 16px var(--head);color:#fff;margin-top:2px}
+.stat>span{display:block;margin-top:4px}
+@media (max-width:820px){.vgrid{grid-template-columns:1fr}}
+.box.first{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}.box .start{margin:0 0 8px;color:var(--accent);font-weight:600;font-size:.9em}.tmap{display:grid;grid-template-columns:56fr 44fr;gap:3px;height:230px;margin-top:10px}.tmr{display:grid;grid-template-rows:67fr 33fr;gap:3px;min-height:0}.tm{display:flex;flex-direction:column;justify-content:flex-end;padding:8px 10px;border-radius:6px;color:#fff;min-width:0;overflow:hidden;line-height:1.25}.tm b{font-size:14px;overflow-wrap:anywhere}.tm .mb{font-size:12.5px;opacity:.92}.tm.t1{background:#5b4bf5}.tm.t2{background:#6b7280}.tm.t3{background:#0e8f7a}@media(max-width:480px){.tmap{height:250px}}.proto{margin:14px 0 0;padding-left:22px;max-width:760px;line-height:1.55}.proto li{margin:6px 0}</style></head><body>
+<title>Sample agreement and NDA · Unity Audit</title>
+<meta name="description" content="Unity game audit: why it is slow and heavy, what to fix first and how many hours it takes. Fixed price, NDA.">
+<meta property="og:type" content="website"><meta property="og:title" content="Unity Audit: why your game is slow and heavy"><meta property="og:description" content="Plain report in up to 5 working days from access and prepayment: what is wrong, what to fix first, how many hours. Fixed price, NDA.">
+<meta property="og:url" content="https://klbk.github.io/unity-audit-site/"><meta property="og:image" content="https://klbk.github.io/unity-audit-site/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="canonical" href="https://klbk.github.io/unity-audit-site/">
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: sticky nav, split hero with mock report, 3-step flow, scope grid, pricing, FAQ, CTA. Dark-first, one blue accent. */
+:root{--bg:#0b0e14;--bg2:#10141c;--fg:#eef1f6;--mute:#9aa4b5;--line:#222a37;--card:#131822;--accent:#4d9bff;--accent-fg:#04101f;--ok:#4cc38a;--bad:#ff6b6b;--warn:#f0b545;--warnbg:#2a2210;
+--font:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--head:'Space Grotesk','Inter',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fafbfc;--bg2:#f1f3f6;--fg:#10141b;--mute:#586374;--line:#dfe3ea;--card:#fff;--accent:#0a64d6;--accent-fg:#fff;--ok:#12814f;--bad:#c93636;--warn:#8a5a00;--warnbg:#fff2cc;color-scheme:light}}
+:root[data-theme="light"]{--bg:#fafbfc;--bg2:#f1f3f6;--fg:#10141b;--mute:#586374;--line:#dfe3ea;--card:#fff;--accent:#0a64d6;--accent-fg:#fff;--ok:#12814f;--bad:#c93636;--warn:#8a5a00;--warnbg:#fff2cc;color-scheme:light}
+*{box-sizing:border-box}
+body{overflow-wrap:break-word;hyphens:manual;line-height:1.6}
+p,li,small,summary{text-wrap:pretty}
+.box,.f,.promo,details p{overflow-wrap:break-word}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--font);padding-block:0 0}
+.in{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 17px var(--head);display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.navr{display:flex;align-items:center;gap:14px}
+.navr a.lnk{color:var(--mute);text-decoration:none;font-size:14px}
+.lang{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.lang button{font:inherit;font-size:13px;background:none;color:var(--mute);border:0;padding:5px 11px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-fg);font:600 15px var(--font);padding:12px 20px;border-radius:8px;text-decoration:none}
+.btn.ghost{background:none;color:var(--fg);border:1px solid var(--line)}
+section{padding-block:72px}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 12px}
+h1{font:700 clamp(30px,5vw,48px)/1.12 var(--head);letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance;max-width:16em}
+h2{font:700 clamp(24px,3.6vw,32px)/1.2 var(--head);letter-spacing:-.01em;margin:0 0 14px;text-wrap:balance;max-width:24em}
+.final h2{margin-inline:auto}
+h3{font:600 17px var(--head);margin:0 0 6px}
+p{margin:0 0 12px}
+.sub{color:var(--mute);font-size:17px;line-height:1.6;max-width:56ch;margin-bottom:18px}
+.mute{color:var(--mute)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:64px 72px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:22px;font:13px/1.4 var(--mono);color:var(--mute)}
+.trust span::before{content:"✓ ";color:var(--ok)}
+.trust span{white-space:nowrap}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px;min-width:0}
+.mock .bar{display:flex;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--mute);align-items:center}
+.mock .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.mock .bar b{margin-left:8px;font-weight:500}
+.f{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.f:last-child{border:0}
+.f .t{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.sev{font:500 11px var(--mono);padding:2px 7px;border-radius:4px;white-space:nowrap;flex:none}
+.f .t b{min-width:0;line-height:1.35}
+.sev.h{background:color-mix(in srgb,var(--bad) 18%,transparent);color:var(--bad)}
+.sev.m{background:color-mix(in srgb,var(--warn) 20%,transparent);color:var(--warn)}
+.f small{color:var(--mute);font-size:12.5px;line-height:1.5}
+.f code{font:12px var(--mono);color:var(--accent)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.grid5.checks{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.grid5.checks{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid5.checks{grid-template-columns:1fr}}.checks .ic{display:inline-flex;width:44px;height:44px;border-radius:12px;background:linear-gradient(160deg,#ece9ff,#dff7f3);color:var(--accent);align-items:center;justify-content:center;margin-bottom:12px}.checks .ic svg{width:24px;height:24px}
+.samples .box{display:flex;flex-direction:column}.samples .box .cta{margin-top:auto!important;padding-top:12px}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+.box .n{font:500 13px var(--mono);color:var(--accent);margin-bottom:10px}
+.box p{color:var(--mute);font-size:15px;line-height:1.55;margin:0}
+.box h3{line-height:1.3;text-wrap:balance}
+.box h3 small{font:400 12px var(--mono);color:var(--mute);display:block;margin-top:2px}
+.price{font:700 40px var(--head);font-variant-numeric:tabular-nums;margin:8px 0 4px}
+.price small{font:400 15px var(--font);color:var(--mute)}
+.box.hl{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.badge{font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.promo{margin-top:20px;border:1px dashed var(--line);border-radius:10px;padding:14px 18px;color:var(--mute)}
+.ph{background:var(--warnbg);color:var(--warn);border-radius:4px;padding:2px 8px;font:12px var(--mono);display:inline-block}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font:600 17px/1.4 var(--head);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--accent)}
+details[open] summary::after{content:"−"}
+details p{margin:10px 0 0;color:var(--mute);max-width:65ch}
+.final{text-align:center}
+.final .sub{margin-inline:auto}
+.final .cta{justify-content:center}
+footer{padding-block:28px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+table{border-collapse:collapse;width:100%;min-width:420px;margin-top:20px;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.list{padding-left:20px;display:flex;flex-direction:column;gap:8px;margin:20px 0 0;max-width:68ch}
+.promo b{color:var(--fg)}
+[data-l]{display:none}
+html[lang="en"] [data-l="en"],html[lang="uk"] [data-l="uk"]{display:revert}
+html[lang="en"] li[data-l="en"],html[lang="uk"] li[data-l="uk"]{display:list-item}
+html[lang="en"] td[data-l="en"],html[lang="uk"] td[data-l="uk"],html[lang="en"] th[data-l="en"],html[lang="uk"] th[data-l="uk"]{display:table-cell}
+html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inline}
+@media (max-width:820px){.grid5{grid-template-columns:1fr 1fr}.hero{grid-template-columns:1fr;padding-block:40px 48px}.grid3{grid-template-columns:1fr}section{padding-block:52px}.navr a.lnk{display:none}}
+</style>
+
+
+<nav><div class="in">
+  <a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span class="dot"></span>Unity Audit</a>
+  <div class="navr">
+    <a class="lnk" href="index.html#price"><span data-l="en">Pricing</span><span data-l="uk">Ціна</span></a>
+    <a class="lnk" href="index.html#details"><span data-l="en">Details &amp; tests</span><span data-l="uk">Деталі й тести</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="b-en" aria-pressed="true" type="button">EN</button>
+      <button id="b-uk" aria-pressed="false" type="button">УКР</button>
+    </div>
+    <a class="btn" href="index.html#contact"><span data-l="en">Order</span><span data-l="uk">Замовити</span></a>
+  </div>
+</div></nav>
+<main><section><style>.contract p{margin:0 0 12px;font-size:15px;line-height:1.55}.contract h3{margin:26px 0 10px}html[lang=en] div[data-l=uk].contract,html[lang=uk] div[data-l=en].contract{display:none}</style><div class="in"><p class="eyebrow" data-l="en">Documents</p><p class="eyebrow" data-l="uk">Документи</p><h2 data-l="en">Sample agreement and NDA</h2><h2 data-l="uk">Зразок договору й NDA</h2><p class="sub" data-l="en">A template, not legal advice: the fields in [brackets] are filled for each client. The confidentiality (NDA) terms are clause 3; deletion of your copy is clause 4. I can also sign your own NDA. For large amounts have a lawyer look at it once. The agreement and the acceptance act can be signed electronically.</p><p class="sub" data-l="uk">Це шаблон, а не юридична консультація: поля в [дужках] заповнюються для кожного клієнта. Умови конфіденційності (NDA) у п. 3; видалення вашої копії в п. 4. Можу підписати й ваш NDA. Для великих сум варто один раз показати юристу. Договір і акт приймання можна підписати електронно.</p><div data-l="en" class="contract"><p><b>Agreement No.</b> [number] <b>Date and place:</b> [date], [city]</p><p><b>Contractor:</b> [full name], sole proprietor (FOP), tax ID [RNOKPP], address [address], bank details [IBAN / SWIFT / bank / correspondent bank].</p><p><b>Client:</b> [company / name], reg. no. [number], address [address], represented by [name, position].</p><p><b>1. Scope.</b> The Contractor performs a read-only optimization audit of the Client's Unity project [name, Unity version] and delivers a report (HTML, in English; Ukrainian on request) covering: UI, code, textures, atlases, Addressables, models, audio, shaders and materials, particles, animation, scenes, project settings, and, where the project builds for Android, build size and a recording on an agreed device or emulator. The audit is offered for projects on Unity 2019.4 or newer; the project is audited on its own version and is not upgraded. Hours in the report are approximate estimates in person-hours, not a quote or a promise. The report is a technical recommendation, not a security, licensing or legal audit. Fixing settings and assets (not rewriting code) is a separate optional service ([25] USD/hour), agreed in writing (email is enough) before work starts, with its own access terms.</p><p><b>1a. Project does not open; re-check.</b> If the project does not open or build, the Contractor informs the Client, who chooses: repair of the build at [25] USD/hour (only with the Client's written consent) or refund of the advance. A re-check after fixes is optional and paid at [25] USD/hour.</p><p><b>1b. Fixes: proof and handover.</b> This clause applies only if the Client orders the optional fixes (clause 1), for a project that builds for Android. The Contractor makes the changes in its own copy of the project and sends the Client: two test builds (APK), "before" and "after"; the recorded measurement results for both; videos of the measurement runs; the raw profiler files; and the route written as steps, so that the Client can repeat the measurement on its own device. Measurement: the route (agreed in writing) is played by hand on an agreed device or emulator, 3 runs "before" and 3 runs "after", letting the device cool down between runs; all runs are shown. Results on other devices may differ, and clause 2 still applies. The changes to the project themselves (patch or archive of changed files) are handed over after the fixes are paid in full; until then the test builds are for testing only. These materials go only to the Client; clauses 3 and 4 apply to them and to the copy of the project, and the period in clause 4 then counts from the handover of the changes or the Client's written refusal to pay for them.</p><p><b>2. No performance guarantee.</b> The Contractor does not guarantee any specific FPS, memory or build-size improvement. The Contractor guarantees a complete check of the areas in clause 1 with due professional care. The Client decides whether and how to apply the recommendations.</p><p><b>3. Access and confidentiality (NDA).</b> The Client provides read-only access (repository, archive or copy) and confirms it has the right to do so. The Client should not provide personal data, passwords, keys or production secrets; if they are found, the Contractor will not use them and will tell the Client. The Contractor: (a) uses the project only for this audit; (b) runs the audit locally and does not send code or assets to any AI or cloud service; (c) does not disclose or publish any part of the project or the report; (d) does not use the report as a public example without the Client's written consent (an anonymized example needs consent too); (e) gives access only to itself, no subcontractors. Not confidential: information that is public, already known to the Contractor, or independently developed. Disclosure required by law or a court is allowed after notifying the Client where permitted. The obligations last [3] years after delivery. If the Client has its own NDA, the Contractor signs it in addition, if it does not contradict this agreement; on conflict, the stricter protection of the Client's data applies.</p><p><b>4. Data deletion.</b> Within [7] days after delivery the Contractor deletes all copies of the project (including caches, backups it controls and generated intermediate files) and confirms this in writing on request. The Contractor may keep: this agreement, invoices, acts and payment records (required by accounting and tax rules), and the tool (clause 8). A copy of the report is kept only if the Client agrees.</p><p><b>5. Delivery and acceptance.</b> The report is delivered within [5] working days after access is granted and the advance payment is received. The period stops while the Client does not give access or answers. After delivery the Contractor sends an Acceptance Certificate (act, see the template). The Client signs it or sends written objections within [5] working days. If there is neither, the services are deemed accepted. The audit is complete when the report covering clause 1 is delivered.</p><p><b>6. Revisions and questions.</b> For [14] days after delivery the Client may ask written questions about the report free of charge; the Contractor answers in writing within a reasonable time, not necessarily immediately. If the report contains a mistake made by the Contractor, the Contractor corrects it free of charge within [10] working days after a written notice during that period. Other changes or new scope are paid separately.</p><p><b>7. Price and payment.</b> If the Client orders fixes within [30] days after delivery, [50]% of the paid audit price is credited toward the payment for those fixes (not refunded in money, not above the cost of the fixes). Price: [150 / 300 / other] USD, fixed, in US dollars. Payment: [50]% advance on the invoice, the rest within [5] banking days after delivery [or, for the first 3 clients: 30% discount, 100% after delivery]. Payment is made by bank (SWIFT) transfer to the Contractor's account in the invoice. All bank and intermediary fees on the Client's side are paid by the Client (OUR); the Contractor receives the full invoice amount. Taxes in the Client's country, if any, are the Client's responsibility. If payment is late, the Contractor may pause work; late payment interest is [0.1]% per day, not above [10]% of the unpaid amount. <b>Refund:</b> the Contractor refunds the advance only if it cannot deliver the report at all; if the Client cancels earlier, the advance is returned minus the work already done. No refund if the result differs from the Client's expectations, but the Contractor gives a free explanation of the report. <i>For Ukrainian clients (residents): price in UAH, fixed at the amount in the invoice; settlements between residents are made in hryvnia only.</i></p><p><b>8. Intellectual property.</b> After full payment the Client owns the report and receives all rights to it, except as below. The Contractor keeps all rights to the audit tool, scripts, methods, templates and know-how, including those used or improved during this work, and gives the Client a non-exclusive license to use the tool's output inside the report. The Contractor receives no rights to the Client's project, code or assets. The Contractor may reuse generic knowledge and methods that contain no Client information. Third-party software (e.g. Unity) stays under its own licenses.</p><p><b>9. Liability.</b> The Contractor's total liability is limited to the amount paid for the audit. The Contractor is not liable for indirect or lost profit, or for changes the Client makes to the project based on the report. These limits do not apply to intentional misconduct or where the law does not allow limitation. The Client is responsible for backups of its project; the audit is read-only and does not change the project.</p><p><b>10. Force majeure.</b> A party is not liable for failure caused by circumstances beyond its control (war and hostilities, air raids, power or internet outages, natural disasters, government acts, sanctions). It must notify the other party in writing within [10] days, and the deadline moves by the duration of the event. If it lasts more than [60] days, either party may terminate; the Client pays for work done, the rest of the advance is refunded. A certificate from the Ukrainian Chamber of Commerce and Industry or another evidence is accepted.</p><p><b>11. Termination.</b> Either party may terminate by written notice. The Client pays for work done up to that date. Clauses 3, 4, 8, 9 and 12 survive termination.</p><p><b>12. Governing law and disputes.</b> Ukrainian law applies. The parties first try to settle by negotiation (30 days). Unsettled disputes: [courts of Ukraine at the Contractor's location / arbitration ICAC at the Ukrainian Chamber of Commerce and Industry / ICC arbitration, place [city], language English]. <i>[Choose one; see the lawyer notes — enforcement abroad depends on the client's country.]</i></p><p><b>13. General.</b> This is the whole agreement; changes in writing (email from the addresses below counts). The agreement may be signed electronically (qualified e-signature or a recognized e-sign service); the parties agree that such signatures are valid and equal to handwritten ones, and scans or electronic copies are valid. The agreement is made in English and Ukrainian; in a discrepancy the [English / Ukrainian] text prevails. The Client confirms it is not subject to sanctions that prohibit paying the Contractor. Contacts for notices: Contractor [email]; Client [email].</p><p><b>Contractor</b> ____________ <b>Client</b> ____________</p></div><div data-l="uk" class="contract"><p><b>Договір №</b> [номер] <b>Дата і місце:</b> [дата], [місто]</p><p><b>Виконавець:</b> [ПІБ], ФОП, РНОКПП [номер], адреса [адреса], банківські реквізити [IBAN / SWIFT / банк / банк-кореспондент].</p><p><b>Замовник:</b> [компанія / ПІБ], код [номер], адреса [адреса], в особі [ПІБ, посада].</p><p><b>1. Предмет.</b> Виконавець виконує аудит оптимізації Unity-проєкту Замовника [назва, версія Unity] з доступом лише на читання і передає звіт (HTML, англійською; українською на запит) за напрямами: UI, код, текстури, атласи, Addressables, моделі, звук, шейдери й матеріали, партикли, анімація, сцени, налаштування проєкту, а якщо проєкт збирається під Android, також розмір білда й запис на узгодженому пристрої чи емуляторі. Аудит виконується для проєктів на Unity 2019.4 і новіше; проєкт перевіряється на його власній версії та не оновлюється. Години у звіті — орієнтовна оцінка в людино-годинах, а не кошторис і не обіцянка. Звіт є технічною рекомендацією, а не аудитом безпеки, ліцензій чи юридичним висновком. Виправлення налаштувань та ассетів (без переписування коду) — окрема послуга за бажанням ([25] USD/год), яка погоджується письмово (достатньо листа на email) до початку робіт, з окремими умовами доступу.</p><p><b>1а. Проєкт не відкривається; повторна перевірка.</b> Якщо проєкт не відкривається чи не збирається, Виконавець повідомляє Замовника, який обирає: ремонт збірки за [25] USD/год (лише за письмовою згодою Замовника) або повернення авансу. Повторна перевірка після виправлень — за бажанням, [25] USD/год.</p><p><b>1б. Виправлення: доказ і передача.</b> Пункт діє, лише якщо Замовник замовляє виправлення за бажанням (п. 1), для проєкту, що збирається під Android. Виконавець вносить зміни у свою копію проєкту і передає Замовнику: дві тестові збірки (APK) — «до» і «після»; записані результати заміру для обох; відео прогонів заміру; сирі файли профайлера; маршрут, описаний кроками, щоб Замовник сам повторив замір на своєму пристрої. Замір: маршрут (погоджений письмово) проходиться вручну на узгодженому пристрої чи емуляторі, 3 прогони «до» і 3 «після», з остиганням пристрою між прогонами; показуються всі прогони. На інших пристроях результати можуть відрізнятися, п. 2 діє. Самі зміни в проєкт (patch або архів змінених файлів) передаються після повної оплати виправлень; доти тестові збірки — лише для перевірки. Ці матеріали передаються тільки Замовнику; на них і на копію проєкту поширюються пп. 3 і 4, а строк за п. 4 тоді рахується від передачі змін або письмової відмови Замовника їх оплатити.</p><p><b>2. Без гарантії продуктивності.</b> Виконавець не гарантує конкретного приросту FPS, зменшення пам’яті чи розміру білда. Виконавець гарантує повну перевірку напрямів з п. 1 із належною професійною ретельністю. Чи застосовувати рекомендації і як — вирішує Замовник.</p><p><b>3. Доступ і конфіденційність (NDA).</b> Замовник надає доступ лише на читання (репозиторій, архів чи копія) і підтверджує, що має на це право. Замовнику не слід передавати персональні дані, паролі, ключі чи робочі секрети; якщо їх виявлено, Виконавець їх не використовує і повідомляє Замовника. Виконавець: (а) використовує проєкт лише для цього аудиту; (б) виконує аудит локально і не передає код чи ассети в жодні ШІ або хмарні сервіси; (в) не розголошує і не публікує жодної частини проєкту чи звіту; (г) не використовує звіт як публічний приклад без письмової згоди Замовника (анонімізований приклад теж потребує згоди); (д) не залучає субпідрядників до проєкту. Не є конфіденційною інформація, яка є публічною, була відома Виконавцю раніше або створена ним самостійно. Розкриття за вимогою закону чи суду допускається з попереднім повідомленням Замовника, якщо це дозволено. Зобовʼязання діють [3] роки після здачі. Якщо у Замовника є власний NDA, Виконавець підписує його додатково, якщо він не суперечить цьому договору; у разі колізії застосовується суворіший захист даних Замовника.</p><p><b>4. Видалення даних.</b> Протягом [7] днів після здачі Виконавець видаляє всі копії проєкту (разом з кешами, резервними копіями під його контролем і проміжними файлами) та письмово підтверджує це на запит. Виконавець може зберегти: цей договір, рахунки, акти і платіжні документи (вимоги обліку та податків), а також інструмент (п. 8). Копія звіту зберігається лише за згодою Замовника.</p><p><b>5. Здача і приймання.</b> Звіт передається протягом [5] робочих днів після надання доступу і отримання авансу. Строк зупиняється, поки Замовник не надає доступ чи відповіді. Після здачі Виконавець надсилає Акт приймання-передачі. Замовник підписує його або надсилає письмові заперечення протягом [5] робочих днів. Якщо немає ні того, ні іншого, послуги вважаються прийнятими. Аудит вважається виконаним, коли переданий звіт за п. 1.</p><p><b>6. Доопрацювання і питання.</b> Протягом [14] днів після здачі Замовник може безкоштовно письмово ставити питання щодо звіту; Виконавець відповідає письмово в розумний строк, не обовʼязково одразу. Якщо у звіті є помилка Виконавця, він виправляє її безкоштовно протягом [10] робочих днів після письмового повідомлення в цей період. Інші зміни чи новий обсяг оплачуються окремо.</p><p><b>7. Ціна і оплата.</b> Якщо Замовник замовляє виправлення протягом [30] днів після здачі, [50] % сплаченої ціни аудиту зараховується в оплату цих виправлень (грошима не повертається і не перевищує вартості виправлень). Вартість: [150 / 300 / інша] USD, фіксована, у доларах США. Оплата: [50]% авансом за рахунком, решта протягом [5] банківських днів після здачі [або, для перших 3 клієнтів: знижка 30 %, 100 % після здачі]. Оплата банківським (SWIFT) переказом на рахунок Виконавця з рахунку. Усі комісії банків з боку Замовника та посередників сплачує Замовник (OUR); Виконавець отримує повну суму рахунку. Податки в країні Замовника, якщо є, сплачує Замовник. У разі прострочення Виконавець може призупинити роботу; пеня [0,1]% за день, не більше [10]% від неоплаченої суми. <b>Повернення:</b> аванс повертається, лише якщо Виконавець взагалі не може здати звіт; якщо Замовник відмовляється раніше — аванс повертається за вирахуванням виконаної роботи. Якщо результат відрізняється від очікувань Замовника, повернення немає, але Виконавець безкоштовно пояснює звіт. <i>Для українських замовників (резидентів): ціна в гривні, у сумі рахунку; розрахунки між резидентами — лише в гривні.</i></p><p><b>8. Інтелектуальна власність.</b> Після повної оплати Замовник стає власником звіту і отримує всі права на нього, окрім зазначеного нижче. Права на інструмент аудиту, скрипти, методики, шаблони і ноу-хау (включно з тими, що вдосконалені під час цієї роботи) залишаються за Виконавцем; Замовник отримує невиключну ліцензію на використання результатів інструменту в межах звіту. Виконавець не отримує жодних прав на проєкт, код чи ассети Замовника. Виконавець може повторно використовувати загальні знання і методи, що не містять інформації Замовника. Стороннє ПЗ (напр. Unity) залишається під власними ліцензіями.</p><p><b>9. Відповідальність.</b> Загальна відповідальність Виконавця обмежена сумою, сплаченою за аудит. Виконавець не відповідає за непрямі збитки та упущену вигоду, а також за зміни, які Замовник вносить у проєкт на підставі звіту. Ці обмеження не діють при умислі та там, де закон не дозволяє обмеження. Резервні копії проєкту — відповідальність Замовника; аудит лише читає проєкт і не змінює його.</p><p><b>10. Форс-мажор.</b> Сторона не відповідає за невиконання, спричинене непереборними обставинами (війна і бойові дії, повітряні тривоги, відключення світла чи інтернету, стихійні лиха, акти органів влади, санкції). Вона має письмово повідомити іншу сторону протягом [10] днів, а строк зсувається на тривалість обставин. Якщо вони тривають понад [60] днів, будь-яка сторона може розірвати договір; Замовник оплачує виконану роботу, решта авансу повертається. Приймається сертифікат Торгово-промислової палати України або інші докази.</p><p><b>11. Розірвання.</b> Будь-яка сторона може розірвати договір письмовим повідомленням. Замовник оплачує роботу, виконану на цю дату. Пункти 3, 4, 8, 9 і 12 діють і після розірвання.</p><p><b>12. Право і спори.</b> Застосовується право України. Сторони спершу намагаються врегулювати спір переговорами (30 днів). Невирішені спори: [суд за місцезнаходженням Виконавця / МКАС при ТПП України / арбітраж ICC, місце [місто], мова англійська]. <i>[Обрати одне; див. примітки юриста — виконання рішення за кордоном залежить від країни клієнта.]</i></p><p><b>13. Загальні положення.</b> Договір — повна домовленість; зміни письмово (лист з email-адрес нижче вважається письмовим). Договір може підписуватись електронно (кваліфікований електронний підпис або визнаний сервіс e-sign); сторони визнають такі підписи дійсними і рівними власноручним, а скани й електронні копії — дійсними. Договір складено англійською і українською; у разі розбіжностей переважає [англійський / український] текст. Замовник підтверджує, що не підпадає під санкції, які забороняють платити Виконавцю. Контакти для повідомлень: Виконавець [email]; Замовник [email].</p><p><b>Виконавець</b> ____________ <b>Замовник</b> ____________</p><h3>Notes for the Contractor (delete before sending) / Примітки для Виконавця (видалити перед відправкою)</h3><p>- <b>EN/УКР:</b> Check with an accountant: FOP group 3 annual income limit (tied to the minimum wage, changes yearly), VAT registration threshold, and when export income is recorded in UAH (NBU rate on the receipt date, to my knowledge). / Перевірте з бухгалтером: ліміт доходу ФОП 3 групи (прив’язаний до мінзарплати, змінюється щороку), поріг реєстрації платником ПДВ, курс НБУ для обліку доходу.</p><p>- <b>Currency rules:</b> NBU limits on settlement periods for foreign-currency export contracts (the term for services has changed several times) and the requirement to keep the contract and act — confirm the current rules with the bank or accountant. / Правила НБУ щодо строків розрахунків за експортом послуг змінювались — уточнюйте в банку/бухгалтера.</p><p>- <b>Export contract form:</b> a foreign-economic contract must be in writing (Law on Foreign Economic Activity); keep the signed contract, invoice and signed act together. / Зовнішньоекономічний договір має бути письмовим; зберігайте підписаний договір, рахунок і акт разом.</p><p>- <b>Arbitration vs court:</b> a court judgment from Ukraine is hard to enforce in many countries; arbitration under the New York Convention is usually easier but costs more. For 150–300 USD disputes, prepayment is the real protection. / Для сум 150–300 $ реальний захист — аванс.</p></div><p class="mute" data-l="en"><a href="index.html">← Back to the main page</a></p><p class="mute" data-l="uk"><a href="index.html">← На головну</a></p></div></section></main>
+<footer><div class="in" style="display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between"><span><a href="index.html">© Unity Audit</a> · Oleksii Chernov</span><span><a href="mailto:kolobok961@gmail.com">Email</a> · <a href="https://t.me/maymay2009" target="_blank" rel="noopener">Telegram</a> · <a href="https://www.linkedin.com/in/олексій-чернов-128299130/" target="_blank" rel="noopener">LinkedIn</a></span></div></footer>
+
+<script>
+(function(){
+  var h=document.documentElement;
+  function set(l){h.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.getElementById('b-uk').setAttribute('aria-pressed',l==='uk');try{localStorage.setItem('lang',l)}catch(e){}}
+  var s='en';try{s=localStorage.getItem('lang')||((navigator.language||'').indexOf('uk')===0?'uk':'en')}catch(e){}
+  set(s);
+  document.getElementById('b-en').onclick=function(){set('en')};
+  document.getElementById('b-uk').onclick=function(){set('uk')};
+})();
+
+
+// Analytics: GoatCounter (no cookies). Paste your site code between the quotes, e.g. 'unityaudit' for https://unityaudit.goatcounter.com ; empty = nothing is loaded.
+(function(){
+  var CODE='unityaudit';
+  if(!CODE)return;
+  var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';
+  g.setAttribute('data-goatcounter','https://'+CODE+'.goatcounter.com/count');
+  document.head.appendChild(g);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a||!window.goatcounter||!window.goatcounter.count)return;
+    var h=a.getAttribute('href')||'',ev=null;
+    if(h.indexOf('mailto:')===0)ev='click-email';else if(h.indexOf('t.me/')>-1)ev='click-telegram';else if(h.indexOf('linkedin.com')>-1)ev='click-linkedin';else if(h==='#contact')ev='click-order';
+    if(ev)window.goatcounter.count({path:ev,title:ev,event:true});
+  });
+})();
+</script>
+
+
+</body></html>
