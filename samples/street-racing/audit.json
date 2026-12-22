@@ -2,15 +2,15 @@
  "schema": "unity-audit/1",
  "tool": {
   "tool": "0.6.0",
-  "build": "9e51241",
-  "rules": "abf9c1f0",
-  "text": "Unity Audit 0.6.0 (9e51241), rules abf9c1f0"
+  "build": "72b93c8",
+  "rules": "369cb668",
+  "text": "Unity Audit 0.6.0 (72b93c8), rules 369cb668"
  },
  "technical": {
   "tool": "0.6.0",
-  "toolBuild": "9e51241",
-  "rules": "abf9c1f0",
-  "date": "2026-12-22 21:02 UTC",
+  "toolBuild": "72b93c8",
+  "rules": "369cb668",
+  "date": "2026-12-22 23:34 UTC",
   "unityProject": "2020.3.49f1",
   "unityEditor": "2020.3.49f1",
   "mode": "with the Unity editor",
@@ -19,14 +19,14 @@
   "measuredOn": "not measured (static audit)",
   "os": "Darwin arm64",
   "python": "3.12.15",
-  "projectFingerprint": "122a93db89c5",
+  "projectFingerprint": "0b1133152989",
   "coverage": {
-   "contentFiles": 273,
-   "read": 273,
+   "contentFiles": 272,
+   "read": 272,
    "notRead": 0,
    "lfsPointers": 0,
    "binaryWithoutMeta": 0,
-   "scriptsReviewed": 19
+   "scriptsReviewed": 20
   },
   "preliminary": false
  },
@@ -34,7 +34,7 @@
   "categories": {
    "scripts": {
     "own": 20,
-    "third": 2,
+    "third": 1,
     "mb": 0.0,
     "formats": {}
    },
@@ -116,14 +116,14 @@
   "packagesThirdParty": 0,
   "addressablesGroups": 0,
   "coverage": {
-   "contentFiles": 273,
-   "read": 273,
+   "contentFiles": 272,
+   "read": 272,
    "notRead": 0,
    "lfsPointers": 0,
    "binaryWithoutMeta": 0,
-   "scriptsReviewed": 19
+   "scriptsReviewed": 20
   },
-  "fingerprint": "122a93db89c5"
+  "fingerprint": "0b1133152989"
  },
  "title": "Street Racing: Unity audit",
  "project": {
@@ -136,11 +136,11 @@
   "targets": "Android",
   "platform": "mobile",
   "platformSource": "argument",
-  "minDevice": "Android: API 19+, ARMv7"
+  "minDevice": "Android: API 22+, ARMv7"
  },
  "totals": {
-  "findings": 58,
-  "records": 58,
+  "findings": 62,
+  "records": 62,
   "hours": 11.0,
   "hoursWork": 11.0,
   "hoursOverhead": 4.0,
@@ -154,7 +154,7 @@
  "confidence": {
   "high": 18,
   "medium": 27,
-  "check": 13
+  "check": 17
  },
  "areas": {
   "ui": {
@@ -165,7 +165,7 @@
   "code": {
    "grade": "fair",
    "warnings": 20,
-   "notes": 4
+   "notes": 8
   },
   "textures": {
    "grade": "good",
@@ -215,7 +215,9 @@
    "rules": [
     "animator-on-ui",
     "coroutine-in-hot",
-    "string-in-hot"
+    "string-in-hot",
+    "find-in-hot",
+    "log-in-hot"
    ]
   },
   {
@@ -226,8 +228,8 @@
    ]
   },
   {
-   "en": "The recording has spikes up to 828 ms against a typical 33.0 ms: players feel these as stutters.",
-   "uk": "У записі є піки до 828 мс при типових 33.0 мс: гравець відчуває їх як фризи.",
+   "en": "The recording has spikes up to 60 ms against a typical 12.8 ms: players feel these as stutters.",
+   "uk": "У записі є піки до 60 мс при типових 12.8 мс: гравець відчуває їх як фризи.",
    "rules": []
   }
  ],
@@ -236,98 +238,204 @@
   "where": "development build",
   "scene": "Assets/Scenes/Menu Scene.unity",
   "seconds": 120,
+  "frameLimitOff": true,
   "unityEditor": "2020.3.49f1",
-  "device": "LGE LG-H872, Adreno (TM) 530",
+  "device": "Google sdk_gphone64_arm64, Android Emulator OpenGL ES Translator (Apple M4)",
   "metrics": {
    "mainThreadMs": {
-    "median": 32.96,
-    "p95": 50.95,
-    "max": 828.15,
-    "samples": 3558
+    "median": 12.77,
+    "p95": 16.15,
+    "max": 60.37,
+    "samples": 10922
    },
    "drawCalls": {
-    "median": 114,
-    "p95": 116,
-    "max": 158,
-    "samples": 3558
+    "median": 52,
+    "p95": 113,
+    "max": 151,
+    "samples": 10922
    },
    "batches": {
-    "median": 64,
-    "p95": 64,
-    "max": 73,
-    "samples": 3558
+    "median": 39,
+    "p95": 65,
+    "max": 70,
+    "samples": 10922
    },
    "setPassCalls": {
-    "median": 14,
-    "p95": 17,
-    "max": 19,
-    "samples": 3558
+    "median": 21,
+    "p95": 29,
+    "max": 32,
+    "samples": 10922
    },
    "triangles": {
-    "median": 38797,
-    "p95": 39919,
-    "max": 54376,
-    "samples": 3558
+    "median": 14180,
+    "p95": 39143,
+    "max": 51182,
+    "samples": 10922
    },
    "gcAllocBytes": {
-    "median": 2082,
-    "p95": 2490,
-    "max": 298686,
-    "samples": 3558
+    "median": 2494,
+    "p95": 2522,
+    "max": 1181854,
+    "samples": 10922
    },
    "usedMemoryMB": {
-    "median": 96.74,
-    "p95": 97.87,
-    "max": 99.85,
-    "samples": 3558
+    "median": 74.88,
+    "p95": 76.38,
+    "max": 77.47,
+    "samples": 10922
    }
   },
   "sceneLoads": [
    {
     "scene": "Assets/Scenes/Menu Scene.unity",
-    "loadMs": 198.89,
-    "usedMemoryMB": 41.08
+    "loadMs": 35.18,
+    "usedMemoryMB": 43.21
    },
    {
     "scene": "Assets/Scenes/Game Scene.unity",
-    "loadMs": 334.78,
-    "usedMemoryMB": 43.42
+    "loadMs": 93.51,
+    "usedMemoryMB": 47.84
    }
   ],
   "byScene": [
    {
-    "scene": "Menu Scene",
-    "frames": 232,
-    "median": 17,
-    "p95": 26.98,
-    "max": 197.9,
-    "memoryMB": 88.63
-   },
-   {
     "scene": "Game Scene",
-    "frames": 3326,
-    "median": 33.29,
-    "p95": 51.24,
-    "max": 828.15,
-    "memoryMB": 96.76
+    "frames": 10922,
+    "median": 12.77,
+    "p95": 16.15,
+    "max": 60.37,
+    "memoryMB": 74.88
    }
   ],
-  "spikes": [
+  "spikes": []
+ },
+ "build": {
+  "audit": "build",
+  "target": "Android",
+  "succeeded": true,
+  "applicationId": "com.test.streetracing",
+  "player": "/var/folders/yb/hsxpflgj0gl0hfwnz4rrc5bw0000gn/T/tmp.EZWpI5hnGf/audit.apk",
+  "totalMB": 164.9,
+  "fileMB": 26.7,
+  "seconds": 114.0,
+  "scenes": 2,
+  "byTypeMB": {
+   "Texture2D": 17.1,
+   "Mesh": 3.27,
+   "Shader": 1.69,
+   "Font": 0.41,
+   "MonoBehaviour": 0.1,
+   "MonoScript": 0.07,
+   "RectTransform": 0.03,
+   "Sprite": 0.03,
+   "Material": 0.03,
+   "GameObject": 0.02
+  },
+  "largest": [
    {
-    "atSeconds": 5.27,
-    "scene": "Game Scene",
-    "ms": 828.15,
-    "gcAllocBytes": 298686
+    "path": "Assets/Textures & Images/keysFormation2.png",
+    "MB": 3.53
    },
    {
-    "atSeconds": 3.7,
-    "scene": "Menu Scene",
-    "ms": 197.9,
-    "gcAllocBytes": 5120
+    "path": "Assets/Textures & Images/keysFormation1.png",
+    "MB": 3.53
+   },
+   {
+    "path": "Assets/Course Library/_Source_Files/Textures/PolygonPrototype_Texture_01.png",
+    "MB": 2.67
+   },
+   {
+    "path": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Textures/texture.png",
+    "MB": 2.67
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Shaders/PostProcessing/UberPost.shader",
+    "MB": 1.18
+   },
+   {
+    "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+    "MB": 1.03
+   },
+   {
+    "path": "Assets/BrokenVector/LowPolyRoadPack/Models/Highway Cross Freeway.dae",
+    "MB": 0.69
+   },
+   {
+    "path": "Assets/BrokenVector/LowPolyRoadPack/Models/Highway Bridge 1.dae",
+    "MB": 0.47
+   },
+   {
+    "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+    "MB": 0.34
+   },
+   {
+    "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+    "MB": 0.33
+   },
+   {
+    "path": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/shark monster truck.fbx",
+    "MB": 0.33
+   },
+   {
+    "path": "Assets/Textures & Images/arrow-white-png-download.png",
+    "MB": 0.3
+   },
+   {
+    "path": "Assets/TextMesh Pro/Fonts/ARIAL SDF.asset",
+    "MB": 0.26
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/SMAA/AreaTex.tga",
+    "MB": 0.26
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium01.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium05.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Large02.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Thin01.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium03.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium06.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium04.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Thin02.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Medium02.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Packages/com.unity.render-pipelines.universal/Textures/FilmGrain/Large01.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Assets/BrokenVector/LowPolyRoadPack/Models/Highway Bridge 2.dae",
+    "MB": 0.22
    }
-  ]
+  ],
+  "addressables": false,
+  "errors": []
  },
- "build": null,
  "rules": {
   "model-unused-rig": {
    "title": "Rig on models that do not animate",
@@ -440,6 +548,14 @@
   "string-in-hot": {
    "maybeOnPurpose": "a guarded branch that runs rarely",
    "maybeOnPurposeUk": "гілка під умовою, що виконується рідко"
+  },
+  "find-in-hot": {
+   "maybeOnPurpose": "a guarded call that runs once per object, not per frame",
+   "maybeOnPurposeUk": "виклик під умовою, що виконується раз на об'єкт, а не щокадру"
+  },
+  "dont-destroy-leak": {
+   "maybeOnPurpose": "the scene with this object is loaded only once",
+   "maybeOnPurposeUk": "сцена з цим об'єктом завантажується лише раз"
   },
   "get-component-in-hot": {
    "maybeOnPurpose": "a cached result or a guarded call",
@@ -979,6 +1095,54 @@
    "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
    "confidence": "medium",
    "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "find-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/FtlDriver.cs:24",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Find once in Awake/Start and keep the reference (or inject it).",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Знайти один раз в Awake/Start і зберегти посилання (або передати ззовні).",
+   "confidence": "check",
+   "evidence": "Find* call inside Update-like methods (pattern in code): Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Find once in Awake/Start and keep the reference (or inject it)"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "log-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/FtlDriver.cs:24",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Remove it or wrap in [Conditional(\"UNITY_EDITOR\")] / a logging helper.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Прибрати або обгорнути в [Conditional(\"UNITY_EDITOR\")] / хелпер логування.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Remove it or wrap in [Conditional(\"UNITY_EDITOR\")] / a logging helper"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "log-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/FtlDriver.cs:27",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Remove it or wrap in [Conditional(\"UNITY_EDITOR\")] / a logging helper.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Прибрати або обгорнути в [Conditional(\"UNITY_EDITOR\")] / хелпер логування.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Remove it or wrap in [Conditional(\"UNITY_EDITOR\")] / a logging helper"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "dont-destroy-leak",
+   "severity": "info",
+   "where": "Assets/Scripts/FtlDriver.cs:15",
+   "message": "DontDestroyOnLoad with no check for an existing copy in this file: if the scene that holds this object is loaded more than once, each load adds one that never goes away. Often fine (the scene is loaded once, or the guard is elsewhere). Ask the programmer whether this scene is loaded once; if not, keep a static Instance and destroy the newcomer.",
+   "owner": "Developer",
+   "messageUk": "DontDestroyOnLoad без перевірки наявної копії в цьому файлі: якщо сцена з цим об'єктом завантажується більше разу, кожне завантаження додає ще один, що не зникає. Часто це нормально (сцена вантажиться один раз або захист є деінде). Спитати програміста, чи сцена вантажиться один раз; якщо ні — тримати статичний Instance і знищувати новачка.",
+   "confidence": "check",
+   "evidence": "DontDestroyOnLoad in a script with no Instance/duplicate check (pattern in code): DontDestroyOnLoad with no check for an existing copy in this file: if the scene that holds this object is loaded more than once, each load adds one that never goes away. Often fine (the scene is loaded once, or the guard is elsewhere). Ask the programmer whether this scene is loaded once; if not, keep a static Instance and destroy the newcomer"
   },
   {
    "area": "code",

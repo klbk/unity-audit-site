@@ -1,10 +1,10 @@
 # Fixes protocol / Протокол правок: Street Racing: Unity audit
 
-Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
+Generated from the audit data. Unity Audit 0.6.0 (72b93c8), rules 369cb668
 
 ## EN: pull request description (template)
 
-**What changed:** 15 finding groups (rules): Animators on UI, Many enabled cameras, coroutine-in-hot, get-component-in-hot, Full PBR shaders on mobile, Heavy mesh colliders, Rig on models that do not animate, Mono instead of IL2CPP on mobile, No ARM64 for Android, Long shadow distance on mobile, HDR on mobile, Static references to Unity objects, ….
+**What changed:** 18 finding groups (rules): Animators on UI, Many enabled cameras, coroutine-in-hot, dont-destroy-leak, find-in-hot, get-component-in-hot, log-in-hot, Full PBR shaders on mobile, Heavy mesh colliders, Rig on models that do not animate, Mono instead of IL2CPP on mobile, No ARM64 for Android, ….
 **Why:** each commit names the finding it fixes (ID from `findings.csv`).
 **Before / after numbers:** <paste the measurements: frame time, memory, build size, with the device or emulator named>.
 **How to roll back:** `git revert <commit>` for one fix, or `git reset --hard unity-audit-before` to return to the state you gave me.
@@ -22,7 +22,7 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 - [ ] Smoke checklist: the project opens; it builds for each target platform; the game starts; main scene loads; save and load work; no new errors in the console.
 - [ ] You merge the PR (or apply the patch) and sign the acceptance act; my copy is deleted after 7 days.
 
-### Files to be touched (31)
+### Files to be touched (32)
 
 - `Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car blue.fbx`
 - `Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car brown.fbx`
@@ -51,6 +51,7 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 - `Assets/Scenes/Render Pipeline/UniversalRenderPipelineAsset_Renderer.asset`
 - `Assets/Scripts/LapsManager.cs`
 - `Assets/Scripts/HighscoreController.cs`
+- `Assets/Scripts/FtlDriver.cs`
 - `Assets/Scripts/MenuController.cs`
 - `Assets/Scripts/UIManager.cs`
 - `Assets/Scripts/Vehicles/JumpyController.cs`
@@ -75,7 +76,7 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 
 ## УКР: опис pull request (шаблон)
 
-**Що змінено:** груп знахідок (правил): 15.
+**Що змінено:** груп знахідок (правил): 18.
 **Навіщо:** кожен коміт називає знахідку, яку виправляє (ID з `findings.csv`).
 **Цифри до / після:** <вставити заміри: час кадру, памʼять, розмір збірки, із зазначенням пристрою чи емулятора>.
 **Як відкотити:** `git revert <коміт>` для однієї правки або `git reset --hard unity-audit-before`, щоб повернутися до стану, який ви мені передали.

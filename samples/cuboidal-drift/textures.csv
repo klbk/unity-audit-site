@@ -1,0 +1,39 @@
+path,source_w,source_h,imported_w,imported_h,format,bpp,estimated_mb,mipmaps,read_write,sprite,used_by,file_kb,platform
+"Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Textures/Polyverse Skies - Blue Sky.png",12288,2048,2048,341,Uncompressed,32,2.664,0,0,0,3,2004,Android
+"Assets/AppLogo/desktopLogo.png",1024,1024,1024,1024,ASTC 6x6,3.56,0.592,1,0,0,0,600,Android
+"Assets/AppLogo/logo.png",1024,1024,1024,1024,ASTC 6x6,3.56,0.592,1,0,0,0,654,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Ridged_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,11,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Plain_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,5,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Plain.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,4,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Outline_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,6,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Ridged.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,10,Android
+"Assets/Joystick Pack/Sprites/Horizontal Backgrounds/Horizontal_Outline.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,1,5,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Plain.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,7,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Ridged_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,24,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,5,10,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Plain_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,8,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Ridged.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,23,Android
+"Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,11,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Plain.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,4,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Ridged_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,13,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Plain_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,5,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Outline.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,1,5,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Ridged.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,12,Android
+"Assets/Joystick Pack/Sprites/Vertical Backgrounds/Vertical_Outline_Arrows.png",512,512,512,512,ASTC 6x6,3.56,0.111,0,0,1,0,6,Android
+"Assets/AppLogo/logo432.png",423,432,423,432,ASTC 6x6,3.56,0.103,1,0,0,0,128,Android
+"Assets/AppLogo/SplashScreenVirejLogo.png",512,184,512,184,ASTC 6x6,3.56,0.040,0,0,1,0,8,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Outline.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,0,5,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Plain_Arrows.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,0,4,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Plain.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,4,3,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Ridged.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,0,9,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Outline_Arrows.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,0,5,Android
+"Assets/Joystick Pack/Sprites/Handles/Handle_Ridged_Arrows.png",257,256,257,256,ASTC 6x6,3.56,0.028,0,0,1,0,10,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - BannerEnd.psd",20,36,20,36,Uncompressed,32,0.003,0,0,0,0,29,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - BannerBegin.psd",20,36,20,36,Uncompressed,32,0.003,0,0,0,0,29,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - Logo.png",40,20,32,16,Uncompressed,32,0.002,0,0,0,0,4,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - IconEdit.psd",18,18,18,18,Uncompressed,32,0.001,0,0,0,0,26,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - IconHelp.psd",18,18,18,18,Uncompressed,32,0.001,0,0,0,0,26,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - CategoryBegin.psd",10,18,10,18,Uncompressed,32,0.001,0,0,0,0,22,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - CategoryEnd.psd",10,18,10,18,Uncompressed,32,0.001,0,0,0,0,22,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - BannerMiddle.psd",1,36,1,36,Uncompressed,32,0.000,0,0,0,0,29,Android
+"Assets/BOXOPHOBIC/Utils/Resources/Boxophobic - CategoryMiddle.psd",1,18,1,18,Uncompressed,32,0.000,0,0,0,0,22,Android
