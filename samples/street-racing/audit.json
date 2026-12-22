@@ -1,0 +1,1127 @@
+{
+ "schema": "unity-audit/1",
+ "tool": {
+  "tool": "0.6.0",
+  "build": "9e51241",
+  "rules": "abf9c1f0",
+  "text": "Unity Audit 0.6.0 (9e51241), rules abf9c1f0"
+ },
+ "technical": {
+  "tool": "0.6.0",
+  "toolBuild": "9e51241",
+  "rules": "abf9c1f0",
+  "date": "2026-12-22 21:02 UTC",
+  "unityProject": "2020.3.49f1",
+  "unityEditor": "2020.3.49f1",
+  "mode": "with the Unity editor",
+  "platform": "mobile",
+  "targets": "Android",
+  "measuredOn": "not measured (static audit)",
+  "os": "Darwin arm64",
+  "python": "3.12.15",
+  "projectFingerprint": "122a93db89c5",
+  "coverage": {
+   "contentFiles": 273,
+   "read": 273,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 19
+  },
+  "preliminary": false
+ },
+ "inventory": {
+  "categories": {
+   "scripts": {
+    "own": 20,
+    "third": 2,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "scenes": {
+    "own": 3,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "prefabs": {
+    "own": 91,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "materials": {
+    "own": 14,
+    "third": 2,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "shaders": {
+    "own": 1,
+    "third": 17,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "textures": {
+    "own": 11,
+    "third": 1,
+    "mb": 0.6,
+    "formats": {
+     "png": 11,
+     "jpg": 1
+    }
+   },
+   "models": {
+    "own": 97,
+    "third": 0,
+    "mb": 9.0,
+    "formats": {
+     "dae": 77,
+     "fbx": 20
+    }
+   },
+   "animations": {
+    "own": 6,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "animators": {
+    "own": 6,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "audio": {
+    "own": 0,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "fonts": {
+    "own": 0,
+    "third": 2,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "asmdef": {
+    "own": 0,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   }
+  },
+  "otherFiles": 23,
+  "packages": 44,
+  "packagesThirdParty": 0,
+  "addressablesGroups": 0,
+  "coverage": {
+   "contentFiles": 273,
+   "read": 273,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 19
+  },
+  "fingerprint": "122a93db89c5"
+ },
+ "title": "Street Racing: Unity audit",
+ "project": {
+  "unityEditor": "2020.3.49f1",
+  "unityProject": "2020.3.49f1",
+  "framework": "ugui",
+  "frameworkSource": "profile",
+  "assetsLoader": null,
+  "unityProfile": "2020.3.49f1",
+  "targets": "Android",
+  "platform": "mobile",
+  "platformSource": "argument",
+  "minDevice": "Android: API 19+, ARMv7"
+ },
+ "totals": {
+  "findings": 58,
+  "records": 58,
+  "hours": 11.0,
+  "hoursWork": 11.0,
+  "hoursOverhead": 4.0,
+  "hoursTotal": 15.0,
+  "hoursRange": [
+   12.0,
+   19.0
+  ]
+ },
+ "howToRead": "Unit: a finding is one rule on one object; totals.findings, confidence and areas count findings, records = length of the findings list, hours = the estimate shown in the HTML. A rule that fires 20+ times is one record per rule and folder (count, examples, fullList = key in findings_full.json with every file). Advice and maybeOnPurpose are said once per rule in rules. areas = grade per area; links = connections between weak spots; findings = every finding (area, rule, severity, cost, where, message); rules = why/fix/doc per rule. Static findings are candidates: confirm with a device profile before large changes.",
+ "confidence": {
+  "high": 18,
+  "medium": 27,
+  "check": 13
+ },
+ "areas": {
+  "ui": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "code": {
+   "grade": "fair",
+   "warnings": 20,
+   "notes": 4
+  },
+  "textures": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "models": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 17
+  },
+  "audio": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "shaders": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 1
+  },
+  "particles": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "animation": {
+   "grade": "fair",
+   "warnings": 6,
+   "notes": 0
+  },
+  "scenes": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 4
+  },
+  "settings": {
+   "grade": "fair",
+   "warnings": 2,
+   "notes": 4
+  }
+ },
+ "links": [
+  {
+   "en": "UI itself is in reasonable shape, but problems in animation cancel that out: UI frame time depends on what drives the UI.",
+   "uk": "Сам UI в порядку, але його підводять анімації: час кадру UI залежить від того, що ним керує.",
+   "rules": [
+    "animator-on-ui",
+    "coroutine-in-hot",
+    "string-in-hot"
+   ]
+  },
+  {
+   "en": "The recording shows 2 KB of garbage allocated in a typical frame; the code review lists 16 per-frame allocation places to start with.",
+   "uk": "Запис показує 2 КБ сміття за типовий кадр; ревью коду показує 16 місць покадрових алокацій, почати з них.",
+   "rules": [
+    "string-in-hot"
+   ]
+  },
+  {
+   "en": "The recording has spikes up to 828 ms against a typical 33.0 ms: players feel these as stutters.",
+   "uk": "У записі є піки до 828 мс при типових 33.0 мс: гравець відчуває їх як фризи.",
+   "rules": []
+  }
+ ],
+ "runtime": {
+  "audit": "runtime",
+  "where": "development build",
+  "scene": "Assets/Scenes/Menu Scene.unity",
+  "seconds": 120,
+  "unityEditor": "2020.3.49f1",
+  "device": "LGE LG-H872, Adreno (TM) 530",
+  "metrics": {
+   "mainThreadMs": {
+    "median": 32.96,
+    "p95": 50.95,
+    "max": 828.15,
+    "samples": 3558
+   },
+   "drawCalls": {
+    "median": 114,
+    "p95": 116,
+    "max": 158,
+    "samples": 3558
+   },
+   "batches": {
+    "median": 64,
+    "p95": 64,
+    "max": 73,
+    "samples": 3558
+   },
+   "setPassCalls": {
+    "median": 14,
+    "p95": 17,
+    "max": 19,
+    "samples": 3558
+   },
+   "triangles": {
+    "median": 38797,
+    "p95": 39919,
+    "max": 54376,
+    "samples": 3558
+   },
+   "gcAllocBytes": {
+    "median": 2082,
+    "p95": 2490,
+    "max": 298686,
+    "samples": 3558
+   },
+   "usedMemoryMB": {
+    "median": 96.74,
+    "p95": 97.87,
+    "max": 99.85,
+    "samples": 3558
+   }
+  },
+  "sceneLoads": [
+   {
+    "scene": "Assets/Scenes/Menu Scene.unity",
+    "loadMs": 198.89,
+    "usedMemoryMB": 41.08
+   },
+   {
+    "scene": "Assets/Scenes/Game Scene.unity",
+    "loadMs": 334.78,
+    "usedMemoryMB": 43.42
+   }
+  ],
+  "byScene": [
+   {
+    "scene": "Menu Scene",
+    "frames": 232,
+    "median": 17,
+    "p95": 26.98,
+    "max": 197.9,
+    "memoryMB": 88.63
+   },
+   {
+    "scene": "Game Scene",
+    "frames": 3326,
+    "median": 33.29,
+    "p95": 51.24,
+    "max": 828.15,
+    "memoryMB": 96.76
+   }
+  ],
+  "spikes": [
+   {
+    "atSeconds": 5.27,
+    "scene": "Game Scene",
+    "ms": 828.15,
+    "gcAllocBytes": 298686
+   },
+   {
+    "atSeconds": 3.7,
+    "scene": "Menu Scene",
+    "ms": 197.9,
+    "gcAllocBytes": 5120
+   }
+  ]
+ },
+ "build": null,
+ "rules": {
+  "model-unused-rig": {
+   "title": "Rig on models that do not animate",
+   "why": "Adds an Animator and data that nothing uses.",
+   "fix": "Set Animation Type to None.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/FBXImporter-Rig.html",
+   "cost": "size",
+   "changesPicture": false
+  },
+  "mesh-collider-heavy": {
+   "title": "Heavy mesh colliders",
+   "why": "Slow collision checks and loading.",
+   "fix": "Use primitive colliders or a simplified collision mesh.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-MeshCollider.html",
+   "cost": "cpu",
+   "changesPicture": false
+  },
+  "animator-on-ui": {
+   "title": "Animators on UI",
+   "why": "The Canvas is rebuilt every frame while the Animator runs, even if nothing moves.",
+   "fix": "Replace with code or tween animation, or disable the Animator when idle; put it on its own Canvas.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "complex state-driven transitions are easier in an Animator than in code",
+   "maybeOnPurposeUk": "складні переходи станів у Animator простіші, ніж у коді"
+  },
+  "camera-many": {
+   "title": "Many enabled cameras",
+   "why": "Each camera culls and renders again.",
+   "fix": "Disable cameras that show nothing now.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/CamerasOverview.html",
+   "cost": "cpu",
+   "changesPicture": false
+  },
+  "set-mono-backend": {
+   "title": "Mono instead of IL2CPP on mobile",
+   "why": "Slower code; iOS and modern Android need IL2CPP.",
+   "fix": "Player Settings: Scripting Backend IL2CPP.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/scripting-backends-il2cpp.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "Mono is faster to iterate on during development",
+   "maybeOnPurposeUk": "Mono швидше для ітерацій під час розробки"
+  },
+  "set-no-arm64": {
+   "title": "No ARM64 for Android",
+   "why": "Google Play rejects the build.",
+   "fix": "Player Settings: Target Architectures ARM64.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-PlayerSettingsAndroid.html",
+   "cost": "stability",
+   "changesPicture": false
+  },
+  "set-urp-hdr": {
+   "title": "HDR on mobile",
+   "why": "Wider render buffers cost bandwidth.",
+   "fix": "Turn off on low quality unless bloom needs it.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/urp/universalrp-asset.html",
+   "cost": "gpu",
+   "changesPicture": true
+  },
+  "set-shadow-distance": {
+   "title": "Long shadow distance on mobile",
+   "why": "More objects are drawn into the shadow map.",
+   "fix": "Lower to 20-50 on mobile levels.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/shadow-mapping.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "the camera setup decides how far shadows must reach",
+   "maybeOnPurposeUk": "від камери залежить, як далеко мають сягати тіні"
+  },
+  "material-lit-mobile": {
+   "title": "Full PBR shaders on mobile",
+   "why": "The most expensive built-in lighting for every pixel.",
+   "fix": "Use Simple Lit, Unlit or baked lighting where the look allows.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-ShaderPerformance.html",
+   "cost": "gpu",
+   "changesPicture": true
+  },
+  "urp-additional-lights-unused": {
+   "title": "URP Additional Lights with no such lights",
+   "why": "The pipeline keeps keywords and work for lights the project does not seem to have.",
+   "fix": "Set Additional Lights to Disabled in the URP asset.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/urp/universalrp-asset.html",
+   "cost": "gpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "lights may be created at run time or come with downloaded content",
+   "maybeOnPurposeUk": "джерела можуть створюватися під час роботи або приходити з завантаженим контентом"
+  },
+  "urp-postprocess-unused": {
+   "title": "Post-processing included but not used",
+   "why": "Post-process shaders and textures go into the build.",
+   "fix": "Disable Post-processing in the renderer asset.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/urp/universalrp-asset.html",
+   "cost": "size",
+   "changesPicture": false,
+   "maybeOnPurpose": "a camera may get post-processing from code or from downloaded content",
+   "maybeOnPurposeUk": "камера може отримати постобробку з коду або завантаженого контенту"
+  },
+  "static-unity-reference": {
+   "title": "Static references to Unity objects",
+   "why": "A static field keeps the asset in memory across scene changes.",
+   "fix": "Set it to null when the owner is destroyed, or keep it in an instance.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.UnloadUnusedAssets.html",
+   "cost": "memory",
+   "changesPicture": false,
+   "maybeOnPurpose": "a cache meant to live as long as the game",
+   "maybeOnPurposeUk": "кеш, який навмисно живе всю гру"
+  },
+  "string-in-hot": {
+   "maybeOnPurpose": "a guarded branch that runs rarely",
+   "maybeOnPurposeUk": "гілка під умовою, що виконується рідко"
+  },
+  "get-component-in-hot": {
+   "maybeOnPurpose": "a cached result or a guarded call",
+   "maybeOnPurposeUk": "закешований результат або виклик під умовою"
+  },
+  "coroutine-in-hot": {
+   "maybeOnPurpose": "a rare branch that runs once in a while",
+   "maybeOnPurposeUk": "рідка гілка, що виконується зрідка"
+  }
+ },
+ "findings": [
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car blue.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car brown.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car gray.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car green.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car purple.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car red.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/basic car yellow.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/candy shop.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/cute car 2.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/cute car.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/helicopter.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/monster truck.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/shark monster truck.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/taxi.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/topless car.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/wood truck.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Models/work machine.fbx",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "scenes",
+   "cost": "cpu",
+   "rule": "mesh-collider-heavy",
+   "severity": "info",
+   "where": "Assets/BrokenVector/LowPolyRoadPack/Prefabs/Highway Bridge 1.prefab: Highway Bridge 1",
+   "message": "MeshCollider with 11172 vertices.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: MeshCollider with 11172 vertices"
+  },
+  {
+   "area": "scenes",
+   "cost": "cpu",
+   "rule": "mesh-collider-heavy",
+   "severity": "info",
+   "where": "Assets/BrokenVector/LowPolyRoadPack/Prefabs/Highway Bridge 2.prefab: Highway Bridge 2",
+   "message": "MeshCollider with 5383 vertices.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: MeshCollider with 5383 vertices"
+  },
+  {
+   "area": "scenes",
+   "cost": "cpu",
+   "rule": "mesh-collider-heavy",
+   "severity": "info",
+   "where": "Assets/BrokenVector/LowPolyRoadPack/Prefabs/Highway Cross Freeway.prefab: Highway Cross Freeway",
+   "message": "MeshCollider with 16618 vertices.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: MeshCollider with 16618 vertices"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Menu Scene.unity: Start Animation",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 15 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 15 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Menu Scene.unity: Arrow",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 2 clip(s) hold 6 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 2 clip(s) hold 6 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Menu Scene.unity: Fade out Transition",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Game Scene.unity: Formation 1",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Game Scene.unity: Formation 2",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Game Scene.unity: Fade in Animation",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "scenes",
+   "cost": "cpu",
+   "rule": "camera-many",
+   "severity": "info",
+   "where": "Assets/Scenes/Game Scene.unity",
+   "message": "3 cameras are enabled: each one culls and renders.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: 3 cameras are enabled: each one culls and renders"
+  },
+  {
+   "area": "settings",
+   "cost": "cpu",
+   "rule": "set-mono-backend",
+   "severity": "warning",
+   "where": "ProjectSettings/ProjectSettings.asset",
+   "message": "Android: scripting backend is not IL2CPP.",
+   "owner": "Developer",
+   "confidence": "medium",
+   "evidence": "scripting backend in Player Settings: Android: scripting backend is not IL2CPP"
+  },
+  {
+   "area": "settings",
+   "cost": "stability",
+   "rule": "set-no-arm64",
+   "severity": "warning",
+   "where": "ProjectSettings/ProjectSettings.asset",
+   "message": "Android: ARM64 is not selected (Google Play requires it).",
+   "owner": "Developer",
+   "confidence": "high",
+   "evidence": "Android Target Architectures in Player Settings: Android: ARM64 is not selected (Google Play requires it)"
+  },
+  {
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "set-urp-hdr",
+   "severity": "info",
+   "where": "Quality level Ultra: UniversalRenderPipelineAsset",
+   "message": "HDR is on.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: HDR is on"
+  },
+  {
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "set-shadow-distance",
+   "severity": "info",
+   "where": "Quality level Ultra: UniversalRenderPipelineAsset",
+   "message": "Shadow Distance = 75.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "shadow distance in quality settings: Shadow Distance = 75"
+  },
+  {
+   "area": "shaders",
+   "cost": "gpu",
+   "rule": "material-lit-mobile",
+   "severity": "info",
+   "where": "Assets",
+   "message": "11 of 16 materials use a full PBR Lit/Standard shader on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: 11 of 16 materials use a full PBR Lit/Standard shader on a mobile target"
+  },
+  {
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "urp-additional-lights-unused",
+   "severity": "info",
+   "where": "Assets/Scenes/Render Pipeline/UniversalRenderPipelineAsset.asset",
+   "message": "Additional Lights are on, but no scene or prefab has a point or spot light.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "URP asset setting against Light components in scenes and prefabs: Additional Lights are on, but no scene or prefab has a point or spot light"
+  },
+  {
+   "area": "settings",
+   "cost": "size",
+   "rule": "urp-postprocess-unused",
+   "severity": "info",
+   "where": "Assets/Scenes/Render Pipeline/UniversalRenderPipelineAsset_Renderer.asset",
+   "message": "Post-processing data is set on the renderer, but no camera in scenes or prefabs has Post Processing enabled.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "renderer setting against cameras in scenes and prefabs: Post-processing data is set on the renderer, but no camera in scenes or prefabs has Post Processing enabled"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/LapsManager.cs:17",
+   "message": "Static field `LastCheckpoint` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `LastCheckpoint` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:59",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:60",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:61",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:64",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:65",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:66",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:69",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:70",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:71",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:74",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:75",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/HighscoreController.cs:76",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "get-component-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/MenuController.cs:47",
+   "message": "GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "GetComponent/Find щокадру — зайвий пошук, інколи ще й алокація. Закешувати компонент в Awake/Start.",
+   "confidence": "medium",
+   "evidence": "GetComponent inside Update-like methods (pattern in code): GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "get-component-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/MenuController.cs:51",
+   "message": "GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "GetComponent/Find щокадру — зайвий пошук, інколи ще й алокація. Закешувати компонент в Awake/Start.",
+   "confidence": "medium",
+   "evidence": "GetComponent inside Update-like methods (pattern in code): GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "get-component-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/MenuController.cs:56",
+   "message": "GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "GetComponent/Find щокадру — зайвий пошук, інколи ще й алокація. Закешувати компонент в Awake/Start.",
+   "confidence": "medium",
+   "evidence": "GetComponent inside Update-like methods (pattern in code): GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "get-component-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/MenuController.cs:57",
+   "message": "GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "GetComponent/Find щокадру — зайвий пошук, інколи ще й алокація. Закешувати компонент в Awake/Start.",
+   "confidence": "medium",
+   "evidence": "GetComponent inside Update-like methods (pattern in code): GetComponent/Find per frame costs a lookup and may allocate. Cache the component in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/UIManager.cs:55",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "coroutine-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/UIManager.cs:60",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Запускати один раз (OnEnable/Start) і зберегти handle або зробити цикл усередині корутини.",
+   "confidence": "check",
+   "evidence": "StartCoroutine inside Update-like methods (pattern in code): Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/LapsManager.cs:35",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/LapsManager.cs:36",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/LapsManager.cs:37",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "coroutine-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/Vehicles/JumpyController.cs:34",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Запускати один раз (OnEnable/Start) і зберегти handle або зробити цикл усередині корутини.",
+   "confidence": "check",
+   "evidence": "StartCoroutine inside Update-like methods (pattern in code): Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "coroutine-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/Vehicles/SharkController.cs:58",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Запускати один раз (OnEnable/Start) і зберегти handle або зробити цикл усередині корутини.",
+   "confidence": "check",
+   "evidence": "StartCoroutine inside Update-like methods (pattern in code): Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Start it once (OnEnable/Start) and keep the handle, or loop inside the coroutine"
+  }
+ ],
+ "accepted": [],
+ "hoursModel": {
+  "version": 2,
+  "lines": {
+   "setup": 1.0,
+   "know": 0.5,
+   "build": 1.5,
+   "talk": 1.0
+  },
+  "note": "totals.hours = work on the findings; overhead (setup, getting to know the project, builds and checks, communication) is separate; the range is an assumption until measured hours exist"
+ }
+}
