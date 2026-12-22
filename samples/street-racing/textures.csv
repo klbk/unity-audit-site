@@ -1,0 +1,12 @@
+path,source_w,source_h,imported_w,imported_h,format,bpp,estimated_mb,mipmaps,read_write,sprite,used_by,file_kb,platform
+"Assets/Zelalkat/Cartoon Car-Vehicle Pack/Assets/Textures/texture.png",2048,2048,2048,2048,ASTC 6x6,3.56,2.367,1,0,0,1,49,Android
+"Assets/Course Library/_Source_Files/Textures/PolygonPrototype_Texture_01.png",2048,2048,2048,2048,ASTC 6x6,3.56,2.367,1,0,0,1,163,Android
+"Assets/Textures & Images/Thumbnail.png",1289,724,1289,724,ASTC 6x6,3.56,0.527,1,0,0,0,220,Android
+"Assets/Textures & Images/keysFormation2.png",1224,753,1224,753,ASTC 6x6,3.56,0.391,0,0,1,1,45,Android
+"Assets/Textures & Images/keysFormation1.png",1224,753,1224,753,ASTC 6x6,3.56,0.391,0,0,1,1,39,Android
+"Assets/Textures & Images/Overlays0037_3_350.jpg",350,350,350,350,ASTC 6x6,3.56,0.069,1,0,0,1,22,Android
+"Assets/Textures & Images/arrow-white-png-download.png",277,287,277,287,ASTC 6x6,3.56,0.034,0,0,1,1,4,Android
+"Assets/BrokenVector/LowPolyRoadPack/Textures/Road Colorscheme.png",16,16,16,16,Uncompressed,32,0.001,0,0,0,2,0,Android
+"Assets/Scenes/Textures/Colorscheme World.png",9,9,9,9,Uncompressed,32,0.000,0,0,0,1,0,Android
+"Assets/BrokenVector/LowPolyRoadPack/Textures/Car Colorscheme 2.png",9,9,9,9,Uncompressed,32,0.000,0,0,0,1,0,Android
+"Assets/BrokenVector/LowPolyRoadPack/Textures/Car Colorscheme 1.png",9,9,9,9,Uncompressed,32,0.000,0,0,0,1,0,Android
