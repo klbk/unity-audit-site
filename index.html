@@ -382,7 +382,7 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
   <h2 data-l="en">Two ways to go on</h2><h2 data-l="uk">Два шляхи далі</h2>
   <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
     <div class="box"><h3 data-l="en">Fix it yourself</h3><h3 data-l="uk">Виправити самим</h3><p data-l="en">The report and the raw data (JSON) are yours. Your team can work through the list. Written questions about the report are free for 14 days.</p><p data-l="uk">Звіт і сирі дані (JSON) належать вам. Ваша команда може пройти список сама. Письмові питання по звіту безкоштовні 14 днів.</p></div>
-    <div class="box"><h3 data-l="en">I fix it for you</h3><h3 data-l="uk">Я виправляю за вас</h3><p data-l="en">Hourly, in separate blocks you choose (UI, animations, shaders and so on), with a re-check afterwards. Order within 30 days and 50% of the audit price is credited toward the fixes.</p><p data-l="uk">Погодинно, окремими блоками на ваш вибір (UI, анімації, шейдери тощо), з повторною перевіркою після. Замовите протягом 14 днів — 50 % ціни аудиту зарахую в оплату виправлень.</p></div>
+    <div class="box"><h3 data-l="en">I fix it for you</h3><h3 data-l="uk">Я виправляю за вас</h3><p data-l="en">Hourly, in separate blocks you choose (UI, animations, shaders and so on), with a re-check afterwards. Order within 30 days and 50% of the audit price is credited toward the fixes.</p><p data-l="uk">Погодинно, окремими блоками на ваш вибір (UI, анімації, шейдери тощо), з повторною перевіркою після. Замовите протягом 30 днів — 50 % ціни аудиту зарахую в оплату виправлень.</p></div>
   </div>
   <p class="mute" style="margin-top:16px;font-size:14px" data-l="en">No FPS guarantee: it depends on the device, the scenes and what you choose to fix.</p><p class="mute" style="margin-top:16px;font-size:14px" data-l="uk">Без гарантії FPS: вона залежить від пристрою, сцен і того, що ви вирішите виправити.</p>
 </div></section>
@@ -491,6 +491,21 @@ html[lang="en"] span[data-l="en"],html[lang="uk"] span[data-l="uk"]{display:inli
     var n=document.querySelectorAll('.nearest');
     n.forEach(function(e){if(first)e.innerHTML='<span data-l="en">week of '+fmt(first,'en')+'</span><span data-l="uk">тиждень від '+fmt(first,'uk')+'</span>';else e.innerHTML='<span data-l="en">no free week yet, write me</span><span data-l="uk">вільних тижнів поки немає, напишіть мені</span>'});
   }).catch(function(){});
+})();
+
+// Analytics: GoatCounter (no cookies). Paste your site code between the quotes, e.g. 'unityaudit' for https://unityaudit.goatcounter.com ; empty = nothing is loaded.
+(function(){
+  var CODE='';
+  if(!CODE)return;
+  var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';
+  g.setAttribute('data-goatcounter','https://'+CODE+'.goatcounter.com/count');
+  document.head.appendChild(g);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a||!window.goatcounter||!window.goatcounter.count)return;
+    var h=a.getAttribute('href')||'',ev=null;
+    if(h.indexOf('mailto:')===0)ev='click-email';else if(h.indexOf('t.me/')>-1)ev='click-telegram';else if(h.indexOf('linkedin.com')>-1)ev='click-linkedin';else if(h==='#contact')ev='click-order';
+    if(ev)window.goatcounter.count({path:ev,title:ev,event:true});
+  });
 })();
 </script>
 
