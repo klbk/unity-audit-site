@@ -1,0 +1,146 @@
+# Fix check
+
+Changed 11, added 0, deleted 0 files. Problems: **0**.
+
+No problems found.
+
+## Settings that changed (before → after)
+
+- `Assets/Skyboxes/Textures/Back_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Skyboxes/Textures/Down_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Skyboxes/Textures/Front_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Skyboxes/Textures/Left_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Skyboxes/Textures/Right_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Skyboxes/Textures/Up_Tex.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Sprites/CloseButton.png.meta`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/Textures/Barrels40Textures/Sci_Fi_Barrels_512.psd.meta`
+  - `buildTargetSettings: []` → `buildTargetSettings:`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 512`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Textures/Barrels40Textures/Sci_Fi_Barrels_Emissive_512.PSD.meta`
+  - `buildTargetSettings: []` → `buildTargetSettings:`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 512`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Textures/Barrels40Textures/Sci_Fi_Barrels_Metallic_512.psd.meta`
+  - `buildTargetSettings: []` → `buildTargetSettings:`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 512`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/Textures/Barrels40Textures/Sci_Fi_Barrels_NRM_512.psd.meta`
+  - `buildTargetSettings: []` → `buildTargetSettings:`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 512`
+  - `(none)` → `resizeAlgorithm: 2`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 1`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`

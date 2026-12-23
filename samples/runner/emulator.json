@@ -1,0 +1,64 @@
+{
+ "before": {
+  "apk_mb": 54.3,
+  "installed_kb": "93424",
+  "runs": [
+   {
+    "start_ms": 381,
+    "pss_kb": 213675,
+    "native_kb": 35135,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   },
+   {
+    "start_ms": 403,
+    "pss_kb": 213645,
+    "native_kb": 35175,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   },
+   {
+    "start_ms": 611,
+    "pss_kb": 184635,
+    "native_kb": 35157,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   }
+  ],
+  "install": "rming Streamed Install\nSuccess"
+ },
+ "after": {
+  "apk_mb": 73.9,
+  "installed_kb": "113500",
+  "runs": [
+   {
+    "start_ms": 482,
+    "pss_kb": 140692,
+    "native_kb": 29333,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   },
+   {
+    "start_ms": 500,
+    "pss_kb": 174097,
+    "native_kb": 25084,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   },
+   {
+    "start_ms": 482,
+    "pss_kb": 145433,
+    "native_kb": 29314,
+    "graphics_kb": 0,
+    "gl_kb": null,
+    "alive": true
+   }
+  ],
+  "install": "rming Streamed Install\nSuccess"
+ }
+}
