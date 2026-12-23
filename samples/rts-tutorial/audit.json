@@ -1,0 +1,1390 @@
+{
+ "schema": "unity-audit/1",
+ "tool": {
+  "tool": "0.6.0",
+  "build": "9e51241",
+  "rules": "abf9c1f0",
+  "text": "Unity Audit 0.6.0 (9e51241), rules abf9c1f0"
+ },
+ "technical": {
+  "tool": "0.6.0",
+  "toolBuild": "9e51241",
+  "rules": "abf9c1f0",
+  "date": "2026-12-22 22:04 UTC",
+  "unityProject": "2020.3.49f1",
+  "unityEditor": "2020.3.49f1",
+  "mode": "with the Unity editor",
+  "platform": "desktop",
+  "targets": "Standalone",
+  "measuredOn": "not measured (static audit)",
+  "os": "Darwin arm64",
+  "python": "3.12.15",
+  "projectFingerprint": "5f6cc7756e3e",
+  "coverage": {
+   "contentFiles": 594,
+   "read": 594,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 79
+  },
+  "preliminary": false
+ },
+ "inventory": {
+  "categories": {
+   "scripts": {
+    "own": 80,
+    "third": 16,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "scenes": {
+    "own": 6,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "prefabs": {
+    "own": 102,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "materials": {
+    "own": 29,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "shaders": {
+    "own": 5,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "textures": {
+    "own": 260,
+    "third": 0,
+    "mb": 501.2,
+    "formats": {
+     "png": 197,
+     "jpg": 6,
+     "tga": 4,
+     "tif": 53
+    }
+   },
+   "models": {
+    "own": 70,
+    "third": 0,
+    "mb": 3.0,
+    "formats": {
+     "dae": 63,
+     "obj": 1,
+     "fbx": 6
+    }
+   },
+   "animations": {
+    "own": 5,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "animators": {
+    "own": 5,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "audio": {
+    "own": 14,
+    "third": 0,
+    "mb": 34.2,
+    "formats": {
+     "mp3": 8,
+     "wav": 6
+    }
+   },
+   "fonts": {
+    "own": 0,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "asmdef": {
+    "own": 2,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   }
+  },
+  "otherFiles": 80,
+  "packages": 46,
+  "packagesThirdParty": 1,
+  "addressablesGroups": 0,
+  "coverage": {
+   "contentFiles": 594,
+   "read": 594,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 79
+  },
+  "fingerprint": "5f6cc7756e3e"
+ },
+ "title": "rts: Unity audit",
+ "project": {
+  "unityEditor": "2020.3.49f1",
+  "unityProject": "2020.3.49f1",
+  "framework": "ugui",
+  "frameworkSource": "profile",
+  "assetsLoader": "resources",
+  "unityProfile": "2020.3.49f1",
+  "targets": "Standalone",
+  "platform": "desktop",
+  "platformSource": "argument",
+  "minDevice": "macOS (version not read on this Unity)"
+ },
+ "totals": {
+  "findings": 90,
+  "records": 90,
+  "hours": 5.6,
+  "hoursWork": 5.6,
+  "hoursOverhead": 3.0,
+  "hoursTotal": 8.5,
+  "hoursRange": [
+   7.0,
+   11.0
+  ]
+ },
+ "howToRead": "Unit: a finding is one rule on one object; totals.findings, confidence and areas count findings, records = length of the findings list, hours = the estimate shown in the HTML. A rule that fires 20+ times is one record per rule and folder (count, examples, fullList = key in findings_full.json with every file). Advice and maybeOnPurpose are said once per rule in rules. areas = grade per area; links = connections between weak spots; findings = every finding (area, rule, severity, cost, where, message); rules = why/fix/doc per rule. Static findings are candidates: confirm with a device profile before large changes.",
+ "confidence": {
+  "high": 5,
+  "medium": 40,
+  "check": 45
+ },
+ "areas": {
+  "ui": {
+   "grade": "bad",
+   "warnings": 16,
+   "notes": 6
+  },
+  "code": {
+   "grade": "fair",
+   "warnings": 2,
+   "notes": 52
+  },
+  "textures": {
+   "grade": "fair",
+   "warnings": 1,
+   "notes": 0
+  },
+  "models": {
+   "grade": "fair",
+   "warnings": 6,
+   "notes": 0
+  },
+  "audio": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "shaders": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "particles": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "animation": {
+   "grade": "fair",
+   "warnings": 1,
+   "notes": 4
+  },
+  "scenes": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 1
+  },
+  "settings": {
+   "grade": "fair",
+   "warnings": 1,
+   "notes": 0
+  }
+ },
+ "links": [
+  {
+   "en": "Memory is lost in several places at once (models, textures, ui): no single fix is enough.",
+   "uk": "Пам'ять втрачається одразу в кількох місцях (моделі, текстури, ui): одного виправлення замало.",
+   "rules": [
+    "model-read-write",
+    "tex-oversize",
+    "tex-uncompressed",
+    "zero-alpha-graphic"
+   ]
+  }
+ ],
+ "runtime": null,
+ "build": null,
+ "rules": {
+  "model-read-write": {
+   "title": "Read/Write on models",
+   "why": "The mesh is kept in both CPU and GPU memory.",
+   "fix": "Turn Read/Write off unless code or physics cooking needs it at runtime.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/FBXImporter-Model.html",
+   "cost": "memory",
+   "changesPicture": false
+  },
+  "animator-always-animate": {
+   "title": "Animators that never stop",
+   "why": "Off-screen characters are still animated.",
+   "fix": "Culling Mode: Cull Update Transforms or Cull Completely.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "an animation that must keep running off screen (timers, synced effects)",
+   "maybeOnPurposeUk": "анімація, що має йти й поза екраном (таймери, синхронні ефекти)"
+  },
+  "animator-on-ui": {
+   "title": "Animators on UI",
+   "why": "The Canvas is rebuilt every frame while the Animator runs, even if nothing moves.",
+   "fix": "Replace with code or tween animation, or disable the Animator when idle; put it on its own Canvas.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "complex state-driven transitions are easier in an Animator than in code",
+   "maybeOnPurposeUk": "складні переходи станів у Animator простіші, ніж у коді"
+  },
+  "camera-many": {
+   "title": "Many enabled cameras",
+   "why": "Each camera culls and renders again.",
+   "fix": "Disable cameras that show nothing now.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/CamerasOverview.html",
+   "cost": "cpu",
+   "changesPicture": false
+  },
+  "set-incremental-gc-off": {
+   "title": "Incremental GC is off",
+   "why": "Garbage collection freezes the frame.",
+   "fix": "Player Settings: Use incremental GC.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/performance-incremental-garbage-collection.html",
+   "cost": "cpu",
+   "changesPicture": false
+  },
+  "tex-uncompressed": {
+   "title": "Uncompressed textures",
+   "why": "Up to 4-8x more memory and slower sampling than compressed.",
+   "fix": "Set Compression to Normal Quality (ASTC on mobile).",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/texture-choose-format-by-platform.html",
+   "cost": "memory",
+   "changesPicture": true
+  },
+  "static-unity-reference": {
+   "title": "Static references to Unity objects",
+   "why": "A static field keeps the asset in memory across scene changes.",
+   "fix": "Set it to null when the owner is destroyed, or keep it in an instance.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/Resources.UnloadUnusedAssets.html",
+   "cost": "memory",
+   "changesPicture": false,
+   "maybeOnPurpose": "a cache meant to live as long as the game",
+   "maybeOnPurposeUk": "кеш, який навмисно живе всю гру"
+  },
+  "listener-added-on-enable": {
+   "title": "Listener added on every enable",
+   "why": "The same action fires more times after each re-enable.",
+   "fix": "RemoveListener in OnDisable.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/MonoBehaviour.OnDisable.html",
+   "cost": "stability",
+   "changesPicture": false,
+   "maybeOnPurpose": "the object may be enabled only once in its life",
+   "maybeOnPurposeUk": "об'єкт може вмикатися лише раз за життя"
+  },
+  "static-collection-grows": {
+   "title": "Static collections that only grow",
+   "why": "Items are added and never removed, so memory climbs the longer the game runs.",
+   "fix": "Cap the size, clear it on scene change, or keep it in an instance that is destroyed.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/performance-garbage-collection-best-practices.html",
+   "cost": "memory",
+   "changesPicture": false,
+   "maybeOnPurpose": "a short list that stays small by design",
+   "maybeOnPurposeUk": "короткий список, який за задумом лишається малим"
+  },
+  "raycast-noninteractive": {
+   "maybeOnPurpose": "a handler may be added from code at run time, or the graphic blocks clicks to what is behind it",
+   "maybeOnPurposeUk": "обробник може додаватися з коду або графіка свідомо блокує кліки по тому, що позаду"
+  },
+  "not-multiple-of-4": {
+   "maybeOnPurpose": "a sprite that is never compressed or is set up for another format",
+   "maybeOnPurposeUk": "спрайт, що не стискається або налаштований під інший формат"
+  },
+  "npot": {
+   "maybeOnPurpose": "a sprite that is never compressed or is set up for another format",
+   "maybeOnPurposeUk": "спрайт, що не стискається або налаштований під інший формат"
+  },
+  "tex-oversize": {
+   "title": "Oversized textures",
+   "why": "Memory and download grow with the square of the side.",
+   "fix": "Lower Max Size in the importer to what the screen really shows.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-TextureImporter.html",
+   "cost": "memory",
+   "changesPicture": true,
+   "maybeOnPurpose": "a hero or full-screen image may need the size; the minimum device RAM decides",
+   "maybeOnPurposeUk": "головне чи повноекранне зображення може потребувати цього розміру; вирішує мінімальна ОЗУ пристрою"
+  },
+  "instantiate-in-loop": {
+   "maybeOnPurpose": "a one-time spawn at load time is fine",
+   "maybeOnPurposeUk": "одноразовий спавн під час завантаження — нормально"
+  }
+ },
+ "findings": [
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/cylinder-band.obj",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/fov.dae",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/Units/Buildings/house-construction_00.fbx",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/Units/Buildings/house-construction_01.fbx",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/Units/Buildings/house.fbx",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/Resources/Imports/Units/Buildings/tower.fbx",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Resources/Prefabs/VFX/Smoke/SmokeEffect-01.prefab: Renderer",
+   "message": "Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "culling mode of an Animator: Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Resources/Prefabs/VFX/Smoke/SmokeEffect-02.prefab: Renderer",
+   "message": "Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "culling mode of an Animator: Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Resources/Prefabs/VFX/Smoke/SmokeEffect-03.prefab: Renderer",
+   "message": "Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "culling mode of an Animator: Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Resources/Prefabs/VFX/Smoke/SmokeEffect-04.prefab: Renderer",
+   "message": "Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "culling mode of an Animator: Culling Mode = Always Animate: it is evaluated when off screen too. 1 clips, no animation events, no state-machine scripts, no Root Motion: Cull Update Transforms keeps the state machine running and skips only the work nobody sees"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/GameScene.unity: Banner",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 2 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 2 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "scenes",
+   "cost": "cpu",
+   "rule": "camera-many",
+   "severity": "info",
+   "where": "Assets/Scenes/GameScene.unity",
+   "message": "4 cameras are enabled: each one culls and renders.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: 4 cameras are enabled: each one culls and renders"
+  },
+  {
+   "area": "settings",
+   "cost": "cpu",
+   "rule": "set-incremental-gc-off",
+   "severity": "warning",
+   "where": "ProjectSettings/ProjectSettings.asset",
+   "message": "Incremental GC is off: garbage collection stops the frame in one long pause.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Incremental GC is off: garbage collection stops the frame in one long pause"
+  },
+  {
+   "area": "textures",
+   "cost": "memory",
+   "rule": "tex-uncompressed",
+   "severity": "warning",
+   "where": "Assets/Samples/Terrain Tools/0.1.0-preview/Terrain Assets/BrushTextures/canyon02.tif",
+   "message": "1024x1024 is imported without compression on Standalone.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "import settings of the texture, per target platform: 1024x1024 is imported without compression on Standalone"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/Utils.cs:7",
+   "message": "Static field `_mainCamera` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_mainCamera` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/Utils.cs:18",
+   "message": "Static field `_whiteTexture` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_whiteTexture` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "listener-added-on-enable",
+   "severity": "warning",
+   "where": "Assets/Scripts/Core/CoreBooter.cs:22",
+   "message": "`EventManager.AddListener` in OnEnable with no RemoveListener in the file: the handler runs once more after every re-enable.",
+   "owner": "Developer",
+   "confidence": "medium",
+   "evidence": "AddListener in OnEnable with no RemoveListener in the file (pattern in code): `EventManager.AddListener` in OnEnable with no RemoveListener in the file: the handler runs once more after every re-enable"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MinimapManager.cs:9",
+   "message": "Static field `_indicatorMat` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_indicatorMat` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyNodeVisualizer.cs:6",
+   "message": "Static field `_uiPrefab` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_uiPrefab` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyTreeLayouter.cs:12",
+   "message": "Static field `_uiEdgePrefab` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_uiEdgePrefab` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-collection-grows",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyNodeActioners.cs:7",
+   "message": "Static collection `_MULTIPLIERS` is added to but never cleared or trimmed in this file: it keeps growing while the game runs.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static List/Dictionary that code only adds to, never cleared in the file: Static collection `_MULTIPLIERS` is added to but never cleared or trimmed in this file: it keeps growing while the game runs"
+  },
+  {
+   "area": "code",
+   "cost": "memory",
+   "rule": "static-unity-reference",
+   "severity": "info",
+   "where": "Assets/Scripts/FogOfWar/FogRendererToggler.cs:16",
+   "message": "Static field `_shadowTexture` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "static field of a Unity object type, never set to null in the file: Static field `_shadowTexture` holds Unity objects and is never set to null or cleared in this file: they stay in memory after their scene is gone"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "GameSettingsMenuButton",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: GameSettingsMenuButton/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: GameSettingsMenuButton/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "GameSettingsParameter",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: GameSettingsParameter, GameSettingsParameter/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: GameSettingsParameter, GameSettingsParameter/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "InputBinding",
+   "message": "3 graphics have raycastTarget on but nothing interactive uses them: InputBinding, InputBinding/Text, InputBinding/Key/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 3 graphics have raycastTarget on but nothing interactive uses them: InputBinding, InputBinding/Text, InputBinding/Key/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "InputMapping",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: InputMapping.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: InputMapping; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "MenuScenePick",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: MenuScenePick/Data/Name, MenuScenePick/Data/Desc.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: MenuScenePick/Data/Name, MenuScenePick/Data/Desc; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "PlayerPicker",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker, PlayerPicker/Color/Block.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker, PlayerPicker/Color/Block; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "ResourceCost",
+   "message": "3 graphics have raycastTarget on but nothing interactive uses them: ResourceCost, ResourceCost/Icon, ResourceCost/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 3 graphics have raycastTarget on but nothing interactive uses them: ResourceCost, ResourceCost/Icon, ResourceCost/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "ResourceDisplay",
+   "message": "3 graphics have raycastTarget on but nothing interactive uses them: ResourceDisplay, ResourceDisplay/Icon, ResourceDisplay/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 3 graphics have raycastTarget on but nothing interactive uses them: ResourceDisplay, ResourceDisplay/Icon, ResourceDisplay/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "SelectedUnitDisplay",
+   "message": "3 graphics have raycastTarget on but nothing interactive uses them: SelectedUnitDisplay, SelectedUnitDisplay/Count, SelectedUnitDisplay/Name.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 3 graphics have raycastTarget on but nothing interactive uses them: SelectedUnitDisplay, SelectedUnitDisplay/Count, SelectedUnitDisplay/Name; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "UILabel",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: UILabel.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: UILabel; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "UnitSkillButton",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: UnitSkillButton/Text.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: UnitSkillButton/Text; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "warning",
+   "where": "GameSettingsParameter",
+   "message": "Graphic with alpha 0 is still drawn (cullTransparentMesh is off).",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 is still drawn (cullTransparentMesh is off)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "warning",
+   "where": "InputBinding",
+   "message": "Graphic with alpha 0 is still drawn (cullTransparentMesh is off).",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 is still drawn (cullTransparentMesh is off)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "warning",
+   "where": "InputMapping",
+   "message": "Graphic with alpha 0 is still drawn (cullTransparentMesh is off).",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 is still drawn (cullTransparentMesh is off)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "info",
+   "where": "MenuScenePick",
+   "message": "Graphic with alpha 0 and no interaction.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 and no interaction"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "info",
+   "where": "PlayerPicker",
+   "message": "Graphic with alpha 0 and no interaction.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 and no interaction"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "zero-alpha-graphic",
+   "severity": "warning",
+   "where": "ResourceCost",
+   "message": "Graphic with alpha 0 is still drawn (cullTransparentMesh is off).",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Graphic with alpha 0 is still drawn (cullTransparentMesh is off)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "not-multiple-of-4",
+   "severity": "info",
+   "where": "Assets/Resources/Sprites/PlayerIndicator/0008.png",
+   "message": "Assets/Resources/Sprites/PlayerIndicator/0008.png: 135x270 is not a multiple of 4: DXT/BC textures of this size stay uncompressed; ASTC (mobile) handles it (also not a power of two).",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "texture width and height: Assets/Resources/Sprites/PlayerIndicator/0008.png: 135x270 is not a multiple of 4: DXT/BC textures of this size stay uncompressed; ASTC (mobile) handles it (also not a power of two)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "not-multiple-of-4",
+   "severity": "info",
+   "where": "Assets/Resources/Textures/wood_brown_plank2.jpg",
+   "message": "Assets/Resources/Textures/wood_brown_plank2.jpg: 410x410 is not a multiple of 4: DXT/BC textures of this size stay uncompressed; ASTC (mobile) handles it (also not a power of two).",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "texture width and height: Assets/Resources/Textures/wood_brown_plank2.jpg: 410x410 is not a multiple of 4: DXT/BC textures of this size stay uncompressed; ASTC (mobile) handles it (also not a power of two)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "npot",
+   "severity": "info",
+   "where": "Assets/Resources/Textures/wood_03.JPG",
+   "message": "Assets/Resources/Textures/wood_03.JPG: 1024x768 is not a power of two (1024 KB would be lost if padded).",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "texture width and height: Assets/Resources/Textures/wood_03.JPG: 1024x768 is not a power of two (1024 KB would be lost if padded)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "npot",
+   "severity": "info",
+   "where": "Assets/Resources/Textures/wood_brown_plank-seamless.png",
+   "message": "Assets/Resources/Textures/wood_brown_plank-seamless.png: 1024x204 is not a power of two (208 KB would be lost if padded).",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "texture width and height: Assets/Resources/Textures/wood_brown_plank-seamless.png: 1024x204 is not a power of two (208 KB would be lost if padded)"
+  },
+  {
+   "area": "ui",
+   "cost": "memory",
+   "rule": "tex-oversize",
+   "severity": "warning",
+   "where": "Assets/Resources/Textures/Wood060_1K_Color.jpg",
+   "message": "Assets/Resources/Textures/Wood060_1K_Color.jpg: 256x256 is drawn at about 24 px.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "texture size against the limit for the platform: Assets/Resources/Textures/Wood060_1K_Color.jpg: 256x256 is drawn at about 24 px; platform overrides were not checked for this texture"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "invoke-by-name",
+   "severity": "info",
+   "where": "Assets/Scripts/DayAndNightCycler.cs:24",
+   "message": "Method name as a string breaks on rename and uses reflection. Pass the method itself (StartCoroutine(Method())) or use a timer/await.",
+   "owner": "Developer",
+   "messageUk": "Ім'я методу рядком ламається при перейменуванні й використовує рефлексію. Передавати метод напряму (StartCoroutine(Method())) або таймер/await.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Method name as a string breaks on rename and uses reflection. Pass the method itself (StartCoroutine(Method())) or use a timer/await"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:124",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:155",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:391",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:538",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:635",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:863",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:152",
+   "message": "One-time creation at start-up in a loop whose count is not visible in the code: check that the number of objects is large enough to matter. Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Разове створення при старті в циклі, кількість якого з коду не видно: перевірити, чи об'єктів достатньо багато, щоб це мало значення. Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "check",
+   "evidence": "Instantiate inside a loop (pattern in code): One-time creation at start-up in a loop whose count is not visible in the code: check that the number of objects is large enough to matter. Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:386",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:535",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:630",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:668",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:703",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:732",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:739",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:752",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:768",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:772",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/UI/UIManager.cs:860",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/DataHandler.cs:17",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/DataHandler.cs:18",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/DataHandler.cs:25",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Tools/DataHandler.cs:45",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Core/CoreBooter.cs:43",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MainMenuManager.cs:46",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MainMenuManager.cs:60",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MainMenuManager.cs:58",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MainMenuManager.cs:91",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/MainMenuManager.cs:262",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/Managers/VFXManager.cs:34",
+   "message": "Instantiate in a loop that runs 12 times creates all of them at once (a hitch when the screen opens). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі, що крутиться 12 разів, створює всі об'єкти одразу (фриз при відкритті екрана). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop that runs 12 times creates all of them at once (a hitch when the screen opens). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "on-gui",
+   "severity": "info",
+   "where": "Assets/Scripts/DebugConsole/DebugConsole.cs:123",
+   "message": "Debug or test code: it is not part of the game players run. IMGUI allocates per event and is slow; it runs several times per frame. Replace with uGUI/UI Toolkit, or keep it editor-only.",
+   "owner": "Developer",
+   "messageUk": "Налагоджувальний або тестовий код: у грі гравців його немає. IMGUI алокує на кожну подію і повільний; викликається кілька разів за кадр. Замінити на uGUI/UI Toolkit або залишити лише в редакторі.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Debug or test code: it is not part of the game players run. IMGUI allocates per event and is slow; it runs several times per frame. Replace with uGUI/UI Toolkit, or keep it editor-only"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "main-camera-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/UnitsSelection.cs:44",
+   "message": "Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Cache it in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "Перевірити, як часто виконується ця гілка: вона за умовою (подія, таймер або прапорець), тож, можливо, не щокадру. Закешувати в Awake/Start.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Check how often this branch runs: it is behind a condition (event, timer or flag), so it may not be every frame. Cache it in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "tag-compare",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/UnitsSelection.cs:51",
+   "message": "`.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\").",
+   "owner": "Developer",
+   "messageUk": "`.tag ==` алокує рядок; CompareTag — ні. gameObject.CompareTag(\"Tag\").",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: `.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\")"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "on-gui",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/UnitsSelection.cs:76",
+   "message": "IMGUI allocates per event and is slow; it runs several times per frame. Replace with uGUI/UI Toolkit, or keep it editor-only.",
+   "owner": "Developer",
+   "messageUk": "IMGUI алокує на кожну подію і повільний; викликається кілька разів за кадр. Замінити на uGUI/UI Toolkit або залишити лише в редакторі.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: IMGUI allocates per event and is slow; it runs several times per frame. Replace with uGUI/UI Toolkit, or keep it editor-only"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "invoke-by-name",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/UnitManager.cs:229",
+   "message": "Method name as a string breaks on rename and uses reflection. Pass the method itself (StartCoroutine(Method())) or use a timer/await.",
+   "owner": "Developer",
+   "messageUk": "Ім'я методу рядком ламається при перейменуванні й використовує рефлексію. Передавати метод напряму (StartCoroutine(Method())) або таймер/await.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Method name as a string breaks on rename and uses reflection. Pass the method itself (StartCoroutine(Method())) or use a timer/await"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/UnitManager.cs:220",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/Buildings/Building.cs:74",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/Buildings/Building.cs:81",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "tag-compare",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/Buildings/BuildingManager.cs:18",
+   "message": "`.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\").",
+   "owner": "Developer",
+   "messageUk": "`.tag ==` алокує рядок; CompareTag — ні. gameObject.CompareTag(\"Tag\").",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: `.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\")"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "tag-compare",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/Buildings/BuildingManager.cs:29",
+   "message": "`.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\").",
+   "owner": "Developer",
+   "messageUk": "`.tag ==` алокує рядок; CompareTag — ні. gameObject.CompareTag(\"Tag\").",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: `.tag ==` allocates a string; CompareTag does not. Use gameObject.CompareTag(\"Tag\")"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "alloc-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/Units/Buildings/BuildingPlacer.cs:64",
+   "message": "Allocating in a per-frame method feeds the garbage collector (hitches on mobile). Allocate once as a field and Clear()/reuse; cache yield instructions.",
+   "owner": "Developer",
+   "messageUk": "Алокація в методі, що викликається щокадру, годує збирач сміття (фрізи на мобільних). Створити один раз полем і чистити/перевикористовувати; закешувати yield-інструкції.",
+   "confidence": "medium",
+   "evidence": "allocation inside Update-like methods (pattern in code): Allocating in a per-frame method feeds the garbage collector (hitches on mobile). Allocate once as a field and Clear()/reuse; cache yield instructions"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "main-camera-in-hot",
+   "severity": "info",
+   "where": "Assets/Scripts/Units/Buildings/BuildingPlacer.cs:51",
+   "message": "Camera.main does a tag lookup on older Unity; cheap on 2020+, still avoid per frame in tight loops. Cache it in Awake/Start.",
+   "owner": "Developer",
+   "messageUk": "Camera.main шукає по тегу в старих Unity; у 2020+ дешево, але в щільних циклах краще кешувати. Закешувати в Awake/Start.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Camera.main does a tag lookup on older Unity; cheap on 2020+, still avoid per frame in tight loops. Cache it in Awake/Start"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyNodeVisualizer.cs:13",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyTreeLayouter.cs:19",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "instantiate-in-loop",
+   "severity": "info",
+   "where": "Assets/Scripts/TechnologyTree/TechnologyTreeLayouter.cs:148",
+   "message": "Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames.",
+   "owner": "Developer",
+   "messageUk": "Instantiate у циклі: скільки разів він крутиться, з коду не видно, тож перевірити кількість (сотні одразу — фриз). Пул/прогрів об'єктів або розтягнути створення на кілька кадрів.",
+   "confidence": "medium",
+   "evidence": "Instantiate inside a loop (pattern in code): Instantiate in a loop: how many times it runs is not visible in the code, so check the count (hundreds at once is a hitch). Pool or pre-warm the objects, or spread creation over several frames"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "resources-load",
+   "severity": "info",
+   "where": "Assets/Scripts/ScriptableObjects/TechnologyNodeData.cs:30",
+   "message": "Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache.",
+   "owner": "Developer",
+   "messageUk": "Папки Resources потрапляють в індекс білда, а синхронний Load дає фрізи. Перенести в Addressables або серіалізовані посилання; якщо лишається — асинхронно і з кешем.",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: Resources folders are loaded into the build index and block unloading; sync Load hitches. Move to Addressables or direct serialized references; if kept, load async and cache"
+  }
+ ],
+ "accepted": [],
+ "hoursModel": {
+  "version": 2,
+  "lines": {
+   "setup": 1.0,
+   "know": 0.5,
+   "build": 1.0,
+   "talk": 0.5
+  },
+  "note": "totals.hours = work on the findings; overhead (setup, getting to know the project, builds and checks, communication) is separate; the range is an assumption until measured hours exist"
+ }
+}

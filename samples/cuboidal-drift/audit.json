@@ -1,0 +1,1135 @@
+{
+ "schema": "unity-audit/1",
+ "tool": {
+  "tool": "0.6.0",
+  "build": "72b93c8",
+  "rules": "369cb668",
+  "text": "Unity Audit 0.6.0 (72b93c8), rules 369cb668"
+ },
+ "technical": {
+  "tool": "0.6.0",
+  "toolBuild": "72b93c8",
+  "rules": "369cb668",
+  "date": "2026-12-22 23:13 UTC",
+  "unityProject": "2020.3.49f1",
+  "unityEditor": "2020.3.49f1",
+  "mode": "with the Unity editor",
+  "platform": "mobile",
+  "targets": "Android",
+  "measuredOn": "not measured (static audit)",
+  "os": "Darwin arm64",
+  "python": "3.12.15",
+  "projectFingerprint": "81ce7d054e87",
+  "coverage": {
+   "contentFiles": 415,
+   "read": 415,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 93
+  },
+  "preliminary": false
+ },
+ "inventory": {
+  "categories": {
+   "scripts": {
+    "own": 38,
+    "third": 116,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "scenes": {
+    "own": 28,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "prefabs": {
+    "own": 43,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "materials": {
+    "own": 21,
+    "third": 2,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "shaders": {
+    "own": 2,
+    "third": 17,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "textures": {
+    "own": 48,
+    "third": 1,
+    "mb": 16.2,
+    "formats": {
+     "png": 40,
+     "exr": 1,
+     "psd": 8
+    }
+   },
+   "models": {
+    "own": 9,
+    "third": 0,
+    "mb": 0.7,
+    "formats": {
+     "fbx": 8,
+     "obj": 1
+    }
+   },
+   "animations": {
+    "own": 39,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "animators": {
+    "own": 42,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "audio": {
+    "own": 3,
+    "third": 0,
+    "mb": 3.3,
+    "formats": {
+     "mp3": 2,
+     "wav": 1
+    }
+   },
+   "fonts": {
+    "own": 0,
+    "third": 2,
+    "mb": 0.0,
+    "formats": {}
+   },
+   "asmdef": {
+    "own": 4,
+    "third": 0,
+    "mb": 0.0,
+    "formats": {}
+   }
+  },
+  "otherFiles": 122,
+  "packages": 42,
+  "packagesThirdParty": 0,
+  "addressablesGroups": 0,
+  "coverage": {
+   "contentFiles": 415,
+   "read": 415,
+   "notRead": 0,
+   "lfsPointers": 0,
+   "binaryWithoutMeta": 0,
+   "scriptsReviewed": 93
+  },
+  "fingerprint": "81ce7d054e87"
+ },
+ "title": "CuboidalDrift: Unity audit",
+ "project": {
+  "unityEditor": "2020.3.49f1",
+  "unityProject": "2020.3.49f1",
+  "framework": "ugui",
+  "frameworkSource": "profile",
+  "assetsLoader": null,
+  "unityProfile": "2020.3.49f1",
+  "targets": "Android",
+  "platform": "mobile",
+  "platformSource": "argument",
+  "minDevice": "Android: API 26+, ARMv7, ARM64"
+ },
+ "totals": {
+  "findings": 112,
+  "records": 42,
+  "hours": 4.1,
+  "hoursWork": 4.1,
+  "hoursOverhead": 3.0,
+  "hoursTotal": 7.0,
+  "hoursRange": [
+   5.5,
+   9.0
+  ]
+ },
+ "howToRead": "Unit: a finding is one rule on one object; totals.findings, confidence and areas count findings, records = length of the findings list, hours = the estimate shown in the HTML. A rule that fires 20+ times is one record per rule and folder (count, examples, fullList = key in findings_full.json with every file). Advice and maybeOnPurpose are said once per rule in rules. areas = grade per area; links = connections between weak spots; findings = every finding (area, rule, severity, cost, where, message); rules = why/fix/doc per rule. Static findings are candidates: confirm with a device profile before large changes.",
+ "confidence": {
+  "high": 12,
+  "medium": 69,
+  "check": 31
+ },
+ "areas": {
+  "ui": {
+   "grade": "fair",
+   "warnings": 9,
+   "notes": 0
+  },
+  "code": {
+   "grade": "fair",
+   "warnings": 2,
+   "notes": 29
+  },
+  "textures": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "models": {
+   "grade": "fair",
+   "warnings": 8,
+   "notes": 9
+  },
+  "audio": {
+   "grade": "fair",
+   "warnings": 2,
+   "notes": 1
+  },
+  "shaders": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 1
+  },
+  "particles": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "animation": {
+   "grade": "fair",
+   "warnings": 5,
+   "notes": 44
+  },
+  "scenes": {
+   "grade": "good",
+   "warnings": 0,
+   "notes": 0
+  },
+  "settings": {
+   "grade": "fair",
+   "warnings": 1,
+   "notes": 1
+  }
+ },
+ "links": [
+  {
+   "en": "UI itself is in reasonable shape, but problems in animation cancel that out: UI frame time depends on what drives the UI.",
+   "uk": "Сам UI в порядку, але його підводять анімації: час кадру UI залежить від того, що ним керує.",
+   "rules": [
+    "animator-on-ui",
+    "string-in-hot"
+   ]
+  },
+  {
+   "en": "Memory is lost in several places at once (audio, models): no single fix is enough.",
+   "uk": "Пам'ять втрачається одразу в кількох місцях (аудіо, моделі): одного виправлення замало.",
+   "rules": [
+    "audio-long-decompressed",
+    "model-read-write"
+   ]
+  }
+ ],
+ "runtime": {
+  "audit": "runtime",
+  "where": "development build",
+  "scene": "Assets/Scenes/HomePage/HomePage.unity",
+  "seconds": 120,
+  "frameLimitOff": true,
+  "unityEditor": "2020.3.49f1",
+  "device": "Google sdk_gphone64_arm64, Android Emulator OpenGL ES Translator (Apple M4)",
+  "metrics": {
+   "mainThreadMs": {
+    "median": 13.97,
+    "p95": 15.86,
+    "max": 21.88,
+    "samples": 13572
+   },
+   "drawCalls": {
+    "median": 242,
+    "p95": 242,
+    "max": 242,
+    "samples": 13572
+   },
+   "batches": {
+    "median": 242,
+    "p95": 242,
+    "max": 242,
+    "samples": 13572
+   },
+   "setPassCalls": {
+    "median": 111,
+    "p95": 111,
+    "max": 111,
+    "samples": 13572
+   },
+   "triangles": {
+    "median": 301469,
+    "p95": 301469,
+    "max": 301469,
+    "samples": 13572
+   },
+   "gcAllocBytes": {
+    "median": 42,
+    "p95": 42,
+    "max": 1179978,
+    "samples": 13572
+   },
+   "usedMemoryMB": {
+    "median": 208.12,
+    "p95": 208.81,
+    "max": 208.87,
+    "samples": 13572
+   }
+  },
+  "sceneLoads": [
+   {
+    "scene": "Assets/Scenes/HomePage/HomePage.unity",
+    "loadMs": 22.71,
+    "usedMemoryMB": 57.13
+   },
+   {
+    "scene": "Assets/Scenes/LevelsScene/LevelsSelector.unity",
+    "loadMs": 27.21,
+    "usedMemoryMB": 58.13
+   },
+   {
+    "scene": "Assets/Scenes/LevelsScene/Levels.unity",
+    "loadMs": 19.08,
+    "usedMemoryMB": 57.88
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level1.unity",
+    "loadMs": 29.16,
+    "usedMemoryMB": 57.45
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level2.unity",
+    "loadMs": 39.45,
+    "usedMemoryMB": 57.69
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level3.unity",
+    "loadMs": 12.76,
+    "usedMemoryMB": 57.49
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level4.unity",
+    "loadMs": 8.02,
+    "usedMemoryMB": 58.16
+   },
+   {
+    "scene": "Assets/Scenes/LevelsScene/Levels2.unity",
+    "loadMs": 16.19,
+    "usedMemoryMB": 57.4
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level5.unity",
+    "loadMs": 17.56,
+    "usedMemoryMB": 58.67
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level6.unity",
+    "loadMs": 26.15,
+    "usedMemoryMB": 57.46
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level7.unity",
+    "loadMs": 22.44,
+    "usedMemoryMB": 57.48
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level8.unity",
+    "loadMs": 18.66,
+    "usedMemoryMB": 58.36
+   },
+   {
+    "scene": "Assets/Scenes/LevelsScene/Levels3.unity",
+    "loadMs": 9.17,
+    "usedMemoryMB": 57.87
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level9.unity",
+    "loadMs": 16.68,
+    "usedMemoryMB": 57.7
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level10.unity",
+    "loadMs": 13.65,
+    "usedMemoryMB": 58.69
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level11.unity",
+    "loadMs": 30.13,
+    "usedMemoryMB": 58.26
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level12.unity",
+    "loadMs": 14.64,
+    "usedMemoryMB": 57.96
+   },
+   {
+    "scene": "Assets/Scenes/LevelsScene/Levels4.unity",
+    "loadMs": 28.17,
+    "usedMemoryMB": 57.98
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level13.unity",
+    "loadMs": 13.01,
+    "usedMemoryMB": 57.76
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level14.unity",
+    "loadMs": 14.36,
+    "usedMemoryMB": 57.69
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level15.unity",
+    "loadMs": 21.63,
+    "usedMemoryMB": 58.35
+   },
+   {
+    "scene": "Assets/Scenes/Levels/Level16.unity",
+    "loadMs": 21.74,
+    "usedMemoryMB": 57.8
+   },
+   {
+    "scene": "Assets/Scenes/Levels/MoreLevelsComingSoon.unity",
+    "loadMs": 9.78,
+    "usedMemoryMB": 57.54
+   }
+  ],
+  "byScene": [
+   {
+    "scene": "HomePage",
+    "frames": 13572,
+    "median": 13.97,
+    "p95": 15.86,
+    "max": 21.88,
+    "memoryMB": 208.12
+   }
+  ],
+  "spikes": []
+ },
+ "build": {
+  "audit": "build",
+  "target": "Android",
+  "succeeded": true,
+  "applicationId": "com.VirejDasani.CuboidalDrift",
+  "player": "/var/folders/yb/hsxpflgj0gl0hfwnz4rrc5bw0000gn/T/tmp.xXsMMKlz6d/audit.apk",
+  "totalMB": 435.4,
+  "fileMB": 31.4,
+  "seconds": 111.0,
+  "scenes": 23,
+  "byTypeMB": {
+   "Cubemap": 144.0,
+   "Texture2D": 3.21,
+   "Shader": 2.47,
+   "ComputeShader": 1.18,
+   "AudioClip": 1.1,
+   "Font": 0.34,
+   "AnimationClip": 0.09,
+   "MonoScript": 0.07,
+   "PreloadData": 0.05,
+   "MonoBehaviour": 0.04
+  },
+  "largest": [
+   {
+    "path": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Textures/Polyverse Skies - Blue Sky.png",
+    "MB": 72.0
+   },
+   {
+    "path": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Textures/Polyverse Skies - Night Sky.exr",
+    "MB": 72.0
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/Uber.shader",
+    "MB": 1.49
+   },
+   {
+    "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+    "MB": 1.03
+   },
+   {
+    "path": "Assets/Audio/CuboidalDriftSoundTrack2.mp3",
+    "MB": 0.9
+   },
+   {
+    "path": "Resources/unity_builtin_extra",
+    "MB": 0.44
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/MultiScaleVOUpsample.compute",
+    "MB": 0.41
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/AutoExposure.compute",
+    "MB": 0.38
+   },
+   {
+    "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
+    "MB": 0.34
+   },
+   {
+    "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
+    "MB": 0.33
+   },
+   {
+    "path": "Assets/TextMesh Pro/Fonts/TMP-Poppins-Regular.asset",
+    "MB": 0.26
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/SMAA/AreaTex.tga",
+    "MB": 0.26
+   },
+   {
+    "path": "Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Assets/Joystick Pack/Sprites/Handles/Handle_Plain.png",
+    "MB": 0.25
+   },
+   {
+    "path": "Assets/Audio/PlayerCrashSound.wav",
+    "MB": 0.2
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/MultiScaleVORender.compute",
+    "MB": 0.17
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/Lut3DBaker.compute",
+    "MB": 0.13
+   },
+   {
+    "path": "Assets/AppLogo/SplashScreenVirejLogo.png",
+    "MB": 0.1
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/FinalPass.shader",
+    "MB": 0.08
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/DepthOfField.shader",
+    "MB": 0.06
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_1.png",
+    "MB": 0.06
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_2.png",
+    "MB": 0.06
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_0.png",
+    "MB": 0.06
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_7.png",
+    "MB": 0.06
+   },
+   {
+    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_6.png",
+    "MB": 0.06
+   }
+  ],
+  "addressables": false,
+  "errors": []
+ },
+ "rules": {
+  "audio-long-decompressed": {
+   "title": "Long audio decompressed into memory",
+   "why": "A minute of stereo sound takes about 10 MB.",
+   "fix": "Load Type: Streaming (music) or Compressed In Memory.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioClip.html",
+   "cost": "memory",
+   "changesPicture": true,
+   "maybeOnPurpose": "a loop that plays constantly may be decompressed deliberately to save CPU",
+   "maybeOnPurposeUk": "зациклений звук, що грає постійно, можуть навмисно розпаковувати, щоб заощадити CPU"
+  },
+  "audio-stereo-short": {
+   "title": "Stereo short effects",
+   "why": "Twice the memory with little audible gain on a phone.",
+   "fix": "Enable Force To Mono.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioClip.html",
+   "cost": "memory",
+   "changesPicture": true,
+   "maybeOnPurpose": "stereo can be needed for panned or ambient sound",
+   "maybeOnPurposeUk": "стерео може бути потрібне для панорамного чи фонового звуку"
+  },
+  "model-read-write": {
+   "title": "Read/Write on models",
+   "why": "The mesh is kept in both CPU and GPU memory.",
+   "fix": "Turn Read/Write off unless code or physics cooking needs it at runtime.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/FBXImporter-Model.html",
+   "cost": "memory",
+   "changesPicture": false
+  },
+  "model-unused-rig": {
+   "title": "Rig on models that do not animate",
+   "why": "Adds an Animator and data that nothing uses.",
+   "fix": "Set Animation Type to None.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/FBXImporter-Rig.html",
+   "cost": "size",
+   "changesPicture": false
+  },
+  "animator-on-ui": {
+   "title": "Animators on UI",
+   "why": "The Canvas is rebuilt every frame while the Animator runs, even if nothing moves.",
+   "fix": "Replace with code or tween animation, or disable the Animator when idle; put it on its own Canvas.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "complex state-driven transitions are easier in an Animator than in code",
+   "maybeOnPurposeUk": "складні переходи станів у Animator простіші, ніж у коді"
+  },
+  "animator-always-animate": {
+   "title": "Animators that never stop",
+   "why": "Off-screen characters are still animated.",
+   "fix": "Culling Mode: Cull Update Transforms or Cull Completely.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-Animator.html",
+   "cost": "cpu",
+   "changesPicture": false,
+   "maybeOnPurpose": "an animation that must keep running off screen (timers, synced effects)",
+   "maybeOnPurposeUk": "анімація, що має йти й поза екраном (таймери, синхронні ефекти)"
+  },
+  "set-shadow-distance": {
+   "title": "Long shadow distance on mobile",
+   "why": "More objects are drawn into the shadow map.",
+   "fix": "Lower to 20-50 on mobile levels.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/shadow-mapping.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "the camera setup decides how far shadows must reach",
+   "maybeOnPurposeUk": "від камери залежить, як далеко мають сягати тіні"
+  },
+  "material-lit-mobile": {
+   "title": "Full PBR shaders on mobile",
+   "why": "The most expensive built-in lighting for every pixel.",
+   "fix": "Use Simple Lit, Unlit or baked lighting where the look allows.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-ShaderPerformance.html",
+   "cost": "gpu",
+   "changesPicture": true
+  },
+  "android-target-sdk": {
+   "title": "Target API Level below Google Play's",
+   "why": "Google Play does not accept the update.",
+   "fix": "Player Settings > Target API Level: Automatic (highest installed) or the required level.",
+   "doc": "https://developer.android.com/google/play/requirements/target-sdk",
+   "cost": "stability",
+   "changesPicture": false
+  },
+  "raycast-noninteractive": {
+   "maybeOnPurpose": "a handler may be added from code at run time, or the graphic blocks clicks to what is behind it",
+   "maybeOnPurposeUk": "обробник може додаватися з коду або графіка свідомо блокує кліки по тому, що позаду"
+  },
+  "string-in-hot": {
+   "maybeOnPurpose": "a guarded branch that runs rarely",
+   "maybeOnPurposeUk": "гілка під умовою, що виконується рідко"
+  }
+ },
+ "findings": [
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-long-decompressed",
+   "severity": "warning",
+   "where": "Assets/Audio/CuboidalDriftSoundTrack1.mp3",
+   "message": "64 s is decompressed into memory on load on Android.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "clip length and Decompress On Load: 64 s is decompressed into memory on load on Android"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-long-decompressed",
+   "severity": "warning",
+   "where": "Assets/Audio/CuboidalDriftSoundTrack2.mp3",
+   "message": "63.7 s is decompressed into memory on load on Android.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "clip length and Decompress On Load: 63.7 s is decompressed into memory on load on Android"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Audio/PlayerCrashSound.wav",
+   "message": "4 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 4 s stereo effect on a mobile target"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Fence A.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Fence A.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Fence B.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Fence B.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - FirTree A.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - FirTree A.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - FirTree B.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - FirTree B.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Grass A.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Grass A.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Grass B.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Grass B.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Rock A.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Rock A.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "memory",
+   "rule": "model-read-write",
+   "severity": "warning",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Rock B.FBX",
+   "message": "Read/Write is on: the mesh is kept twice in memory.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "static check of project files; no direct measurement: Read/Write is on: the mesh is kept twice in memory; no game script reads mesh data (vertices, triangles, uv, CombineMeshes...) and no particle shape uses a mesh"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Meshes/LowPoly - Rock B.FBX",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "models",
+   "cost": "size",
+   "rule": "model-unused-rig",
+   "severity": "info",
+   "where": "Assets/color cone (2)/Color cone.obj",
+   "message": "Animation Type is Generic on a model with no skin and no clips.",
+   "owner": "Tech artist",
+   "confidence": "high",
+   "evidence": "static check of project files; no direct measurement: Animation Type is Generic on a model with no skin and no clips; no scene, prefab or controller uses this model's Avatar, and no script sets one"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Prefabs/Platforms/BoostGround.prefab: Arrow1",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Prefabs/Platforms/BoostGround.prefab: Arrow2",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Prefabs/Platforms/BoostGround.prefab: Arrow3",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Levels/Level1.unity: TutorialText1",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 2 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 2 clip(s) hold 9 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-on-ui",
+   "severity": "warning",
+   "where": "Assets/Scenes/Levels/Level1.unity: TutorialText2",
+   "message": "An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 3 animated properties; the Canvas has no nested Canvas to limit the rebuild.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Animator component on a UI object: An Animator on UI dirties its Canvas every frame, even when nothing visibly changes. the Animator is enabled and its 1 clip(s) hold 3 animated properties; the Canvas has no nested Canvas to limit the rebuild"
+  },
+  {
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "set-shadow-distance",
+   "severity": "info",
+   "where": "Quality level Very High",
+   "message": "Shadow Distance = 70.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "shadow distance in quality settings: Shadow Distance = 70"
+  },
+  {
+   "area": "shaders",
+   "cost": "gpu",
+   "rule": "material-lit-mobile",
+   "severity": "info",
+   "where": "Assets",
+   "message": "18 of 23 materials use a full PBR Lit/Standard shader on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: 18 of 23 materials use a full PBR Lit/Standard shader on a mobile target"
+  },
+  {
+   "area": "settings",
+   "cost": "stability",
+   "rule": "android-target-sdk",
+   "severity": "warning",
+   "where": "ProjectSettings/ProjectSettings.asset",
+   "message": "Target API Level is 30; Google Play asks new apps and updates for 36 or higher.",
+   "owner": "Producer / owner",
+   "confidence": "high",
+   "evidence": "Target API Level in Player Settings: Target API Level is 30; Google Play asks new apps and updates for 36 or higher"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "AboutCanvas",
+   "message": "6 graphics have raycastTarget on but nothing interactive uses them: AboutCanvas/AboutModal/Background, AboutCanvas/AboutModal/Title, AboutCanvas/AboutModal/DevelopedBy, AboutCanvas/AboutModal/OpenSource, AboutCanvas/AboutModal/CloseModalButton/x, AboutCanvas/AboutModal/VersionNumber.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 6 graphics have raycastTarget on but nothing interactive uses them: AboutCanvas/AboutModal/Background, AboutCanvas/AboutModal/Title, AboutCanvas/AboutModal/DevelopedBy, AboutCanvas/AboutModal/OpenSource, AboutCanvas/AboutModal/CloseModalButton/x, AboutCanvas/AboutModal/VersionNumber; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "BoostGround",
+   "message": "3 graphics have raycastTarget on but nothing interactive uses them: BoostGround/BoostArrows/Arrow1, BoostGround/BoostArrows/Arrow2, BoostGround/BoostArrows/Arrow3.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 3 graphics have raycastTarget on but nothing interactive uses them: BoostGround/BoostArrows/Arrow1, BoostGround/BoostArrows/Arrow2, BoostGround/BoostArrows/Arrow3; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "Dynamic Joystick",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: Dynamic Joystick/Background, Dynamic Joystick/Background/Handle.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: Dynamic Joystick/Background, Dynamic Joystick/Background/Handle; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "Fixed Joystick",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: Fixed Joystick/Handle.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: Fixed Joystick/Handle; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "Floating Joystick",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: Floating Joystick/Background, Floating Joystick/Background/Handle.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: Floating Joystick/Background, Floating Joystick/Background/Handle; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "HamburgerMenu",
+   "message": "4 graphics have raycastTarget on but nothing interactive uses them: HamburgerMenu/Background, HamburgerMenu/Hamburger, HamburgerMenu/Hamburger (1), HamburgerMenu/Hamburger (2).",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 4 graphics have raycastTarget on but nothing interactive uses them: HamburgerMenu/Background, HamburgerMenu/Hamburger, HamburgerMenu/Hamburger (1), HamburgerMenu/Hamburger (2); no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "PlayGames",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: PlayGames/Canvas/Button/Text (TMP), PlayGames/Canvas/Button (1)/Text (TMP).",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: PlayGames/Canvas/Button/Text (TMP), PlayGames/Canvas/Button (1)/Text (TMP); no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "SettingsCanvas",
+   "message": "7 graphics have raycastTarget on but nothing interactive uses them: SettingsCanvas/Title, SettingsCanvas/CloseModalButton/x, SettingsCanvas/AudioText, SettingsCanvas/AudioOn/Text (TMP), SettingsCanvas/AudioOff/Text (TMP), SettingsCanvas/BackButton/Text (TMP), SettingsCanvas/ExitButton/Text (TMP).",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 7 graphics have raycastTarget on but nothing interactive uses them: SettingsCanvas/Title, SettingsCanvas/CloseModalButton/x, SettingsCanvas/AudioText, SettingsCanvas/AudioOn/Text (TMP), SettingsCanvas/AudioOff/Text (TMP), SettingsCanvas/BackButton/Text (TMP), SettingsCanvas/ExitButton/Text (TMP); no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "ui",
+   "cost": "cpu",
+   "rule": "raycast-noninteractive",
+   "severity": "warning",
+   "where": "Variable Joystick",
+   "message": "2 graphics have raycastTarget on but nothing interactive uses them: Variable Joystick/Background, Variable Joystick/Background/Handle.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: Variable Joystick/Background, Variable Joystick/Background/Handle; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/TimeScore.cs:79",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "code",
+   "cost": "cpu",
+   "rule": "string-in-hot",
+   "severity": "warning",
+   "where": "Assets/Scripts/TimeScore.cs:80",
+   "message": "String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers.",
+   "owner": "Developer",
+   "messageUk": "Побудова рядків щокадру створює новий рядок щоразу. Оновлювати текст лише при зміні значення; кешований StringBuilder або TMP SetText з числами.",
+   "confidence": "medium",
+   "evidence": "string building inside Update-like methods (pattern in code): String building per frame allocates a new string each time. Update text only when the value changes; use a cached StringBuilder or TMP SetText with numbers"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Scenes/Levels",
+   "message": "42 findings in Assets/Scenes/Levels (e.g. Level11.unity: BluePushCube, Level5.unity: PistonObstacle, Level5.unity: PistonObstacle1)",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "count": 42,
+   "grouped": true,
+   "examples": [
+    "Level11.unity: BluePushCube",
+    "Level5.unity: PistonObstacle",
+    "Level5.unity: PistonObstacle1",
+    "Level10.unity: ElevatorPlatform",
+    "Level10.unity: PistonObstacle1 (1)"
+   ],
+   "fullList": "findings_full.json#animator-always-animate|Assets/Scenes/Levels"
+  },
+  {
+   "area": "animation",
+   "cost": "cpu",
+   "rule": "animator-always-animate",
+   "severity": "info",
+   "where": "Assets/Prefabs/Platforms",
+   "message": "2 findings in Assets/Prefabs/Platforms (e.g. FloatingPlatform.prefab: FloatingPlatform, WideFloatingPlatform.prefab: WideFloatingPlatform)",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "count": 2,
+   "grouped": true,
+   "examples": [
+    "FloatingPlatform.prefab: FloatingPlatform",
+    "WideFloatingPlatform.prefab: WideFloatingPlatform"
+   ],
+   "fullList": "findings_full.json#animator-always-animate|Assets/Prefabs/Platforms"
+  },
+  {
+   "area": "code",
+   "cost": "stability",
+   "rule": "tag-compare",
+   "severity": "info",
+   "where": "Assets/Scripts",
+   "message": "29 findings in Assets/Scripts (e.g. PlayerCollisionHandler.cs:105, PlayerCollisionHandler.cs:122, PlayerCollisionHandler.cs:135)",
+   "owner": "Developer",
+   "messageUk": "29 знахідок у Assets/Scripts (напр. PlayerCollisionHandler.cs:105, PlayerCollisionHandler.cs:122, PlayerCollisionHandler.cs:135)",
+   "confidence": "check",
+   "count": 29,
+   "grouped": true,
+   "examples": [
+    "PlayerCollisionHandler.cs:105",
+    "PlayerCollisionHandler.cs:122",
+    "PlayerCollisionHandler.cs:135",
+    "PlayerCollisionHandler.cs:142",
+    "PlayerCollisionHandler.cs:149"
+   ],
+   "fullList": "findings_full.json#tag-compare|Assets/Scripts"
+  }
+ ],
+ "accepted": [],
+ "hoursModel": {
+  "version": 2,
+  "lines": {
+   "setup": 1.0,
+   "know": 0.5,
+   "build": 1.0,
+   "talk": 0.5
+  },
+  "note": "totals.hours = work on the findings; overhead (setup, getting to know the project, builds and checks, communication) is separate; the range is an assumption until measured hours exist"
+ }
+}
