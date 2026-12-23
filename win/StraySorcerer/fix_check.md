@@ -1,0 +1,640 @@
+# Fix check
+
+Changed 61, added 0, deleted 5 files. Problems: **1**.
+
+- `guid-changed` Assets/AddressableAssetsData/Android/addressables_content_state.bin.meta: GUID of Assets/AddressableAssetsData/Android/addressables_content_state.bin changed: every reference to it breaks
+
+## Settings that changed (before → after)
+
+- `Assets/AddressableAssetsData/Android/addressables_content_state.bin.meta`
+  - `guid: ae177563e125ea74ab15ce24eb38a391` → `guid: 7763e8685b86e1547beb3e57337c9226`
+- `Assets/Audio/Clips/Ambiance/Ambiance_02.ogg.meta`
+  - `loadType: 0` → `loadType: 2`
+- `Assets/Audio/Clips/SFXs/Props/Torch_Fire.ogg.meta`
+  - `loadType: 0` → `loadType: 2`
+- `Assets/Audio/Clips/SFXs/UI/LevelUp_Confirm.flac.meta`
+  - `loadType: 0` → `loadType: 1`
+- `Assets/Meshes/Monsters/Imp/Textures/NS_Monster_Diablotin_low_M_Body_AlbedoTransparency.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/Plugins/IngameDebugConsole/Sprites/SlicedBackground.psd.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+- `Assets/Plugins/IngameDebugConsole/Sprites/SlicedBackground2.psd.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+- `Assets/Plugins/IngameDebugConsole/Sprites/SlicedBackground3.psd.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+- `Assets/Shaders/Teleporter Shader/SacredGeometry.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Controls/Controls-bottom.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/UI/Controls/Controls-left.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/UI/Controls/Controls-right.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/UI/Controls/Controls-top.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/UI/Controls/Controls.png.meta`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: Android`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+- `Assets/UI/CorpoLogo.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/UI/Elements/Back_Arrow.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/UI/Elements/Bar-EXP.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Bar-Mask.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Button.png.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Cadre-Round.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Cadre-Spell.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Cadre-Stats.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Fleche-Panel-Tuto.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Header.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Heart-Cadre.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Heart-Fill-Droite.png.meta`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Heart-Fill-Gauche.png.meta`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Icone-Arcanique.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Icone-Electrik.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Icone-Feu.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Icone-Glace.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Joystick-Fond.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Joystick-Losange.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Panel-Parchemin.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Panel-Perks.png.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Panel-Spell-Update.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/UI/Elements/Panel-Tuto.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Pause.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Slider-Fill Mat.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Slider-Fond.png.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+- `Assets/UI/Elements/Slider-Mask.png.meta`
+  - `spriteMeshType: 1` → `spriteMeshType: 0`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Elements/Spell_Arrow.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `Assets/UI/Illu2.png.meta`
+  - `maxTextureSize: 4096` → `maxTextureSize: 2048`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `ignorePlatformSupport: 0` → `(none)`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/UI/Logo.png.meta`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `ignorePlatformSupport: 0` → `(none)`
+- `Assets/UI/Title_Screen_Illustration.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `maxTextureSize: 4096` → `maxTextureSize: 2048`
+  - `resizeAlgorithm: 0` → `resizeAlgorithm: 2`
+  - `ignorePlatformSupport: 0` → `(none)`
+- `Assets/UI/logoPng.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/UI/logocontourPNG.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+- `Assets/VFXs/Lava/Teleporter Shader/SacredGeometry.png.meta`
+  - `textureFormat: -1` → `textureFormat: 50`
+  - `overridden: 0` → `overridden: 1`
+  - `(none)` → `ignorePlatformSupport: 0`
+  - `(none)` → `androidETC2FallbackOverride: 0`
+  - `(none)` → `forceMaximumCompressionQuality_BC6H_BC7: 0`
+  - `(none)` → `- serializedVersion: 3`
+  - `(none)` → `buildTarget: iOS`
+  - `(none)` → `maxTextureSize: 2048`
+  - `(none)` → `resizeAlgorithm: 0`
+  - `(none)` → `textureFormat: 50`
+  - `(none)` → `textureCompression: 0`
+  - `(none)` → `compressionQuality: 50`
+  - `(none)` → `crunchedCompression: 0`
+  - `(none)` → `allowsAlphaSplitting: 0`
+  - `(none)` → `overridden: 1`
+- `ProjectSettings/ProjectSettings.asset`
+  - `- {fileID: 11400000, guid: ed70ead852d8f7341bb6793cba5847f4, type: 2}` → `(none)`
+  - `AndroidTargetArchitectures: 8` → `AndroidTargetArchitectures: 3`
+  - `Android: UNITY_POST_PROCESSING_STACK_V2;DOTWEEN;SENTIS_ANALYTICS_ENABLED` → `Android: UNITY_POST_PROCESSING_STACK_V2;DOTWEEN`
