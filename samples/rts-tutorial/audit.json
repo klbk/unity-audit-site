@@ -2,24 +2,24 @@
  "schema": "unity-audit/1",
  "tool": {
   "tool": "0.6.0",
-  "build": "9e51241",
-  "rules": "abf9c1f0",
-  "text": "Unity Audit 0.6.0 (9e51241), rules abf9c1f0"
+  "build": "a149a5f",
+  "rules": "369cb668",
+  "text": "Unity Audit 0.6.0 (a149a5f), rules 369cb668"
  },
  "technical": {
   "tool": "0.6.0",
-  "toolBuild": "9e51241",
-  "rules": "abf9c1f0",
-  "date": "2026-12-22 22:04 UTC",
+  "toolBuild": "a149a5f",
+  "rules": "369cb668",
+  "date": "2026-12-24 21:36 UTC",
   "unityProject": "2020.3.49f1",
   "unityEditor": "2020.3.49f1",
   "mode": "with the Unity editor",
-  "platform": "desktop",
+  "platform": "mobile",
   "targets": "Standalone",
   "measuredOn": "not measured (static audit)",
   "os": "Darwin arm64",
   "python": "3.12.15",
-  "projectFingerprint": "5f6cc7756e3e",
+  "projectFingerprint": "e74789afc09a",
   "coverage": {
    "contentFiles": 594,
    "read": 594,
@@ -118,8 +118,8 @@
    }
   },
   "otherFiles": 80,
-  "packages": 46,
-  "packagesThirdParty": 1,
+  "packages": 44,
+  "packagesThirdParty": 0,
   "addressablesGroups": 0,
   "coverage": {
    "contentFiles": 594,
@@ -129,9 +129,9 @@
    "binaryWithoutMeta": 0,
    "scriptsReviewed": 79
   },
-  "fingerprint": "5f6cc7756e3e"
+  "fingerprint": "e74789afc09a"
  },
- "title": "rts: Unity audit",
+ "title": "RTS Tutorial: Unity audit",
  "project": {
   "unityEditor": "2020.3.49f1",
   "unityProject": "2020.3.49f1",
@@ -140,27 +140,27 @@
   "assetsLoader": "resources",
   "unityProfile": "2020.3.49f1",
   "targets": "Standalone",
-  "platform": "desktop",
+  "platform": "mobile",
   "platformSource": "argument",
-  "minDevice": "macOS (version not read on this Unity)"
+  "platformNote": "The platform argument (mobile) differs from the project's targets (Standalone): rules were applied for mobile."
  },
  "totals": {
-  "findings": 90,
-  "records": 90,
-  "hours": 5.6,
-  "hoursWork": 5.6,
-  "hoursOverhead": 3.0,
-  "hoursTotal": 8.5,
+  "findings": 105,
+  "records": 105,
+  "hours": 11.6,
+  "hoursWork": 11.6,
+  "hoursOverhead": 4.0,
+  "hoursTotal": 15.5,
   "hoursRange": [
-   7.0,
-   11.0
+   12.5,
+   20.0
   ]
  },
  "howToRead": "Unit: a finding is one rule on one object; totals.findings, confidence and areas count findings, records = length of the findings list, hours = the estimate shown in the HTML. A rule that fires 20+ times is one record per rule and folder (count, examples, fullList = key in findings_full.json with every file). Advice and maybeOnPurpose are said once per rule in rules. areas = grade per area; links = connections between weak spots; findings = every finding (area, rule, severity, cost, where, message); rules = why/fix/doc per rule. Static findings are candidates: confirm with a device profile before large changes.",
  "confidence": {
-  "high": 5,
-  "medium": 40,
-  "check": 45
+  "high": 4,
+  "medium": 52,
+  "check": 49
  },
  "areas": {
   "ui": {
@@ -174,8 +174,8 @@
    "notes": 52
   },
   "textures": {
-   "grade": "fair",
-   "warnings": 1,
+   "grade": "good",
+   "warnings": 0,
    "notes": 0
   },
   "models": {
@@ -186,12 +186,12 @@
   "audio": {
    "grade": "good",
    "warnings": 0,
-   "notes": 0
+   "notes": 10
   },
   "shaders": {
-   "grade": "good",
-   "warnings": 0,
-   "notes": 0
+   "grade": "fair",
+   "warnings": 1,
+   "notes": 2
   },
   "particles": {
    "grade": "good",
@@ -204,24 +204,23 @@
    "notes": 4
   },
   "scenes": {
-   "grade": "good",
-   "warnings": 0,
+   "grade": "fair",
+   "warnings": 1,
    "notes": 1
   },
   "settings": {
    "grade": "fair",
    "warnings": 1,
-   "notes": 0
+   "notes": 2
   }
  },
  "links": [
   {
-   "en": "Memory is lost in several places at once (models, textures, ui): no single fix is enough.",
-   "uk": "Пам'ять втрачається одразу в кількох місцях (моделі, текстури, ui): одного виправлення замало.",
+   "en": "Memory is lost in several places at once (models, ui): no single fix is enough.",
+   "uk": "Пам'ять втрачається одразу в кількох місцях (моделі, ui): одного виправлення замало.",
    "rules": [
     "model-read-write",
     "tex-oversize",
-    "tex-uncompressed",
     "zero-alpha-graphic"
    ]
   }
@@ -229,6 +228,16 @@
  "runtime": null,
  "build": null,
  "rules": {
+  "audio-stereo-short": {
+   "title": "Stereo short effects",
+   "why": "Twice the memory with little audible gain on a phone.",
+   "fix": "Enable Force To Mono.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-AudioClip.html",
+   "cost": "memory",
+   "changesPicture": true,
+   "maybeOnPurpose": "stereo can be needed for panned or ambient sound",
+   "maybeOnPurposeUk": "стерео може бути потрібне для панорамного чи фонового звуку"
+  },
   "model-read-write": {
    "title": "Read/Write on models",
    "why": "The mesh is kept in both CPU and GPU memory.",
@@ -257,6 +266,16 @@
    "maybeOnPurpose": "complex state-driven transitions are easier in an Animator than in code",
    "maybeOnPurposeUk": "складні переходи станів у Animator простіші, ніж у коді"
   },
+  "light-realtime-shadows": {
+   "title": "Many realtime shadow lights",
+   "why": "Each shadow light redraws the scene.",
+   "fix": "Bake lights, keep one realtime shadow caster.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/shadow-mapping.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "the look of the scene may need them; baking is not always possible",
+   "maybeOnPurposeUk": "вигляд сцени може їх потребувати; запікання не завжди можливе"
+  },
   "camera-many": {
    "title": "Many enabled cameras",
    "why": "Each camera culls and renders again.",
@@ -273,12 +292,42 @@
    "cost": "cpu",
    "changesPicture": false
   },
-  "tex-uncompressed": {
-   "title": "Uncompressed textures",
-   "why": "Up to 4-8x more memory and slower sampling than compressed.",
-   "fix": "Set Compression to Normal Quality (ASTC on mobile).",
-   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/texture-choose-format-by-platform.html",
-   "cost": "memory",
+  "set-shadow-distance": {
+   "title": "Long shadow distance on mobile",
+   "why": "More objects are drawn into the shadow map.",
+   "fix": "Lower to 20-50 on mobile levels.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/shadow-mapping.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "the camera setup decides how far shadows must reach",
+   "maybeOnPurposeUk": "від камери залежить, як далеко мають сягати тіні"
+  },
+  "shader-clip-mobile": {
+   "title": "Alpha clipping on mobile",
+   "why": "Mobile GPUs lose early depth rejection, so hidden pixels are shaded.",
+   "fix": "Use opaque where possible; clip only where the shape needs it.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-ShaderPerformance.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "alpha cutout is often the intended look",
+   "maybeOnPurposeUk": "alpha cutout часто є задуманим виглядом"
+  },
+  "shader-surface-mobile": {
+   "title": "Surface shaders on mobile",
+   "why": "They generate heavy lighting code and extra passes.",
+   "fix": "Switch the material to a mobile shader; rewriting the shader itself is a programmer's task.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-ShaderPerformance.html",
+   "cost": "gpu",
+   "changesPicture": true,
+   "maybeOnPurpose": "a hero material may justify the cost",
+   "maybeOnPurposeUk": "головний матеріал може виправдати вартість"
+  },
+  "material-lit-mobile": {
+   "title": "Full PBR shaders on mobile",
+   "why": "The most expensive built-in lighting for every pixel.",
+   "fix": "Use Simple Lit, Unlit or baked lighting where the look allows.",
+   "doc": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-ShaderPerformance.html",
+   "cost": "gpu",
    "changesPicture": true
   },
   "static-unity-reference": {
@@ -339,6 +388,116 @@
   }
  },
  "findings": [
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Ambiance/rooster-crow.mp3",
+   "message": "3.3 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 3.3 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Ambiance/wolf-howl.mp3",
+   "message": "4.5 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 4.5 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/Buildings/house-select.wav",
+   "message": "0.9 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 0.9 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/Buildings/tower-select.wav",
+   "message": "1.3 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 1.3 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/Characters/soldier-move-invalid.mp3",
+   "message": "1.2 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 1.2 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/Characters/soldier-move-valid.mp3",
+   "message": "0.8 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 0.8 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/Characters/soldier-select.mp3",
+   "message": "0.6 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 0.6 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/level-up.mp3",
+   "message": "2.4 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 2.4 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/on-build-ended.wav",
+   "message": "1.5 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 1.5 s stereo effect on a mobile target"
+  },
+  {
+   "area": "audio",
+   "cost": "memory",
+   "rule": "audio-stereo-short",
+   "severity": "info",
+   "where": "Assets/Resources/Sounds/Units/produce-unit_end.wav",
+   "message": "2 s stereo effect on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "channel count and length of the clip: 2 s stereo effect on a mobile target"
+  },
   {
    "area": "models",
    "cost": "memory",
@@ -462,6 +621,17 @@
   },
   {
    "area": "scenes",
+   "cost": "gpu",
+   "rule": "light-realtime-shadows",
+   "severity": "warning",
+   "where": "Assets/Scenes/GameScene.unity",
+   "message": "4 realtime lights cast shadows in one scene.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "realtime shadows on a light: 4 realtime lights cast shadows in one scene"
+  },
+  {
+   "area": "scenes",
    "cost": "cpu",
    "rule": "camera-many",
    "severity": "info",
@@ -483,15 +653,59 @@
    "evidence": "static check of project files; no direct measurement: Incremental GC is off: garbage collection stops the frame in one long pause"
   },
   {
-   "area": "textures",
-   "cost": "memory",
-   "rule": "tex-uncompressed",
-   "severity": "warning",
-   "where": "Assets/Samples/Terrain Tools/0.1.0-preview/Terrain Assets/BrushTextures/canyon02.tif",
-   "message": "1024x1024 is imported without compression on Standalone.",
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "set-shadow-distance",
+   "severity": "info",
+   "where": "Quality level Very High",
+   "message": "Shadow Distance = 70.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "shadow distance in quality settings: Shadow Distance = 70"
+  },
+  {
+   "area": "settings",
+   "cost": "gpu",
+   "rule": "set-shadow-distance",
+   "severity": "info",
+   "where": "Quality level Ultra",
+   "message": "Shadow Distance = 150.",
+   "owner": "Developer",
+   "confidence": "check",
+   "evidence": "shadow distance in quality settings: Shadow Distance = 150"
+  },
+  {
+   "area": "shaders",
+   "cost": "gpu",
+   "rule": "shader-clip-mobile",
+   "severity": "info",
+   "where": "Assets/Resources/Shaders/Healthbar.shader",
+   "message": "clip/discard turns off early depth rejection on mobile GPUs.",
    "owner": "Tech artist",
-   "confidence": "high",
-   "evidence": "import settings of the texture, per target platform: 1024x1024 is imported without compression on Standalone"
+   "confidence": "medium",
+   "evidence": "clip()/discard in a shader (pattern in source): clip/discard turns off early depth rejection on mobile GPUs"
+  },
+  {
+   "area": "shaders",
+   "cost": "gpu",
+   "rule": "shader-surface-mobile",
+   "severity": "warning",
+   "where": "Assets/Resources/Shaders/TransparentSelfIllumin.shader",
+   "message": "Surface shader on a mobile target: it generates heavy multi-pass lighting code.",
+   "owner": "Tech artist",
+   "confidence": "medium",
+   "evidence": "surface shader on a mobile target (shader type): Surface shader on a mobile target: it generates heavy multi-pass lighting code"
+  },
+  {
+   "area": "shaders",
+   "cost": "gpu",
+   "rule": "material-lit-mobile",
+   "severity": "info",
+   "where": "Assets",
+   "message": "21 of 29 materials use a full PBR Lit/Standard shader on a mobile target.",
+   "owner": "Tech artist",
+   "confidence": "check",
+   "evidence": "static check of project files; no direct measurement: 21 of 29 materials use a full PBR Lit/Standard shader on a mobile target"
   },
   {
    "area": "code",
@@ -642,10 +856,10 @@
    "rule": "raycast-noninteractive",
    "severity": "warning",
    "where": "PlayerPicker",
-   "message": "2 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker, PlayerPicker/Color/Block.",
+   "message": "1 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker.",
    "owner": "Tech artist",
    "confidence": "medium",
-   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 2 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker, PlayerPicker/Color/Block; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
+   "evidence": "Raycast Target flag on graphics with no Selectable/handler found: 1 graphics have raycastTarget on but nothing interactive uses them: PlayerPicker; no game script adds a click or drag handler at run time (AddComponent of a handler, EventTrigger)"
   },
   {
    "area": "ui",
@@ -1382,8 +1596,8 @@
   "lines": {
    "setup": 1.0,
    "know": 0.5,
-   "build": 1.0,
-   "talk": 0.5
+   "build": 1.5,
+   "talk": 1.0
   },
   "note": "totals.hours = work on the findings; overhead (setup, getting to know the project, builds and checks, communication) is separate; the range is an assumption until measured hours exist"
  }

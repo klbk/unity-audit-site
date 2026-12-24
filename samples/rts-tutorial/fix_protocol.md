@@ -1,14 +1,14 @@
-# Fixes protocol / Протокол правок: rts: Unity audit
+# Fixes protocol / Протокол правок: RTS Tutorial: Unity audit
 
-Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
+Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 
 ## EN: pull request description (template)
 
-**What changed:** 21 finding groups (rules): alloc-in-hot, Animators that never stop, Animators on UI, Many enabled cameras, instantiate-in-loop, invoke-by-name, Listener added on every enable, main-camera-in-hot, Read/Write on models, not-multiple-of-4, npot, on-gui, ….
+**What changed:** 26 finding groups (rules): alloc-in-hot, Animators that never stop, Animators on UI, Stereo short effects, Many enabled cameras, instantiate-in-loop, invoke-by-name, Many realtime shadow lights, Listener added on every enable, main-camera-in-hot, Full PBR shaders on mobile, Read/Write on models, ….
 **Why:** each commit names the finding it fixes (ID from `findings.csv`).
 **Before / after numbers:** <paste the measurements: frame time, memory, build size, with the device or emulator named>.
 **How to roll back:** `git revert <commit>` for one fix, or `git reset --hard unity-audit-before` to return to the state you gave me.
-**Changes the picture (needs your approval one by one, with before/after screenshots):** Oversized textures (1), Uncompressed textures (1).
+**Changes the picture (needs your approval one by one, with before/after screenshots):** Stereo short effects (10), Many realtime shadow lights (1), Full PBR shaders on mobile (1), Long shadow distance on mobile (2), Alpha clipping on mobile (1), Surface shaders on mobile (1), Oversized textures (1).
 
 ### Safe protocol
 
@@ -22,8 +22,18 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 - [ ] Smoke checklist: the project opens; it builds for each target platform; the game starts; main scene loads; save and load work; no new errors in the console.
 - [ ] You merge the PR (or apply the patch) and sign the acceptance act; my copy is deleted after 7 days.
 
-### Files to be touched (37)
+### Files to be touched (48)
 
+- `Assets/Resources/Sounds/Ambiance/rooster-crow.mp3`
+- `Assets/Resources/Sounds/Ambiance/wolf-howl.mp3`
+- `Assets/Resources/Sounds/Units/Buildings/house-select.wav`
+- `Assets/Resources/Sounds/Units/Buildings/tower-select.wav`
+- `Assets/Resources/Sounds/Units/Characters/soldier-move-invalid.mp3`
+- `Assets/Resources/Sounds/Units/Characters/soldier-move-valid.mp3`
+- `Assets/Resources/Sounds/Units/Characters/soldier-select.mp3`
+- `Assets/Resources/Sounds/Units/level-up.mp3`
+- `Assets/Resources/Sounds/Units/on-build-ended.wav`
+- `Assets/Resources/Sounds/Units/produce-unit_end.wav`
 - `Assets/Resources/Imports/cylinder-band.obj`
 - `Assets/Resources/Imports/fov.dae`
 - `Assets/Resources/Imports/Units/Buildings/house-construction_00.fbx`
@@ -36,7 +46,8 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 - `Assets/Resources/Prefabs/VFX/Smoke/SmokeEffect-04.prefab`
 - `Assets/Scenes/GameScene.unity`
 - `ProjectSettings/ProjectSettings.asset`
-- `Assets/Samples/Terrain Tools/0.1.0-preview/Terrain Assets/BrushTextures/canyon02.tif`
+- `Assets/Resources/Shaders/Healthbar.shader`
+- `Assets/Resources/Shaders/TransparentSelfIllumin.shader`
 - `Assets/Scripts/Tools/Utils.cs`
 - `Assets/Scripts/Core/CoreBooter.cs`
 - `Assets/Scripts/Managers/MinimapManager.cs`
@@ -64,7 +75,8 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 
 ### Plan by day (about 8 h each; blocks that fit are grouped)
 
-- Day 1 (5.6 h): ui 1.6 h, assets 1.5 h, settings 1.5 h, code 1 h
+- Day 1 (7.6 h): shaders 4 h, effects 2 h, ui 1.6 h
+- Day 2 (4 h): assets 1.5 h, settings 1.5 h, code 1 h
 
 ### Terms while the fixes are done
 
@@ -80,11 +92,11 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 
 ## УКР: опис pull request (шаблон)
 
-**Що змінено:** груп знахідок (правил): 21.
+**Що змінено:** груп знахідок (правил): 26.
 **Навіщо:** кожен коміт називає знахідку, яку виправляє (ID з `findings.csv`).
 **Цифри до / після:** <вставити заміри: час кадру, памʼять, розмір збірки, із зазначенням пристрою чи емулятора>.
 **Як відкотити:** `git revert <коміт>` для однієї правки або `git reset --hard unity-audit-before`, щоб повернутися до стану, який ви мені передали.
-**Змінює картинку (погоджується по одному, зі скриншотами до/після):** Oversized textures (1), Uncompressed textures (1).
+**Змінює картинку (погоджується по одному, зі скриншотами до/після):** Stereo short effects (10), Many realtime shadow lights (1), Full PBR shaders on mobile (1), Long shadow distance on mobile (2), Alpha clipping on mobile (1), Surface shaders on mobile (1), Oversized textures (1).
 
 ### Безпечний протокол
 
@@ -100,7 +112,8 @@ Generated from the audit data. Unity Audit 0.6.0 (9e51241), rules abf9c1f0
 
 ### План по днях (близько 8 год на день; блоки, що вміщуються, згруповано)
 
-- День 1 (5.6 год): ui 1.6 год, assets 1.5 год, settings 1.5 год, code 1 год
+- День 1 (7.6 год): shaders 4 год, effects 2 год, ui 1.6 год
+- День 2 (4 год): assets 1.5 год, settings 1.5 год, code 1 год
 
 ### Умови під час правок
 

@@ -2,15 +2,15 @@
  "schema": "unity-audit/1",
  "tool": {
   "tool": "0.6.0",
-  "build": "72b93c8",
+  "build": "a149a5f",
   "rules": "369cb668",
-  "text": "Unity Audit 0.6.0 (72b93c8), rules 369cb668"
+  "text": "Unity Audit 0.6.0 (a149a5f), rules 369cb668"
  },
  "technical": {
   "tool": "0.6.0",
-  "toolBuild": "72b93c8",
+  "toolBuild": "a149a5f",
   "rules": "369cb668",
-  "date": "2026-12-22 23:13 UTC",
+  "date": "2026-12-24 21:36 UTC",
   "unityProject": "2020.3.49f1",
   "unityEditor": "2020.3.49f1",
   "mode": "with the Unity editor",
@@ -19,7 +19,7 @@
   "measuredOn": "not measured (static audit)",
   "os": "Darwin arm64",
   "python": "3.12.15",
-  "projectFingerprint": "81ce7d054e87",
+  "projectFingerprint": "d2f08b84f596",
   "coverage": {
    "contentFiles": 415,
    "read": 415,
@@ -127,7 +127,7 @@
    "binaryWithoutMeta": 0,
    "scriptsReviewed": 93
   },
-  "fingerprint": "81ce7d054e87"
+  "fingerprint": "d2f08b84f596"
  },
  "title": "CuboidalDrift: Unity audit",
  "project": {
@@ -145,13 +145,13 @@
  "totals": {
   "findings": 112,
   "records": 42,
-  "hours": 4.1,
-  "hoursWork": 4.1,
+  "hours": 4.9,
+  "hoursWork": 4.9,
   "hoursOverhead": 3.0,
-  "hoursTotal": 7.0,
+  "hoursTotal": 8.0,
   "hoursRange": [
-   5.5,
-   9.0
+   6.5,
+   10.0
   ]
  },
  "howToRead": "Unit: a finding is one rule on one object; totals.findings, confidence and areas count findings, records = length of the findings list, hours = the estimate shown in the HTML. A rule that fires 20+ times is one record per rule and folder (count, examples, fullList = key in findings_full.json with every file). Advice and maybeOnPurpose are said once per rule in rules. areas = grade per area; links = connections between weak spots; findings = every finding (area, rule, severity, cost, where, message); rules = why/fix/doc per rule. Static findings are candidates: confirm with a device profile before large changes.",
@@ -230,314 +230,8 @@
    ]
   }
  ],
- "runtime": {
-  "audit": "runtime",
-  "where": "development build",
-  "scene": "Assets/Scenes/HomePage/HomePage.unity",
-  "seconds": 120,
-  "frameLimitOff": true,
-  "unityEditor": "2020.3.49f1",
-  "device": "Google sdk_gphone64_arm64, Android Emulator OpenGL ES Translator (Apple M4)",
-  "metrics": {
-   "mainThreadMs": {
-    "median": 13.97,
-    "p95": 15.86,
-    "max": 21.88,
-    "samples": 13572
-   },
-   "drawCalls": {
-    "median": 242,
-    "p95": 242,
-    "max": 242,
-    "samples": 13572
-   },
-   "batches": {
-    "median": 242,
-    "p95": 242,
-    "max": 242,
-    "samples": 13572
-   },
-   "setPassCalls": {
-    "median": 111,
-    "p95": 111,
-    "max": 111,
-    "samples": 13572
-   },
-   "triangles": {
-    "median": 301469,
-    "p95": 301469,
-    "max": 301469,
-    "samples": 13572
-   },
-   "gcAllocBytes": {
-    "median": 42,
-    "p95": 42,
-    "max": 1179978,
-    "samples": 13572
-   },
-   "usedMemoryMB": {
-    "median": 208.12,
-    "p95": 208.81,
-    "max": 208.87,
-    "samples": 13572
-   }
-  },
-  "sceneLoads": [
-   {
-    "scene": "Assets/Scenes/HomePage/HomePage.unity",
-    "loadMs": 22.71,
-    "usedMemoryMB": 57.13
-   },
-   {
-    "scene": "Assets/Scenes/LevelsScene/LevelsSelector.unity",
-    "loadMs": 27.21,
-    "usedMemoryMB": 58.13
-   },
-   {
-    "scene": "Assets/Scenes/LevelsScene/Levels.unity",
-    "loadMs": 19.08,
-    "usedMemoryMB": 57.88
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level1.unity",
-    "loadMs": 29.16,
-    "usedMemoryMB": 57.45
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level2.unity",
-    "loadMs": 39.45,
-    "usedMemoryMB": 57.69
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level3.unity",
-    "loadMs": 12.76,
-    "usedMemoryMB": 57.49
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level4.unity",
-    "loadMs": 8.02,
-    "usedMemoryMB": 58.16
-   },
-   {
-    "scene": "Assets/Scenes/LevelsScene/Levels2.unity",
-    "loadMs": 16.19,
-    "usedMemoryMB": 57.4
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level5.unity",
-    "loadMs": 17.56,
-    "usedMemoryMB": 58.67
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level6.unity",
-    "loadMs": 26.15,
-    "usedMemoryMB": 57.46
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level7.unity",
-    "loadMs": 22.44,
-    "usedMemoryMB": 57.48
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level8.unity",
-    "loadMs": 18.66,
-    "usedMemoryMB": 58.36
-   },
-   {
-    "scene": "Assets/Scenes/LevelsScene/Levels3.unity",
-    "loadMs": 9.17,
-    "usedMemoryMB": 57.87
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level9.unity",
-    "loadMs": 16.68,
-    "usedMemoryMB": 57.7
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level10.unity",
-    "loadMs": 13.65,
-    "usedMemoryMB": 58.69
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level11.unity",
-    "loadMs": 30.13,
-    "usedMemoryMB": 58.26
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level12.unity",
-    "loadMs": 14.64,
-    "usedMemoryMB": 57.96
-   },
-   {
-    "scene": "Assets/Scenes/LevelsScene/Levels4.unity",
-    "loadMs": 28.17,
-    "usedMemoryMB": 57.98
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level13.unity",
-    "loadMs": 13.01,
-    "usedMemoryMB": 57.76
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level14.unity",
-    "loadMs": 14.36,
-    "usedMemoryMB": 57.69
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level15.unity",
-    "loadMs": 21.63,
-    "usedMemoryMB": 58.35
-   },
-   {
-    "scene": "Assets/Scenes/Levels/Level16.unity",
-    "loadMs": 21.74,
-    "usedMemoryMB": 57.8
-   },
-   {
-    "scene": "Assets/Scenes/Levels/MoreLevelsComingSoon.unity",
-    "loadMs": 9.78,
-    "usedMemoryMB": 57.54
-   }
-  ],
-  "byScene": [
-   {
-    "scene": "HomePage",
-    "frames": 13572,
-    "median": 13.97,
-    "p95": 15.86,
-    "max": 21.88,
-    "memoryMB": 208.12
-   }
-  ],
-  "spikes": []
- },
- "build": {
-  "audit": "build",
-  "target": "Android",
-  "succeeded": true,
-  "applicationId": "com.VirejDasani.CuboidalDrift",
-  "player": "/var/folders/yb/hsxpflgj0gl0hfwnz4rrc5bw0000gn/T/tmp.xXsMMKlz6d/audit.apk",
-  "totalMB": 435.4,
-  "fileMB": 31.4,
-  "seconds": 111.0,
-  "scenes": 23,
-  "byTypeMB": {
-   "Cubemap": 144.0,
-   "Texture2D": 3.21,
-   "Shader": 2.47,
-   "ComputeShader": 1.18,
-   "AudioClip": 1.1,
-   "Font": 0.34,
-   "AnimationClip": 0.09,
-   "MonoScript": 0.07,
-   "PreloadData": 0.05,
-   "MonoBehaviour": 0.04
-  },
-  "largest": [
-   {
-    "path": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Textures/Polyverse Skies - Blue Sky.png",
-    "MB": 72.0
-   },
-   {
-    "path": "Assets/BOXOPHOBIC/Skybox Cubemap Extended/Demo/Textures/Polyverse Skies - Night Sky.exr",
-    "MB": 72.0
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/Uber.shader",
-    "MB": 1.49
-   },
-   {
-    "path": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
-    "MB": 1.03
-   },
-   {
-    "path": "Assets/Audio/CuboidalDriftSoundTrack2.mp3",
-    "MB": 0.9
-   },
-   {
-    "path": "Resources/unity_builtin_extra",
-    "MB": 0.44
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/MultiScaleVOUpsample.compute",
-    "MB": 0.41
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/AutoExposure.compute",
-    "MB": 0.38
-   },
-   {
-    "path": "Assets/TextMesh Pro/Fonts/LiberationSans.ttf",
-    "MB": 0.34
-   },
-   {
-    "path": "Assets/TextMesh Pro/Sprites/EmojiOne.png",
-    "MB": 0.33
-   },
-   {
-    "path": "Assets/TextMesh Pro/Fonts/TMP-Poppins-Regular.asset",
-    "MB": 0.26
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/SMAA/AreaTex.tga",
-    "MB": 0.26
-   },
-   {
-    "path": "Assets/Joystick Pack/Sprites/All Axis Backgrounds/AllAxis_Outline.png",
-    "MB": 0.25
-   },
-   {
-    "path": "Assets/Joystick Pack/Sprites/Handles/Handle_Plain.png",
-    "MB": 0.25
-   },
-   {
-    "path": "Assets/Audio/PlayerCrashSound.wav",
-    "MB": 0.2
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/MultiScaleVORender.compute",
-    "MB": 0.17
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/Lut3DBaker.compute",
-    "MB": 0.13
-   },
-   {
-    "path": "Assets/AppLogo/SplashScreenVirejLogo.png",
-    "MB": 0.1
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/FinalPass.shader",
-    "MB": 0.08
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/DepthOfField.shader",
-    "MB": 0.06
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_1.png",
-    "MB": 0.06
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_2.png",
-    "MB": 0.06
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_0.png",
-    "MB": 0.06
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_7.png",
-    "MB": 0.06
-   },
-   {
-    "path": "Packages/com.unity.postprocessing/PostProcessing/Textures/BlueNoise256px/LDR_LLL1_6.png",
-    "MB": 0.06
-   }
-  ],
-  "addressables": false,
-  "errors": []
- },
+ "runtime": null,
+ "build": null,
  "rules": {
   "audio-long-decompressed": {
    "title": "Long audio decompressed into memory",

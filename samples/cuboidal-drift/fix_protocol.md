@@ -1,6 +1,6 @@
 # Fixes protocol / Протокол правок: CuboidalDrift: Unity audit
 
-Generated from the audit data. Unity Audit 0.6.0 (72b93c8), rules 369cb668
+Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 
 ## EN: pull request description (template)
 
@@ -61,7 +61,7 @@ Generated from the audit data. Unity Audit 0.6.0 (72b93c8), rules 369cb668
 
 ### Plan by day (about 8 h each; blocks that fit are grouped)
 
-- Day 1 (4.1 h): assets 1.6 h, ui 1.5 h, code 1 h
+- Day 1 (4.9 h): assets 1.6 h, ui 1.5 h, code 1 h, assets 0.8 h
 
 ### Terms while the fixes are done
 
@@ -97,7 +97,7 @@ Generated from the audit data. Unity Audit 0.6.0 (72b93c8), rules 369cb668
 
 ### План по днях (близько 8 год на день; блоки, що вміщуються, згруповано)
 
-- День 1 (4.1 год): assets 1.6 год, ui 1.5 год, code 1 год
+- День 1 (4.9 год): assets 1.6 год, ui 1.5 год, code 1 год, assets 0.8 год
 
 ### Умови під час правок
 
