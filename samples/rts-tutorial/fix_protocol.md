@@ -20,7 +20,7 @@ Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 - [ ] Originals of changed binary assets kept in reserve.
 - [ ] Inventory before/after matches: only the planned files changed.
 - [ ] Smoke checklist: the project opens; it builds for each target platform; the game starts; main scene loads; save and load work; no new errors in the console.
-- [ ] You merge the PR (or apply the patch) and sign the acceptance act; my copy is deleted after 7 days.
+- [ ] You merge the PR (or apply the patch) and sign the acceptance act; my copy is deleted 7 days after that.
 
 ### Files to be touched (48)
 
@@ -86,6 +86,7 @@ Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 - **If a fix breaks something:** I roll it back and repair it at my cost. If your CI goes red because of my commit, I fix it within 2 working days at my cost; failures that were there before are not mine (the CI state is noted at the "before" tag).
 - **Your files changed meanwhile:** my commits are based on the tag `unity-audit-before`. Once, free, within the 7 days my copy exists, I move them onto your latest state; conflicts in the files from the list are mine to resolve, conflicts elsewhere are yours (please keep the list frozen).
 - **Scenes and prefabs (YAML), .meta and GUID, Git LFS:** after the fixes `fix_check.py` compares your state and mine: every changed file, every GUID, every file without .meta, and anything changed that was not in the list.
+- **If the measured result does not improve:** the audit is always paid. Fixes are paid per finished commit. No money is returned for fixes, and the result is shown honestly, including "no improvement"; a fix that breaks something is repaired at my cost (see above).
 - **Invoice:** per block after its acceptance act, or in parts if you prefer (agreed before start).
 - **Branch and commit style:** tell me your convention (names, message format); I follow it.
 - **Preview before changes:** `fix_plan.py` writes the exact before/after of every mass setting change (dry run) and nothing is applied until you approve the list.
@@ -108,7 +109,7 @@ Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 - [ ] Оригінали змінених бінарних ассетів у резерві.
 - [ ] Інвентаризація до/після збігається: змінилось лише заплановане.
 - [ ] Smoke-чекліст: проєкт відкривається; збирається під кожну цільову платформу; гра стартує; головна сцена вантажиться; збереження й завантаження працюють; нових помилок у консолі немає.
-- [ ] Ви зливаєте PR (або застосовуєте патч) і підписуєте акт приймання; моя копія видаляється за 7 днів.
+- [ ] Ви зливаєте PR (або застосовуєте патч) і підписуєте акт приймання; моя копія видаляється через 7 днів після цього.
 
 ### План по днях (близько 8 год на день; блоки, що вміщуються, згруповано)
 
@@ -123,6 +124,7 @@ Generated from the audit data. Unity Audit 0.6.0 (a149a5f), rules 369cb668
 - **Якщо правка щось зламала:** відкочую й виправляю за мій рахунок. Якщо ваш CI почервонів через мій коміт, виправляю за 2 робочі дні за мій рахунок; помилки, що були раніше, не мої (стан CI записано біля тегу «до»).
 - **Ваші файли тим часом змінились:** мої коміти спираються на тег `unity-audit-before`. Один раз, безкоштовно, поки існує моя копія (7 днів), переношу їх на ваш свіжий стан; конфлікти у файлах зі списку вирішую я, в інших ви (тримайте список без змін).
 - **Сцени й префаби (YAML), .meta і GUID, Git LFS:** після правок `fix_check.py` порівнює ваш стан і мій: кожен змінений файл, кожен GUID, файли без .meta і все змінене поза списком.
+- **Якщо виміряний результат не покращився:** аудит оплачується завжди. Правки оплачуються за виконані коміти. Гроші за правки не повертаються, а результат показую чесно, зокрема «покращення немає»; правку, що щось зламала, виправляю за свій рахунок (див. вище).
 - **Рахунок:** за блок після його акта приймання або частинами, якщо вам так зручніше (узгоджується до старту).
 - **Гілки й коміти:** скажіть вашу конвенцію (назви, формат повідомлень); я дотримуюсь її.
 - **Перегляд до змін:** `fix_plan.py` пише точне «до/після» кожної масової зміни налаштувань (dry-run); нічого не застосовується, доки ви не погодите список.
