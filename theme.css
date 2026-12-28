@@ -1,0 +1,26 @@
+/* light/dark toggle: [data-mode] is set by theme.js (system default, choice remembered) */
+#theme-toggle{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid #8a90a5;background:transparent;color:inherit;font:18px/1 system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0;margin:0 6px}
+#theme-toggle:hover{border-color:#5b4bf5}
+#theme-toggle.floating{position:fixed;top:12px;right:12px;z-index:50;margin:0;background:var(--card,#fff);color:var(--fg,#111)}
+html[data-mode=light]{color-scheme:light}
+/* family B (example report pages): variables */
+html[data-mode=light]{--bg:#f7f8fb;--fg:#1d2330;--mut:#5d6677;--line:#e1e5ec;--card:#fff;--acc:#3b6fd4;--warn:#b25b00;--ok:#2e7d4f;--chip:#eef1f7}
+/* family A (main pages): variables */
+/* family A: hard-coded light surfaces -> dark */
+@media (max-width:480px){#theme-toggle{width:32px;height:32px;margin:0 2px;font-size:16px}}
+@media screen{
+html[data-mode=dark]{color-scheme:dark;--bg:#12151b;--fg:#e8ebf0;--mut:#98a1b3;--line:#2a2f3a;--card:#1b1f27;--acc:#7da2ee;--warn:#f0a050;--ok:#6cc58f;--chip:#262b36}
+html[data-mode=dark]:root{--bg:#0b0e1a;--bg2:#10142a;--fg:#eceffa;--mute:#a3abc4;--line:#262c47;--card:#141933;--accent:#8b7dff;--accent2:#2fd8c0;--accent-fg:#fff;--ok:#3ecf8e;--bad:#ff7070;--warn:#f0b55a;--warnbg:#3a2e0d}
+html[data-mode=dark] nav{background:rgba(11,14,26,.82)}
+html[data-mode=dark] .strip,html[data-mode=dark] .deep{background:#060813;color:#eceffa}
+html[data-mode=dark] .btn.ghost,html[data-mode=dark] .deep-nav a,html[data-mode=dark] .mailfb button,html[data-mode=dark] .mailfb code,html[data-mode=dark] .promo,html[data-mode=dark] .sev.m,html[data-mode=dark] .vc,html[data-mode=dark] .vl em.m,html[data-mode=dark] .totop{background:var(--card);color:var(--fg)}
+html[data-mode=dark] .pill{background:rgba(20,25,51,.8);color:var(--fg)}
+html[data-mode=dark] .btn.ghost{border-color:var(--line);box-shadow:none}
+html[data-mode=dark] .lang button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+html[data-mode=dark] .deep .deep-nav a{background:rgba(255,255,255,.08);color:#f2f4fb}
+html[data-mode=dark] .hero2 .mock,html[data-mode=dark] .mock{box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+html[data-mode=dark] .mock .bar i{background:#2f3552}
+html[data-mode=dark] .box,html[data-mode=dark] .step,html[data-mode=dark] .who,html[data-mode=dark] details.more{box-shadow:none}
+html[data-mode=dark] a:not([class]){color:var(--accent,var(--acc))}
+}
+@media print{#theme-toggle{display:none}}
