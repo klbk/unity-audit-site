@@ -16,5 +16,11 @@ document.addEventListener('DOMContentLoaded',function(){
   if(host){var l=host.querySelector('.lang');if(l)host.insertBefore(b,l);else host.appendChild(b)}
   else{b.className='floating';document.body.appendChild(b)}
   apply(d.getAttribute('data-mode'));
+  if(!document.querySelector('.totop')){
+    var t=document.createElement('button');t.type='button';t.className='totop sx';t.textContent='\u2191';
+    t.setAttribute('aria-label','Back to top / \u041d\u0430\u0433\u043e\u0440\u0443');t.title=t.getAttribute('aria-label');
+    t.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(t);
+    var f=function(){t.classList.toggle('on',(window.pageYOffset||d.scrollTop)>700)};window.addEventListener('scroll',f,{passive:true});f();
+  }
 });
 })();
